@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-05T20:39:01Z",
+  "started_at": "2026-12-05T20:39:00Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "tonga_kermadec_east",
+    "name": "Tonga–Kermadec Oriental",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      -38,
+      -10,
+      -180,
+      -165
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-05T20:39:01Z",
+    "day": "2026-12-05",
+    "region_id": "tonga_kermadec_east",
+    "iedc_raw": 3.312,
+    "iedc_provisional": 3.312,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.9777777777777777,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 3.3116
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:40:04Z",
+        "last_success": "2026-12-05T12:40:04Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-05T20:39:00Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/tonga_kermadec_east/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:39:57Z",
+        "last_success": "2026-12-05T12:39:57Z",
+        "records": 2839,
+        "freshness_hours": 504.0,
+        "coverage": 0.4166666666666667,
+        "quality": 0.3666666666666667,
+        "message": "5/12 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-05T20:39:00Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-05T20:39:00Z",
+        "last_success": "2026-12-05T20:39:00Z",
+        "records": 19,
+        "freshness_hours": 1.273208111388889,
+        "coverage": 0.044444444444444446,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-05T19:22:37.150000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:40:04Z",
+      "last_success": "2026-12-05T12:40:04Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-05T20:39:00Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/tonga_kermadec_east/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:39:57Z",
+      "last_success": "2026-12-05T12:39:57Z",
+      "records": 2839,
+      "freshness_hours": 504.0,
+      "coverage": 0.4166666666666667,
+      "quality": 0.3666666666666667,
+      "message": "5/12 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-05T20:39:00Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-05T20:39:00Z",
+      "last_success": "2026-12-05T20:39:00Z",
+      "records": 19,
+      "freshness_hours": 1.273208111388889,
+      "coverage": 0.044444444444444446,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-05T19:22:37.150000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 2997,
+    "dtrg_r_gnss_stations": 12,
+    "dtrg_r_gnss_obs": 2847,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 1466,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 1812,
+    "dtrg_r_scores": 453,
+    "dtrg_r_backtests": 0
+  },
+  "latest_backtest": [],
+  "latest_events": [
+    {
+      "event_id": "us6000ufz5",
+      "event_time": "2026-12-05T19:22:37.150000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -32.3153,
+      "longitude": -178.2411,
+      "place": "south of the Kermadec Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5"
+    },
+    {
+      "event_id": "us6000ufy6",
+      "event_time": "2026-12-05T16:49:03.935000Z",
+      "magnitude": 4.1,
+      "depth_km": 572.232,
+      "latitude": -17.0312,
+      "longitude": -179.0199,
+      "place": "184 km ESE of Labasa, Fiji",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufy6"
+    },
+    {
+      "event_id": "us6000ufuz",
+      "event_time": "2026-12-05T04:15:42.745000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -20.1677,
+      "longitude": -173.7192,
+      "place": "77 km ESE of Pangai, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz"
+    },
+    {
+      "event_id": "us6000ufsm",
+      "event_time": "2026-12-04T22:15:57.515000Z",
+      "magnitude": 6.4,
+      "depth_km": 571.0,
+      "latitude": -21.8333,
+      "longitude": -179.6413,
+      "place": "Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+    },
+    {
+      "event_id": "us6000ufj9",
+      "event_time": "2026-12-04T02:44:21.653000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -15.4047,
+      "longitude": -172.8242,
+      "place": "120 km ENE of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9"
+    },
+    {
+      "event_id": "us6000ufh6",
+      "event_time": "2026-12-03T23:28:10.017000Z",
+      "magnitude": 4.3,
+      "depth_km": 413.685,
+      "latitude": -17.1846,
+      "longitude": -177.3904,
+      "place": "Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufh6"
+    },
+    {
+      "event_id": "us6000ufbh",
+      "event_time": "2026-12-03T16:03:11.090000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -17.2074,
+      "longitude": -171.0645,
+      "place": "Tonga region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh"
+    },
+    {
+      "event_id": "us6000ufbf",
+      "event_time": "2026-12-03T15:53:09.723000Z",
+      "magnitude": 4.4,
+      "depth_km": 520.496,
+      "latitude": -24.4537,
+      "longitude": -179.8011,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbf"
+    },
+    {
+      "event_id": "us6000uf7v",
+      "event_time": "2026-12-02T23:47:31.948000Z",
+      "magnitude": 4.5,
+      "depth_km": 105.948,
+      "latitude": -32.9918,
+      "longitude": -179.7805,
+      "place": "south of the Kermadec Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v"
+    },
+    {
+      "event_id": "us6000uf5f",
+      "event_time": "2026-12-02T19:05:44.330000Z",
+      "magnitude": 5.1,
+      "depth_km": 35.0,
+      "latitude": -22.7181,
+      "longitude": -175.6087,
+      "place": "166 km SSW of ‘Ohonua, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f"
+    },
+    {
+      "event_id": "us6000uey8",
+      "event_time": "2026-12-02T01:06:23.489000Z",
+      "magnitude": 4.7,
+      "depth_km": 108.158,
+      "latitude": -16.1538,
+      "longitude": -173.8326,
+      "place": "22 km S of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8"
+    },
+    {
+      "event_id": "us6000ufaq",
+      "event_time": "2026-12-01T18:02:50.599000Z",
+      "magnitude": 4.5,
+      "depth_km": 9.548,
+      "latitude": -14.3001,
+      "longitude": -174.1808,
+      "place": "187 km NNW of Hihifo, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaq"
+    },
+    {
+      "event_id": "us6000ueqh",
+      "event_time": "2026-12-01T02:38:58.456000Z",
+      "magnitude": 4.3,
+      "depth_km": 245.745,
+      "latitude": -31.1051,
+      "longitude": -179.2695,
+      "place": "Kermadec Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqh"
+    },
+    {
+      "event_id": "us6000ueny",
+      "event_time": "2026-11-30T23:29:37.093000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -20.4245,
+      "longitude": -173.3939,
+      "place": "121 km ESE of Pangai, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueny"
+    },
+    {
+      "event_id": "us6000uegc",
+      "event_time": "2026-11-30T07:12:25.239000Z",
+      "magnitude": 5.2,
+      "depth_km": 93.38,
+      "latitude": -28.1181,
+      "longitude": -178.1296,
+      "place": "Kermadec Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc"
+    },
+    {
+      "event_id": "us6000ued3",
+      "event_time": "2026-11-29T17:12:54.287000Z",
+      "magnitude": 4.6,
+      "depth_km": 35.126,
+      "latitude": -33.8321,
+      "longitude": -178.9572,
+      "place": "south of the Kermadec Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued3"
+    },
+    {
+      "event_id": "us6000ue32",
+      "event_time": "2026-11-28T09:16:40.146000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -18.4943,
+      "longitude": -172.7003,
+      "place": "136 km E of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue32"
+    },
+    {
+      "event_id": "us6000udwh",
+      "event_time": "2026-11-27T12:48:16.841000Z",
+      "magnitude": 4.5,
+      "depth_km": 271.603,
+      "latitude": -18.3294,
+      "longitude": -175.1805,
+      "place": "131 km WNW of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udwh"
+    },
+    {
+      "event_id": "us6000udvv",
+      "event_time": "2026-11-27T10:03:08.388000Z",
+      "magnitude": 4.1,
+      "depth_km": 554.031,
+      "latitude": -20.0627,
+      "longitude": -177.9493,
+      "place": "Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udvv"
+    },
+    {
+      "event_id": "us6000uf1y",
+      "event_time": "2026-11-26T11:17:36.077000Z",
+      "magnitude": 4.3,
+      "depth_km": 513.621,
+      "latitude": -18.1246,
+      "longitude": -177.776,
+      "place": "Fiji region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1y"
+    },
+    {
+      "event_id": "us6000udmc",
+      "event_time": "2026-11-26T09:22:45.352000Z",
+      "magnitude": 5.2,
+      "depth_km": 493.861,
+      "latitude": -20.5363,
+      "longitude": -177.7629,
+      "place": "265 km WNW of Houma, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udmc"
+    },
+    {
+      "event_id": "us6000udk3",
+      "event_time": "2026-11-26T02:29:35.130000Z",
+      "magnitude": 4.4,
+      "depth_km": 355.498,
+      "latitude": -31.3136,
+      "longitude": -179.8747,
+      "place": "Kermadec Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udk3"
+    },
+    {
+      "event_id": "us6000udjw",
+      "event_time": "2026-11-26T01:23:45.826000Z",
+      "magnitude": 4.4,
+      "depth_km": 584.486,
+      "latitude": -17.9154,
+      "longitude": -178.5923,
+      "place": "222 km E of Levuka, Fiji",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udjw"
+    },
+    {
+      "event_id": "us6000uf34",
+      "event_time": "2026-11-25T23:26:09.262000Z",
+      "magnitude": 4.6,
+      "depth_km": 35.0,
+      "latitude": -17.4696,
+      "longitude": -173.4703,
+      "place": "141 km NNE of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf34"
+    },
+    {
+      "event_id": "us6000uf1m",
+      "event_time": "2026-11-25T23:20:02.072000Z",
+      "magnitude": 4.6,
+      "depth_km": 37.043,
+      "latitude": -17.6345,
+      "longitude": -173.5688,
+      "place": "120 km NNE of Neiafu, Tonga",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1m"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 19,
+      "oldest_before": "2024-12-03",
+      "newest_before": "2026-12-05",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-27",
+          "end": "2026-12-05",
+          "result": {
+            "status": "OK",
+            "records_received": 19,
+            "newest": "2026-12-05T19:22:37.150000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/tonga_kermadec_east/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-05",
+        "region_id": "tonga_kermadec_east",
+        "iedc_raw": 3.312,
+        "iedc_provisional": 3.312,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.9778,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 3.3116
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-05T20:38:40Z",
+  "started_at": "2026-12-05T20:38:30Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "california_nevada",
+    "name": "California–Nevada",
+    "group": "Americas",
+    "bbox": [
+      31,
+      42,
+      -125,
+      -113
+    ],
+    "min_magnitude": 2.0,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-05T20:38:40Z",
+    "day": "2026-12-05",
+    "region_id": "california_nevada",
+    "iedc_raw": 26.481,
+    "iedc_provisional": 26.481,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "WATCH",
+    "confidence": 0.8025,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 1.0,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 31.7776,
+      "goes_lightning_control": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:38:42Z",
+        "last_success": "2026-12-05T12:38:42Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-05T20:38:37Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/california_nevada/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:38:33Z",
+        "last_success": "2026-12-05T12:38:33Z",
+        "records": 7582,
+        "freshness_hours": 504.0,
+        "coverage": 0.5416666666666666,
+        "quality": 0.4766666666666666,
+        "message": "13/24 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2026-12-05T20:38:37Z",
+        "last_success": "2026-12-05T20:38:37Z",
+        "records": 17,
+        "freshness_hours": 0.0016175208333333334,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-05T20:38:33Z",
+        "last_success": "2026-12-05T20:38:33Z",
+        "records": 152,
+        "freshness_hours": 3.7933188794444446,
+        "coverage": 0.044444444444444446,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-05T16:50:58.050000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:38:42Z",
+      "last_success": "2026-12-05T12:38:42Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-05T20:38:37Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/california_nevada/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:38:33Z",
+      "last_success": "2026-12-05T12:38:33Z",
+      "records": 7582,
+      "freshness_hours": 504.0,
+      "coverage": 0.5416666666666666,
+      "quality": 0.4766666666666666,
+      "message": "13/24 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2026-12-05T20:38:37Z",
+      "last_success": "2026-12-05T20:38:37Z",
+      "records": 17,
+      "freshness_hours": 0.0016175208333333334,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-05T20:38:33Z",
+      "last_success": "2026-12-05T20:38:33Z",
+      "records": 152,
+      "freshness_hours": 3.7933188794444446,
+      "coverage": 0.044444444444444446,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-05T16:50:58.050000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 19159,
+    "dtrg_r_gnss_stations": 24,
+    "dtrg_r_gnss_obs": 20101,
+    "dtrg_r_goes_files": 6873,
+    "dtrg_r_goes_daily": 140,
+    "dtrg_r_insar_scenes": 79769,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7368,
+    "dtrg_r_scores": 1228,
+    "dtrg_r_backtests": 20
+  },
+  "latest_backtest": [
+    {
+      "run_id": "24d57e17-9e53-414e-8f9f-a26899c49aaa",
+      "created_at": "2026-11-29T13:39:08Z",
+      "start_day": "2023-11-30",
+      "end_day": "2026-11-29",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 49,
+      "negatives": 1047,
+      "tp": 0,
+      "fp": 2,
+      "tn": 1045,
+      "fn": 49,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9980897803247374,
+      "f1": null,
+      "auc": 0.44506169229869597,
+      "brier": 0.05306031204844886,
+      "base_brier": 0.042709221322393374,
+      "false_alarms_per_100_days": 0.18248175182481752,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":49,\"negatives\":1047,\"tp\":0,\"fp\":2,\"tn\":1045,\"fn\":49,\"precision\":0.0,\"recall\":0.0,\"specificity\":0.9980897803247374,\"f1\":null,\"auc\":0.44506169229869597,\"brier\":0.05306031204844886,\"base_brier\":0.042709221322393374,\"false_alarms_per_100_days\":0.18248175182481752,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "ci41585872",
+      "event_time": "2026-12-05T16:50:58.050000Z",
+      "magnitude": 2.83,
+      "depth_km": 10.69,
+      "latitude": 33.83817,
+      "longitude": -118.50717,
+      "place": "10 km WSW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585872"
+    },
+    {
+      "event_id": "ci41585784",
+      "event_time": "2026-12-05T15:16:19.880000Z",
+      "magnitude": 3.27,
+      "depth_km": 10.34,
+      "latitude": 33.84367,
+      "longitude": -118.4995,
+      "place": "9 km WSW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585784"
+    },
+    {
+      "event_id": "nc75473966",
+      "event_time": "2026-12-05T14:53:36.810000Z",
+      "magnitude": 2.37,
+      "depth_km": 29.2800006866455,
+      "latitude": 37.1629981994629,
+      "longitude": -118.788330078125,
+      "place": "33 km SSW of Round Valley, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473966"
+    },
+    {
+      "event_id": "nc75473876",
+      "event_time": "2026-12-05T07:05:13.260000Z",
+      "magnitude": 2.36,
+      "depth_km": -1.10000002384186,
+      "latitude": 38.0424995422363,
+      "longitude": -119.167503356934,
+      "place": "10 km NNW of Lee Vining, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473876"
+    },
+    {
+      "event_id": "nc75473846",
+      "event_time": "2026-12-05T04:39:20.340000Z",
+      "magnitude": 2.28,
+      "depth_km": 24.0200004577637,
+      "latitude": 36.8628349304199,
+      "longitude": -119.770164489746,
+      "place": "7 km NW of Clovis, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473846"
+    },
+    {
+      "event_id": "nc75473841",
+      "event_time": "2026-12-05T04:28:48.380000Z",
+      "magnitude": 2.01,
+      "depth_km": 4.01000022888184,
+      "latitude": 40.9306678771973,
+      "longitude": -122.264167785645,
+      "place": "29 km NNE of Shasta Lake, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473841"
+    },
+    {
+      "event_id": "nc75473831",
+      "event_time": "2026-12-05T03:37:00.400000Z",
+      "magnitude": 2.16,
+      "depth_km": 12.4700002670288,
+      "latitude": 40.2013320922852,
+      "longitude": -124.567665100098,
+      "place": "28 km WSW of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473831"
+    },
+    {
+      "event_id": "nn00927848",
+      "event_time": "2026-12-05T00:30:31.280000Z",
+      "magnitude": 2.23,
+      "depth_km": 7.0559,
+      "latitude": 39.297,
+      "longitude": -119.0824,
+      "place": "17 km SE of Silver Springs, Nevada",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927848"
+    },
+    {
+      "event_id": "ci41585528",
+      "event_time": "2026-12-05T00:21:32.230000Z",
+      "magnitude": 2.8,
+      "depth_km": 12.05,
+      "latitude": 33.29317,
+      "longitude": -116.76334,
+      "place": "6 km N of Lake Henshaw, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585528"
+    },
+    {
+      "event_id": "nc75473696",
+      "event_time": "2026-12-04T19:29:29.830000Z",
+      "magnitude": 2.73,
+      "depth_km": 6.3899998664856,
+      "latitude": 36.8686676025391,
+      "longitude": -121.619834899902,
+      "place": "3 km SE of Aromas, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473696"
+    },
+    {
+      "event_id": "nc75473681",
+      "event_time": "2026-12-04T19:07:37.660000Z",
+      "magnitude": 2.15,
+      "depth_km": 8.3100004196167,
+      "latitude": 39.9968338012695,
+      "longitude": -121.225166320801,
+      "place": "3 km ESE of Belden, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473681"
+    },
+    {
+      "event_id": "ci41585360",
+      "event_time": "2026-12-04T16:49:29.160000Z",
+      "magnitude": 2.01,
+      "depth_km": 18.61,
+      "latitude": 32.59533,
+      "longitude": -115.29067,
+      "place": "7 km ENE of Puebla, B.C., MX",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585360"
+    },
+    {
+      "event_id": "nc75473631",
+      "event_time": "2026-12-04T15:37:29.330000Z",
+      "magnitude": 3.53,
+      "depth_km": 24.89,
+      "latitude": 39.8746666666667,
+      "longitude": -122.010166666667,
+      "place": "15 km N of Hamilton City, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473631"
+    },
+    {
+      "event_id": "nn00927823",
+      "event_time": "2026-12-04T09:08:16.047000Z",
+      "magnitude": 2.03,
+      "depth_km": 4.7413,
+      "latitude": 37.565,
+      "longitude": -117.6876,
+      "place": "21 km SSW of Silver Peak, Nevada",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927823"
+    },
+    {
+      "event_id": "ci41585184",
+      "event_time": "2026-12-04T05:49:04.330000Z",
+      "magnitude": 2.71,
+      "depth_km": 11.46,
+      "latitude": 32.8735,
+      "longitude": -116.22033,
+      "place": "26 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585184"
+    },
+    {
+      "event_id": "ci41585160",
+      "event_time": "2026-12-04T03:50:27.780000Z",
+      "magnitude": 2.27,
+      "depth_km": 10.8,
+      "latitude": 33.84233,
+      "longitude": -118.487,
+      "place": "8 km WSW of Hermosa Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585160"
+    },
+    {
+      "event_id": "ci41585056",
+      "event_time": "2026-12-03T22:45:59.060000Z",
+      "magnitude": 2.12,
+      "depth_km": 10.26,
+      "latitude": 32.87367,
+      "longitude": -116.224,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41585056"
+    },
+    {
+      "event_id": "ci41584984",
+      "event_time": "2026-12-03T20:58:37.880000Z",
+      "magnitude": 2.2,
+      "depth_km": 10.34,
+      "latitude": 32.87533,
+      "longitude": -116.22483,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584984"
+    },
+    {
+      "event_id": "ci41584968",
+      "event_time": "2026-12-03T20:56:42.400000Z",
+      "magnitude": 3.37,
+      "depth_km": 10.54,
+      "latitude": 32.8745,
+      "longitude": -116.22583,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584968"
+    },
+    {
+      "event_id": "ci41584952",
+      "event_time": "2026-12-03T20:54:21.480000Z",
+      "magnitude": 2.29,
+      "depth_km": 9.92,
+      "latitude": 32.87517,
+      "longitude": -116.22733,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584952"
+    },
+    {
+      "event_id": "ci41584944",
+      "event_time": "2026-12-03T20:53:54.730000Z",
+      "magnitude": 2.23,
+      "depth_km": 10.37,
+      "latitude": 32.87717,
+      "longitude": -116.22383,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584944"
+    },
+    {
+      "event_id": "ci41584920",
+      "event_time": "2026-12-03T20:44:02.880000Z",
+      "magnitude": 2.81,
+      "depth_km": 10.04,
+      "latitude": 32.874,
+      "longitude": -116.22717,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584920"
+    },
+    {
+      "event_id": "ci41584912",
+      "event_time": "2026-12-03T20:35:00.790000Z",
+      "magnitude": 2.62,
+      "depth_km": 11.19,
+      "latitude": 32.87417,
+      "longitude": -116.22433,
+      "place": "27 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584912"
+    },
+    {
+      "event_id": "ci41584872",
+      "event_time": "2026-12-03T20:24:28.170000Z",
+      "magnitude": 2.56,
+      "depth_km": 11.34,
+      "latitude": 33.859,
+      "longitude": -118.48483,
+      "place": "7 km WSW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584872"
+    },
+    {
+      "event_id": "ci41584864",
+      "event_time": "2026-12-03T20:23:51.550000Z",
+      "magnitude": 2.18,
+      "depth_km": 12.25,
+      "latitude": 32.87667,
+      "longitude": -116.22033,
+      "place": "26 km NW of Ocotillo, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584864"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 152,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-05",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-27",
+          "end": "2026-12-05",
+          "result": {
+            "status": "OK",
+            "records_received": 152,
+            "newest": "2026-12-05T16:50:58.050000Z"
+          }
+        }
+      ]
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 17,
+      "processed_files": 17,
+      "region_flashes": 0,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/california_nevada/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-05",
+        "region_id": "california_nevada",
+        "iedc_raw": 26.481,
+        "iedc_provisional": 26.481,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "WATCH",
+        "confidence": 0.8025,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 1.0,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 31.7776,
+          "goes_lightning_control": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

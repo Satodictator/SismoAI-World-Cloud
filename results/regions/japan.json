@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-05T20:39:00Z",
+  "started_at": "2026-12-05T20:38:58Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "japan",
+    "name": "Japón",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      29,
+      47,
+      128,
+      146
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-05T20:39:00Z",
+    "day": "2026-12-05",
+    "region_id": "japan",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.9,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:39:55Z",
+        "last_success": "2026-12-05T12:39:55Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-05T20:38:58Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/japan/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:39:49Z",
+        "last_success": "2026-12-05T12:39:49Z",
+        "records": 8847,
+        "freshness_hours": 504.0,
+        "coverage": 0.5909090909090909,
+        "quality": 0.52,
+        "message": "13/22 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-05T20:38:58Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-05T20:38:58Z",
+        "last_success": "2026-12-05T20:38:58Z",
+        "records": 8,
+        "freshness_hours": 61.02085970666667,
+        "coverage": 0.05555555555555555,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-25\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-03T07:37:43.410000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:39:55Z",
+      "last_success": "2026-12-05T12:39:55Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-05T20:38:58Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/japan/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:39:49Z",
+      "last_success": "2026-12-05T12:39:49Z",
+      "records": 8847,
+      "freshness_hours": 504.0,
+      "coverage": 0.5909090909090909,
+      "quality": 0.52,
+      "message": "13/22 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-05T20:38:58Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-05T20:38:58Z",
+      "last_success": "2026-12-05T20:38:58Z",
+      "records": 8,
+      "freshness_hours": 61.02085970666667,
+      "coverage": 0.05555555555555555,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-25\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-03T07:37:43.410000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 1943,
+    "dtrg_r_gnss_stations": 22,
+    "dtrg_r_gnss_obs": 8873,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 1929,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 1812,
+    "dtrg_r_scores": 453,
+    "dtrg_r_backtests": 0
+  },
+  "latest_backtest": [],
+  "latest_events": [
+    {
+      "event_id": "us6000uf9v",
+      "event_time": "2026-12-03T07:37:43.410000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 41.315,
+      "longitude": 142.5462,
+      "place": "95 km SSW of Urakawa, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf9v"
+    },
+    {
+      "event_id": "us6000uf98",
+      "event_time": "2026-12-03T04:01:48.513000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 32.4991,
+      "longitude": 130.6009,
+      "place": "0 km SSE of Honmachi, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf98"
+    },
+    {
+      "event_id": "us6000uf16",
+      "event_time": "2026-12-02T10:55:10.840000Z",
+      "magnitude": 4.1,
+      "depth_km": 293.008,
+      "latitude": 44.9641,
+      "longitude": 141.5482,
+      "place": "17 km WNW of Teshio, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf16"
+    },
+    {
+      "event_id": "us6000uf10",
+      "event_time": "2026-12-02T10:30:25.853000Z",
+      "magnitude": 4.4,
+      "depth_km": 35.0,
+      "latitude": 36.6745,
+      "longitude": 141.5853,
+      "place": "75 km SE of Iwaki, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf10"
+    },
+    {
+      "event_id": "us6000ue7n",
+      "event_time": "2026-11-28T22:46:41.214000Z",
+      "magnitude": 4.4,
+      "depth_km": 55.482,
+      "latitude": 40.229,
+      "longitude": 141.9897,
+      "place": "19 km ENE of Kuji, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7n"
+    },
+    {
+      "event_id": "us6000ue5a",
+      "event_time": "2026-11-28T17:51:26.867000Z",
+      "magnitude": 4.3,
+      "depth_km": 166.345,
+      "latitude": 41.206,
+      "longitude": 140.5379,
+      "place": "5 km NE of Imabetsu, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue5a"
+    },
+    {
+      "event_id": "us6000ue0a",
+      "event_time": "2026-11-27T21:47:28.211000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 31.1518,
+      "longitude": 140.3307,
+      "place": "Izu Islands, Japan region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a"
+    },
+    {
+      "event_id": "us6000udeq",
+      "event_time": "2026-11-25T09:54:30.779000Z",
+      "magnitude": 4.2,
+      "depth_km": 432.459,
+      "latitude": 29.9916,
+      "longitude": 138.7805,
+      "place": "Izu Islands, Japan region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udeq"
+    },
+    {
+      "event_id": "us6000uev5",
+      "event_time": "2026-11-24T21:46:40.525000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 37.3555,
+      "longitude": 139.2078,
+      "place": "23 km SE of Tochio-honchō, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uev5"
+    },
+    {
+      "event_id": "us6000ud9h",
+      "event_time": "2026-11-24T16:41:01.365000Z",
+      "magnitude": 4.4,
+      "depth_km": 136.304,
+      "latitude": 31.8911,
+      "longitude": 130.8637,
+      "place": "15 km SW of Kobayashi, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9h"
+    },
+    {
+      "event_id": "us6000ucth",
+      "event_time": "2026-11-22T17:46:11.214000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 32.2817,
+      "longitude": 130.4273,
+      "place": "6 km NW of Tsunagi, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucth"
+    },
+    {
+      "event_id": "us6000ucn8",
+      "event_time": "2026-11-21T17:30:44.504000Z",
+      "magnitude": 4.6,
+      "depth_km": 65.465,
+      "latitude": 34.4089,
+      "longitude": 140.131,
+      "place": "68 km SSE of Tateyama, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucn8"
+    },
+    {
+      "event_id": "us6000ucky",
+      "event_time": "2026-11-21T10:09:05.846000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": 34.1053,
+      "longitude": 140.2973,
+      "place": "105 km SSE of Tateyama, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucky"
+    },
+    {
+      "event_id": "us6000uc4z",
+      "event_time": "2026-11-20T01:20:07.698000Z",
+      "magnitude": 4.2,
+      "depth_km": 312.575,
+      "latitude": 31.9627,
+      "longitude": 138.4096,
+      "place": "293 km S of Ōyama, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc4z"
+    },
+    {
+      "event_id": "us7000tz1n",
+      "event_time": "2026-11-18T17:22:23.428000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 32.2798,
+      "longitude": 130.4667,
+      "place": "4 km N of Tsunagi, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz1n"
+    },
+    {
+      "event_id": "us7000tyyw",
+      "event_time": "2026-11-18T09:37:00.617000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": 38.7192,
+      "longitude": 137.8725,
+      "place": "86 km NW of Ryōtsu-minato, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyyw"
+    },
+    {
+      "event_id": "us7000tyrw",
+      "event_time": "2026-11-17T10:32:58.639000Z",
+      "magnitude": 4.9,
+      "depth_km": 26.644,
+      "latitude": 40.6353,
+      "longitude": 143.7461,
+      "place": "173 km ENE of Noda, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyrw"
+    },
+    {
+      "event_id": "us7000tyhr",
+      "event_time": "2026-11-16T04:24:11.718000Z",
+      "magnitude": 5.4,
+      "depth_km": 273.644,
+      "latitude": 37.3664,
+      "longitude": 136.7444,
+      "place": "20 km NW of Anamizu, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyhr"
+    },
+    {
+      "event_id": "us7000ty7m",
+      "event_time": "2026-11-14T07:24:59.626000Z",
+      "magnitude": 4.1,
+      "depth_km": 510.099,
+      "latitude": 30.1062,
+      "longitude": 136.9561,
+      "place": "southeast of Shikoku, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty7m"
+    },
+    {
+      "event_id": "us7000ty53",
+      "event_time": "2026-11-13T23:22:54.275000Z",
+      "magnitude": 4.6,
+      "depth_km": 39.759,
+      "latitude": 29.5697,
+      "longitude": 130.4708,
+      "place": "73 km S of Yudomari, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty53"
+    },
+    {
+      "event_id": "us7000txv3",
+      "event_time": "2026-11-12T18:01:17.407000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 35.0074,
+      "longitude": 142.5445,
+      "place": "175 km ESE of Hasaki, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txv3"
+    },
+    {
+      "event_id": "us7000txsr",
+      "event_time": "2026-11-12T13:27:18.232000Z",
+      "magnitude": 4.5,
+      "depth_km": 42.488,
+      "latitude": 35.7429,
+      "longitude": 140.8035,
+      "place": "2 km WNW of Hasaki, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txsr"
+    },
+    {
+      "event_id": "us7000txqx",
+      "event_time": "2026-11-12T04:07:31.610000Z",
+      "magnitude": 4.9,
+      "depth_km": 29.307,
+      "latitude": 40.4135,
+      "longitude": 143.6541,
+      "place": "159 km ENE of Noda, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txqx"
+    },
+    {
+      "event_id": "us6000ucas",
+      "event_time": "2026-11-12T04:04:22.066000Z",
+      "magnitude": 4.2,
+      "depth_km": 38.84,
+      "latitude": 29.0728,
+      "longitude": 130.4267,
+      "place": "106 km NE of Tatsugō, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucas"
+    },
+    {
+      "event_id": "us6000uc0v",
+      "event_time": "2026-11-11T06:50:25.805000Z",
+      "magnitude": 4.4,
+      "depth_km": 36.661,
+      "latitude": 36.2367,
+      "longitude": 141.9126,
+      "place": "112 km ENE of Hasaki, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc0v"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 8,
+      "oldest_before": "2024-12-03",
+      "newest_before": "2026-12-03",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-25",
+          "end": "2026-12-05",
+          "result": {
+            "status": "OK",
+            "records_received": 8,
+            "newest": "2026-12-03T07:37:43.410000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/japan/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-05",
+        "region_id": "japan",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.9,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

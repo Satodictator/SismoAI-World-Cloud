@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-05T20:40:14Z",
+  "started_at": "2026-12-05T20:40:12Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "solomon_vanuatu",
+    "name": "Salomón–Vanuatu",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      -25,
+      -2,
+      155,
+      175
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-05T20:40:14Z",
+    "day": "2026-12-05",
+    "region_id": "solomon_vanuatu",
+    "iedc_raw": 5.416,
+    "iedc_provisional": 5.416,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.7611111111111111,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 5.4157
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:42:34Z",
+        "last_success": "2026-12-05T12:42:34Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-05T20:40:13Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/solomon_vanuatu/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-05T12:42:29Z",
+        "last_success": "2026-12-05T12:42:29Z",
+        "records": 4828,
+        "freshness_hours": 672.0,
+        "coverage": 0.6428571428571429,
+        "quality": 0.5657142857142857,
+        "message": "9/14 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-05T20:40:13Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-05T20:40:13Z",
+        "last_success": "2026-12-05T20:40:13Z",
+        "records": 12,
+        "freshness_hours": 31.88030269861111,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-26\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-04T12:47:24.141000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:42:34Z",
+      "last_success": "2026-12-05T12:42:34Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-05T20:40:13Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/solomon_vanuatu/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-05T12:42:29Z",
+      "last_success": "2026-12-05T12:42:29Z",
+      "records": 4828,
+      "freshness_hours": 672.0,
+      "coverage": 0.6428571428571429,
+      "quality": 0.5657142857142857,
+      "message": "9/14 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-05T20:40:13Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-05T20:40:13Z",
+      "last_success": "2026-12-05T20:40:13Z",
+      "records": 12,
+      "freshness_hours": 31.88030269861111,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-26\",\"end\":\"2026-12-05\",\"newest\":\"2026-12-04T12:47:24.141000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 4617,
+    "dtrg_r_gnss_stations": 14,
+    "dtrg_r_gnss_obs": 13966,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 31130,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4912,
+    "dtrg_r_scores": 1228,
+    "dtrg_r_backtests": 20
+  },
+  "latest_backtest": [
+    {
+      "run_id": "116d9b69-c403-453e-8f78-31e748591b2d",
+      "created_at": "2026-11-29T13:45:06Z",
+      "start_day": "2023-11-30",
+      "end_day": "2026-11-29",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 433,
+      "negatives": 663,
+      "tp": 1,
+      "fp": 1,
+      "tn": 662,
+      "fn": 432,
+      "precision": 0.5,
+      "recall": 0.0023094688221709007,
+      "specificity": 0.9984917043740573,
+      "f1": 0.004597701149425287,
+      "auc": 0.5824738138282494,
+      "brier": 0.32888165387317553,
+      "base_brier": 0.23899032313921778,
+      "false_alarms_per_100_days": 0.09124087591240876,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":433,\"negatives\":663,\"tp\":1,\"fp\":1,\"tn\":662,\"fn\":432,\"precision\":0.5,\"recall\":0.0023094688221709007,\"specificity\":0.9984917043740573,\"f1\":0.004597701149425287,\"auc\":0.5824738138282494,\"brier\":0.32888165387317553,\"base_brier\":0.23899032313921778,\"false_alarms_per_100_days\":0.09124087591240876,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us6000uflx",
+      "event_time": "2026-12-04T12:47:24.141000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": -10.5212,
+      "longitude": 164.7775,
+      "place": "113 km WNW of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx"
+    },
+    {
+      "event_id": "us6000ufem",
+      "event_time": "2026-12-03T19:25:14.899000Z",
+      "magnitude": 4.7,
+      "depth_km": 95.74,
+      "latitude": -8.4302,
+      "longitude": 158.9999,
+      "place": "72 km WSW of Buala, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem"
+    },
+    {
+      "event_id": "us6000uf06",
+      "event_time": "2026-12-02T07:01:52.301000Z",
+      "magnitude": 4.6,
+      "depth_km": 157.128,
+      "latitude": -19.1801,
+      "longitude": 168.9661,
+      "place": "51 km NW of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf06"
+    },
+    {
+      "event_id": "us6000uezw",
+      "event_time": "2026-12-02T06:02:43.034000Z",
+      "magnitude": 5.3,
+      "depth_km": 243.217,
+      "latitude": -18.8952,
+      "longitude": 169.3106,
+      "place": "71 km N of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw"
+    },
+    {
+      "event_id": "us6000ueyv",
+      "event_time": "2026-12-02T03:18:47.226000Z",
+      "magnitude": 4.6,
+      "depth_km": 71.25,
+      "latitude": -10.2983,
+      "longitude": 161.5842,
+      "place": "40 km WNW of Kirakira, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv"
+    },
+    {
+      "event_id": "us6000uek9",
+      "event_time": "2026-11-30T17:25:27.839000Z",
+      "magnitude": 4.7,
+      "depth_km": 179.682,
+      "latitude": -21.4435,
+      "longitude": 170.3679,
+      "place": "239 km SSE of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uek9"
+    },
+    {
+      "event_id": "us6000uehf",
+      "event_time": "2026-11-30T10:32:20.269000Z",
+      "magnitude": 5.0,
+      "depth_km": 294.788,
+      "latitude": -19.0523,
+      "longitude": 169.5922,
+      "place": "63 km NNE of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf"
+    },
+    {
+      "event_id": "us6000uecw",
+      "event_time": "2026-11-29T20:29:07.811000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": -12.8423,
+      "longitude": 166.345,
+      "place": "173 km NW of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
+    },
+    {
+      "event_id": "us6000ue96",
+      "event_time": "2026-11-29T04:14:10.013000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -16.7684,
+      "longitude": 167.1811,
+      "place": "78 km SSW of Lakatoro, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96"
+    },
+    {
+      "event_id": "us6000ue7w",
+      "event_time": "2026-11-28T23:31:36.279000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -13.8795,
+      "longitude": 169.4471,
+      "place": "204 km E of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w"
+    },
+    {
+      "event_id": "us6000udtu",
+      "event_time": "2026-11-27T02:13:21.018000Z",
+      "magnitude": 5.0,
+      "depth_km": 8.982,
+      "latitude": -14.6253,
+      "longitude": 167.8571,
+      "place": "89 km SSE of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udtu"
+    },
+    {
+      "event_id": "us6000udt9",
+      "event_time": "2026-11-27T00:07:00.857000Z",
+      "magnitude": 5.1,
+      "depth_km": 74.064,
+      "latitude": -9.5793,
+      "longitude": 161.2358,
+      "place": "107 km SSE of Auki, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udt9"
+    },
+    {
+      "event_id": "us6000udht",
+      "event_time": "2026-11-25T18:59:29.141000Z",
+      "magnitude": 4.7,
+      "depth_km": 51.54,
+      "latitude": -17.6508,
+      "longitude": 168.224,
+      "place": "13 km NW of Port-Vila, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udht"
+    },
+    {
+      "event_id": "us6000ucxy",
+      "event_time": "2026-11-23T09:35:10.713000Z",
+      "magnitude": 4.5,
+      "depth_km": 651.657,
+      "latitude": -13.7025,
+      "longitude": 170.8708,
+      "place": "Vanuatu region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucxy"
+    },
+    {
+      "event_id": "us6000ucw1",
+      "event_time": "2026-11-23T03:07:52.031000Z",
+      "magnitude": 4.9,
+      "depth_km": 595.973,
+      "latitude": -13.5634,
+      "longitude": 172.2236,
+      "place": "Vanuatu region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucw1"
+    },
+    {
+      "event_id": "us6000ucvm",
+      "event_time": "2026-11-23T02:40:58.052000Z",
+      "magnitude": 6.5,
+      "depth_km": 598.0,
+      "latitude": -13.5846,
+      "longitude": 172.2672,
+      "place": "Vanuatu region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm"
+    },
+    {
+      "event_id": "us6000ucuk",
+      "event_time": "2026-11-22T21:58:15.450000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -14.1734,
+      "longitude": 165.7185,
+      "place": "174 km WNW of Port-Olry, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuk"
+    },
+    {
+      "event_id": "us6000ucu7",
+      "event_time": "2026-11-22T20:54:52.753000Z",
+      "magnitude": 4.7,
+      "depth_km": 115.367,
+      "latitude": -19.6421,
+      "longitude": 169.0592,
+      "place": "25 km WSW of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucu7"
+    },
+    {
+      "event_id": "us6000uci2",
+      "event_time": "2026-11-21T07:20:43.446000Z",
+      "magnitude": 4.9,
+      "depth_km": 37.969,
+      "latitude": -17.185,
+      "longitude": 168.15,
+      "place": "63 km NNW of Port-Vila, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uci2"
+    },
+    {
+      "event_id": "us6000ucd6",
+      "event_time": "2026-11-20T17:53:15.442000Z",
+      "magnitude": 5.1,
+      "depth_km": 94.53,
+      "latitude": -14.835,
+      "longitude": 167.29,
+      "place": "32 km NE of Port-Olry, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucd6"
+    },
+    {
+      "event_id": "us6000uc8k",
+      "event_time": "2026-11-20T10:48:44.362000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": -24.6606,
+      "longitude": 171.1906,
+      "place": "southeast of the Loyalty Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc8k"
+    },
+    {
+      "event_id": "us6000uc8g",
+      "event_time": "2026-11-20T10:30:01.069000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": -24.7463,
+      "longitude": 171.4327,
+      "place": "southeast of the Loyalty Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc8g"
+    },
+    {
+      "event_id": "us6000uc4v",
+      "event_time": "2026-11-20T00:49:14.102000Z",
+      "magnitude": 5.6,
+      "depth_km": 10.0,
+      "latitude": -24.6996,
+      "longitude": 171.2326,
+      "place": "southeast of the Loyalty Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc4v"
+    },
+    {
+      "event_id": "us6000udaa",
+      "event_time": "2026-11-17T22:33:26.404000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -18.0064,
+      "longitude": 167.1119,
+      "place": "130 km WSW of Port-Vila, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udaa"
+    },
+    {
+      "event_id": "us7000tytz",
+      "event_time": "2026-11-17T18:15:19.134000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -17.5637,
+      "longitude": 168.1379,
+      "place": "26 km NW of Port-Vila, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tytz"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 12,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-04",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-26",
+          "end": "2026-12-05",
+          "result": {
+            "status": "OK",
+            "records_received": 12,
+            "newest": "2026-12-04T12:47:24.141000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/solomon_vanuatu/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-05",
+        "region_id": "solomon_vanuatu",
+        "iedc_raw": 5.416,
+        "iedc_provisional": 5.416,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.7611,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 5.4157
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}
