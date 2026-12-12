@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:05Z",
+  "started_at": "2026-12-12T09:43:03Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "mediterranean_west",
+    "name": "Mediterráneo Occidental",
+    "group": "Europa–África",
+    "bbox": [
+      30,
+      46,
+      -12,
+      20
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:05Z",
+    "day": "2026-12-12",
+    "region_id": "mediterranean_west",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.29444444444444445,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:17Z",
+        "last_success": "2026-12-11T20:09:17Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:03Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/mediterranean_west/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:12Z",
+        "last_success": "2026-12-11T20:09:12Z",
+        "records": 9508,
+        "freshness_hours": 648.0,
+        "coverage": 0.75,
+        "quality": 0.66,
+        "message": "15/20 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-12T09:43:03Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:03Z",
+        "last_success": "2026-12-12T09:43:03Z",
+        "records": 4,
+        "freshness_hours": 491.7360034833333,
+        "coverage": 0.16111111111111112,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-13\",\"end\":\"2026-12-12\",\"newest\":\"2026-11-21T21:58:54.244000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:17Z",
+      "last_success": "2026-12-11T20:09:17Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:03Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/mediterranean_west/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:12Z",
+      "last_success": "2026-12-11T20:09:12Z",
+      "records": 9508,
+      "freshness_hours": 648.0,
+      "coverage": 0.75,
+      "quality": 0.66,
+      "message": "15/20 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-12T09:43:03Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:03Z",
+      "last_success": "2026-12-12T09:43:03Z",
+      "records": 4,
+      "freshness_hours": 491.7360034833333,
+      "coverage": 0.16111111111111112,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-13\",\"end\":\"2026-12-12\",\"newest\":\"2026-11-21T21:58:54.244000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 427,
+    "dtrg_r_gnss_stations": 20,
+    "dtrg_r_gnss_obs": 25108,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 7511,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4408,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "0f95274b-31be-4625-a9b5-af302b1d94cc",
+      "created_at": "2026-12-06T13:48:29Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 101,
+      "negatives": 995,
+      "tp": 0,
+      "fp": 11,
+      "tn": 984,
+      "fn": 101,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9889447236180905,
+      "f1": null,
+      "auc": 0.5530623414100204,
+      "brier": 0.09649960498740875,
+      "base_brier": 0.08366105679578001,
+      "false_alarms_per_100_days": 1.0036496350364963,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":101,\"negatives\":995,\"tp\":0,\"fp\":11,\"tn\":984,\"fn\":101,\"precision\":0.0,\"recall\":0.0,\"specificity\":0.9889447236180905,\"f1\":null,\"auc\":0.5530623414100204,\"brier\":0.09649960498740875,\"base_brier\":0.08366105679578001,\"false_alarms_per_100_days\":1.0036496350364963,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us6000ucp8",
+      "event_time": "2026-11-21T21:58:54.244000Z",
+      "magnitude": 4.1,
+      "depth_km": 45.884,
+      "latitude": 38.806,
+      "longitude": 16.4729,
+      "place": "2 km ENE of Amaroni, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucp8"
+    },
+    {
+      "event_id": "us7000tyxl",
+      "event_time": "2026-11-18T04:49:11.737000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 33.2302,
+      "longitude": -3.4484,
+      "place": "92 km SE of Tmourghout, Morocco",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyxl"
+    },
+    {
+      "event_id": "us7000tyrc",
+      "event_time": "2026-11-17T05:51:44.718000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 38.8048,
+      "longitude": 14.2165,
+      "place": "59 km WNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyrc"
+    },
+    {
+      "event_id": "us6000ud90",
+      "event_time": "2026-11-16T04:35:33.038000Z",
+      "magnitude": 4.0,
+      "depth_km": 10.0,
+      "latitude": 33.3521,
+      "longitude": 13.9345,
+      "place": "75 km NE of Tājūrā’, Libya",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud90"
+    },
+    {
+      "event_id": "us7000txgq",
+      "event_time": "2026-11-11T05:12:08.367000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 38.7548,
+      "longitude": 14.2058,
+      "place": "58 km WNW of Leni, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txgq"
+    },
+    {
+      "event_id": "us6000u4dx",
+      "event_time": "2026-10-23T15:32:12.683000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 38.7717,
+      "longitude": 14.2277,
+      "place": "57 km WNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4dx"
+    },
+    {
+      "event_id": "us6000u4dc",
+      "event_time": "2026-10-23T13:55:36.119000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": 38.768,
+      "longitude": 14.3074,
+      "place": "50 km WNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4dc"
+    },
+    {
+      "event_id": "us7000tua1",
+      "event_time": "2026-10-23T10:25:50.644000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 38.731,
+      "longitude": 14.303,
+      "place": "49 km WNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tua1"
+    },
+    {
+      "event_id": "us7000tubx",
+      "event_time": "2026-10-23T10:24:58.839000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 38.7683,
+      "longitude": 14.216,
+      "place": "57 km WNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tubx"
+    },
+    {
+      "event_id": "us6000u4bk",
+      "event_time": "2026-10-23T10:19:16.576000Z",
+      "magnitude": 5.7,
+      "depth_km": 10.0,
+      "latitude": 38.7172,
+      "longitude": 14.1404,
+      "place": "62 km WNW of Leni, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4bk"
+    },
+    {
+      "event_id": "us6000u4bg",
+      "event_time": "2026-10-23T09:51:39.086000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": 38.6912,
+      "longitude": 14.2811,
+      "place": "49 km WNW of Leni, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4bg"
+    },
+    {
+      "event_id": "us7000tu9t",
+      "event_time": "2026-10-23T08:02:23.643000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 38.8552,
+      "longitude": 14.2348,
+      "place": "60 km WNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tu9t"
+    },
+    {
+      "event_id": "us7000tu09",
+      "event_time": "2026-10-20T22:07:56.560000Z",
+      "magnitude": 4.0,
+      "depth_km": 9.506,
+      "latitude": 38.7368,
+      "longitude": 14.1442,
+      "place": "62 km WNW of Leni, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tu09"
+    },
+    {
+      "event_id": "us6000u0w0",
+      "event_time": "2026-10-08T03:42:52.900000Z",
+      "magnitude": 4.9,
+      "depth_km": 362.235,
+      "latitude": 39.2091,
+      "longitude": 14.3565,
+      "place": "81 km NNW of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0w0"
+    },
+    {
+      "event_id": "us6000txwf",
+      "event_time": "2026-09-27T03:27:20.408000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 31.3761,
+      "longitude": 15.0805,
+      "place": "110 km S of Mişrātah, Libya",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000txwf"
+    },
+    {
+      "event_id": "us6000txjq",
+      "event_time": "2026-09-25T09:04:35.619000Z",
+      "magnitude": 3.0,
+      "depth_km": 10.0,
+      "latitude": 38.083,
+      "longitude": -0.9352,
+      "place": "0 km ESE of Orihuela, Spain",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000txjq"
+    },
+    {
+      "event_id": "us7000till",
+      "event_time": "2026-09-19T20:55:31.546000Z",
+      "magnitude": 4.4,
+      "depth_km": 270.169,
+      "latitude": 38.9023,
+      "longitude": 14.7957,
+      "place": "36 km N of Malfa, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000till"
+    },
+    {
+      "event_id": "us7000tevv",
+      "event_time": "2026-09-04T19:31:45.091000Z",
+      "magnitude": 4.2,
+      "depth_km": 8.769,
+      "latitude": 39.4652,
+      "longitude": 16.3207,
+      "place": "3 km ENE of Luzzi, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tevv"
+    },
+    {
+      "event_id": "us7000tcvf",
+      "event_time": "2026-08-29T22:35:22.099000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 40.1477,
+      "longitude": 19.8307,
+      "place": "8 km NE of Himarë, Albania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tcvf"
+    },
+    {
+      "event_id": "us6000tnd0",
+      "event_time": "2026-08-25T13:56:35.604000Z",
+      "magnitude": 4.4,
+      "depth_km": 14.528,
+      "latitude": 40.9533,
+      "longitude": 19.4568,
+      "place": "20 km W of Lushnjë, Albania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tnd0"
+    },
+    {
+      "event_id": "us6000tlmq",
+      "event_time": "2026-08-18T10:39:43.272000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 37.1044,
+      "longitude": -3.6657,
+      "place": "1 km WSW of Alhendín, Spain",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlmq"
+    },
+    {
+      "event_id": "us6000tlmc",
+      "event_time": "2026-08-18T09:34:37.451000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 37.098,
+      "longitude": -3.7294,
+      "place": "4 km NE of Escúzar, Spain",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tlmc"
+    },
+    {
+      "event_id": "us6000tllu",
+      "event_time": "2026-08-18T08:37:44.739000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": 37.1267,
+      "longitude": -3.6589,
+      "place": "1 km SE of Las Gabias, Spain",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tllu"
+    },
+    {
+      "event_id": "us6000tl58",
+      "event_time": "2026-08-16T03:49:25.722000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 44.0789,
+      "longitude": 10.0381,
+      "place": "0 km NE of Casano-Dogana-Isola, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tl58"
+    },
+    {
+      "event_id": "us7000td78",
+      "event_time": "2026-08-15T10:24:10.174000Z",
+      "magnitude": 3.6,
+      "depth_km": 10.0,
+      "latitude": 37.7523,
+      "longitude": 15.1467,
+      "place": "1 km NE of Sant'Alfio, Italy",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000td78"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 4,
+      "oldest_before": "2021-12-18",
+      "newest_before": "2026-11-21",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-13",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 4,
+            "newest": "2026-11-21T21:58:54.244000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/mediterranean_west/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "mediterranean_west",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.2944,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:36Z",
+  "started_at": "2026-12-12T09:43:35Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "taiwan_ryukyu",
+    "name": "Taiwán–Ryukyu",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      20,
+      32,
+      120,
+      132
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:36Z",
+    "day": "2026-12-12",
+    "region_id": "taiwan_ryukyu",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.5222222222222223,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:44Z",
+        "last_success": "2026-12-11T20:09:44Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:35Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/taiwan_ryukyu/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:37Z",
+        "last_success": "2026-12-11T20:09:37Z",
+        "records": 2825,
+        "freshness_hours": 816.0,
+        "coverage": 0.2777777777777778,
+        "quality": 0.24444444444444446,
+        "message": "5/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-12T09:43:35Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:35Z",
+        "last_success": "2026-12-12T09:43:35Z",
+        "records": 5,
+        "freshness_hours": 157.2490595738889,
+        "coverage": 0.08333333333333333,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-05T20:28:38.763000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:44Z",
+      "last_success": "2026-12-11T20:09:44Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:35Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/taiwan_ryukyu/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:37Z",
+      "last_success": "2026-12-11T20:09:37Z",
+      "records": 2825,
+      "freshness_hours": 816.0,
+      "coverage": 0.2777777777777778,
+      "quality": 0.24444444444444446,
+      "message": "5/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-12T09:43:35Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:35Z",
+      "last_success": "2026-12-12T09:43:35Z",
+      "records": 5,
+      "freshness_hours": 157.2490595738889,
+      "coverage": 0.08333333333333333,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-05T20:28:38.763000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 2526,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 8608,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 2494,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4408,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "00ec4122-5435-41c8-9722-68511081e4b2",
+      "created_at": "2026-12-06T13:50:14Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 487,
+      "negatives": 609,
+      "tp": 22,
+      "fp": 2,
+      "tn": 607,
+      "fn": 465,
+      "precision": 0.9166666666666666,
+      "recall": 0.045174537987679675,
+      "specificity": 0.9967159277504105,
+      "f1": 0.08610567514677105,
+      "auc": 0.5642855456988431,
+      "brier": 0.35653316181496364,
+      "base_brier": 0.24690230566360005,
+      "false_alarms_per_100_days": 0.18248175182481752,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":487,\"negatives\":609,\"tp\":22,\"fp\":2,\"tn\":607,\"fn\":465,\"precision\":0.9166666666666666,\"recall\":0.045174537987679675,\"specificity\":0.9967159277504105,\"f1\":0.08610567514677105,\"auc\":0.5642855456988431,\"brier\":0.35653316181496364,\"base_brier\":0.24690230566360005,\"false_alarms_per_100_days\":0.18248175182481752,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us6000ufzl",
+      "event_time": "2026-12-05T20:28:38.763000Z",
+      "magnitude": 4.6,
+      "depth_km": 74.381,
+      "latitude": 29.3134,
+      "longitude": 129.9919,
+      "place": "103 km NNE of Tatsugō, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl"
+    },
+    {
+      "event_id": "us6000ufua",
+      "event_time": "2026-12-05T01:55:25.543000Z",
+      "magnitude": 4.3,
+      "depth_km": 121.594,
+      "latitude": 25.5043,
+      "longitude": 124.8054,
+      "place": "92 km NNW of Hirara, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufua"
+    },
+    {
+      "event_id": "us6000uh9u",
+      "event_time": "2026-12-03T07:25:18.856000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 30.0007,
+      "longitude": 131.9446,
+      "place": "121 km SE of Nishinoomote, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9u"
+    },
+    {
+      "event_id": "us6000uezb",
+      "event_time": "2026-12-02T04:32:18.484000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 24.4446,
+      "longitude": 122.0069,
+      "place": "43 km SE of Yilan, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezb"
+    },
+    {
+      "event_id": "us6000ue97",
+      "event_time": "2026-11-29T04:17:11.625000Z",
+      "magnitude": 5.0,
+      "depth_km": 38.294,
+      "latitude": 26.3381,
+      "longitude": 127.3433,
+      "place": "36 km WNW of Naha, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97"
+    },
+    {
+      "event_id": "us6000udew",
+      "event_time": "2026-11-25T10:18:45.642000Z",
+      "magnitude": 4.3,
+      "depth_km": 46.912,
+      "latitude": 24.3005,
+      "longitude": 122.9622,
+      "place": "18 km SSW of Yonakuni, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udew"
+    },
+    {
+      "event_id": "us6000udef",
+      "event_time": "2026-11-25T08:47:16.394000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 21.8162,
+      "longitude": 121.5241,
+      "place": "83 km ESE of Hengchun, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udef"
+    },
+    {
+      "event_id": "us6000ud9h",
+      "event_time": "2026-11-24T16:41:01.365000Z",
+      "magnitude": 4.4,
+      "depth_km": 136.304,
+      "latitude": 31.8911,
+      "longitude": 130.8637,
+      "place": "15 km SW of Kobayashi, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9h"
+    },
+    {
+      "event_id": "us7000tyjz",
+      "event_time": "2026-11-16T13:32:26.280000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 26.9872,
+      "longitude": 129.6519,
+      "place": "104 km SE of Isen, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyjz"
+    },
+    {
+      "event_id": "us7000ty53",
+      "event_time": "2026-11-13T23:22:54.275000Z",
+      "magnitude": 4.6,
+      "depth_km": 39.759,
+      "latitude": 29.5697,
+      "longitude": 130.4708,
+      "place": "73 km S of Yudomari, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty53"
+    },
+    {
+      "event_id": "us6000ucas",
+      "event_time": "2026-11-12T04:04:22.066000Z",
+      "magnitude": 4.2,
+      "depth_km": 38.84,
+      "latitude": 29.0728,
+      "longitude": 130.4267,
+      "place": "106 km NE of Tatsugō, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucas"
+    },
+    {
+      "event_id": "us7000tx0v",
+      "event_time": "2026-11-09T02:12:19.097000Z",
+      "magnitude": 4.4,
+      "depth_km": 53.717,
+      "latitude": 29.6081,
+      "longitude": 130.3892,
+      "place": "70 km S of Yudomari, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx0v"
+    },
+    {
+      "event_id": "us7000twdk",
+      "event_time": "2026-11-06T00:37:40.930000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 22.6722,
+      "longitude": 121.1628,
+      "place": "76 km ENE of Donggang, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twdk"
+    },
+    {
+      "event_id": "us7000tva4",
+      "event_time": "2026-11-03T15:22:05.251000Z",
+      "magnitude": 4.3,
+      "depth_km": 14.817,
+      "latitude": 24.4261,
+      "longitude": 121.8419,
+      "place": "37 km SSE of Yilan, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tva4"
+    },
+    {
+      "event_id": "us7000txld",
+      "event_time": "2026-11-03T08:54:16.799000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 26.0778,
+      "longitude": 129.3847,
+      "place": "137 km ESE of Taira, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txld"
+    },
+    {
+      "event_id": "us7000tuxf",
+      "event_time": "2026-11-02T15:21:22.685000Z",
+      "magnitude": 4.3,
+      "depth_km": 148.284,
+      "latitude": 30.9784,
+      "longitude": 130.2379,
+      "place": "32 km SSW of Makurazaki, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuxf"
+    },
+    {
+      "event_id": "us7000tutf",
+      "event_time": "2026-11-02T02:23:08.669000Z",
+      "magnitude": 4.1,
+      "depth_km": 59.124,
+      "latitude": 24.2782,
+      "longitude": 122.2017,
+      "place": "69 km ENE of Hualien City, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tutf"
+    },
+    {
+      "event_id": "us7000tuqi",
+      "event_time": "2026-11-01T17:01:20.303000Z",
+      "magnitude": 4.7,
+      "depth_km": 35.55,
+      "latitude": 23.9023,
+      "longitude": 123.2967,
+      "place": "69 km SSE of Yonakuni, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuqi"
+    },
+    {
+      "event_id": "us7000tunq",
+      "event_time": "2026-11-01T08:20:07.612000Z",
+      "magnitude": 4.9,
+      "depth_km": 123.592,
+      "latitude": 24.8987,
+      "longitude": 122.075,
+      "place": "32 km SE of Jiufen, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tunq"
+    },
+    {
+      "event_id": "us7000tuey",
+      "event_time": "2026-10-30T21:15:19.834000Z",
+      "magnitude": 4.3,
+      "depth_km": 35.0,
+      "latitude": 30.3313,
+      "longitude": 131.0045,
+      "place": "34 km E of Koseda, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuey"
+    },
+    {
+      "event_id": "us7000tuej",
+      "event_time": "2026-10-30T20:26:45.691000Z",
+      "magnitude": 4.4,
+      "depth_km": 39.122,
+      "latitude": 30.383,
+      "longitude": 131.0782,
+      "place": "39 km S of Nishinoomote, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuej"
+    },
+    {
+      "event_id": "us7000ttms",
+      "event_time": "2026-10-28T07:53:33.932000Z",
+      "magnitude": 4.5,
+      "depth_km": 35.0,
+      "latitude": 24.3687,
+      "longitude": 125.0908,
+      "place": "51 km SE of Tarama, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttms"
+    },
+    {
+      "event_id": "us7000twjn",
+      "event_time": "2026-10-28T06:19:23.918000Z",
+      "magnitude": 4.5,
+      "depth_km": 38.643,
+      "latitude": 23.8619,
+      "longitude": 122.457,
+      "place": "86 km SW of Yonakuni, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twjn"
+    },
+    {
+      "event_id": "us6000u4qq",
+      "event_time": "2026-10-24T23:59:37.247000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": 31.7892,
+      "longitude": 131.8868,
+      "place": "46 km ESE of Miyazaki, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4qq"
+    },
+    {
+      "event_id": "us6000u4gs",
+      "event_time": "2026-10-23T20:58:01.497000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 23.7912,
+      "longitude": 121.9786,
+      "place": "43 km ESE of Hualien City, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4gs"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 5,
+      "oldest_before": "2021-12-07",
+      "newest_before": "2026-12-05",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-27",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 5,
+            "newest": "2026-12-05T20:28:38.763000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/taiwan_ryukyu/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "taiwan_ryukyu",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.5222,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

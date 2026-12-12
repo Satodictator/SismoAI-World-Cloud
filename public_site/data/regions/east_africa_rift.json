@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:07Z",
+  "started_at": "2026-12-12T09:43:06Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "east_africa_rift",
+    "name": "Rift de África Oriental",
+    "group": "Europa–África",
+    "bbox": [
+      -15,
+      16,
+      25,
+      45
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:07Z",
+    "day": "2026-12-12",
+    "region_id": "east_africa_rift",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.24444444444444444,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:47Z",
+        "last_success": "2026-12-11T20:09:47Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:06Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/east_africa_rift/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:41Z",
+        "last_success": "2026-12-11T20:09:41Z",
+        "records": 8317,
+        "freshness_hours": 648.0,
+        "coverage": 0.7222222222222222,
+        "quality": 0.6355555555555555,
+        "message": "13/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-12T09:43:06Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:06Z",
+        "last_success": "2026-12-12T09:43:06Z",
+        "records": 14,
+        "freshness_hours": 483.4096782119445,
+        "coverage": 0.15555555555555556,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-14\",\"end\":\"2026-12-12\",\"newest\":\"2026-11-22T06:18:31.424000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:47Z",
+      "last_success": "2026-12-11T20:09:47Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:06Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/east_africa_rift/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:41Z",
+      "last_success": "2026-12-11T20:09:41Z",
+      "records": 8317,
+      "freshness_hours": 648.0,
+      "coverage": 0.7222222222222222,
+      "quality": 0.6355555555555555,
+      "message": "13/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-12T09:43:06Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:06Z",
+      "last_success": "2026-12-12T09:43:06Z",
+      "records": 14,
+      "freshness_hours": 483.4096782119445,
+      "coverage": 0.15555555555555556,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-14\",\"end\":\"2026-12-12\",\"newest\":\"2026-11-22T06:18:31.424000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 668,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 22215,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 7365,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4408,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "f36da281-db45-405f-912b-5a1397463227",
+      "created_at": "2026-12-06T13:49:04Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 137,
+      "negatives": 959,
+      "tp": 14,
+      "fp": 5,
+      "tn": 954,
+      "fn": 123,
+      "precision": 0.7368421052631579,
+      "recall": 0.10218978102189781,
+      "specificity": 0.9947862356621481,
+      "f1": 0.1794871794871795,
+      "auc": 0.5416948920332159,
+      "brier": 0.11584685375793782,
+      "base_brier": 0.109375,
+      "false_alarms_per_100_days": 0.4562043795620438,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":137,\"negatives\":959,\"tp\":14,\"fp\":5,\"tn\":954,\"fn\":123,\"precision\":0.7368421052631579,\"recall\":0.10218978102189781,\"specificity\":0.9947862356621481,\"f1\":0.1794871794871795,\"auc\":0.5416948920332159,\"brier\":0.11584685375793782,\"base_brier\":0.109375,\"false_alarms_per_100_days\":0.4562043795620438,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us6000udyf",
+      "event_time": "2026-11-22T06:18:31.424000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -5.283,
+      "longitude": 34.8003,
+      "place": "16 km SSE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udyf"
+    },
+    {
+      "event_id": "us6000udr0",
+      "event_time": "2026-11-20T14:37:39.815000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": -5.3257,
+      "longitude": 34.9047,
+      "place": "26 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udr0"
+    },
+    {
+      "event_id": "us6000udpq",
+      "event_time": "2026-11-19T20:37:54.167000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -5.3455,
+      "longitude": 34.932,
+      "place": "29 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udpq"
+    },
+    {
+      "event_id": "us6000ubz7",
+      "event_time": "2026-11-19T12:07:46.292000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -5.3353,
+      "longitude": 34.9855,
+      "place": "32 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubz7"
+    },
+    {
+      "event_id": "us6000udp6",
+      "event_time": "2026-11-19T10:03:48.612000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -5.3005,
+      "longitude": 34.9613,
+      "place": "28 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udp6"
+    },
+    {
+      "event_id": "us6000uchl",
+      "event_time": "2026-11-19T06:10:26.550000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": -5.2927,
+      "longitude": 34.9389,
+      "place": "25 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchl"
+    },
+    {
+      "event_id": "us6000ubxg",
+      "event_time": "2026-11-19T02:11:23.115000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -5.5431,
+      "longitude": 35.0812,
+      "place": "36 km NNE of Kilimatinde, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubxg"
+    },
+    {
+      "event_id": "us6000ubxa",
+      "event_time": "2026-11-19T01:29:33.145000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -5.5109,
+      "longitude": 35.0903,
+      "place": "40 km NNE of Kilimatinde, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubxa"
+    },
+    {
+      "event_id": "us6000udh5",
+      "event_time": "2026-11-18T22:15:24.904000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": -5.4824,
+      "longitude": 35.203,
+      "place": "44 km N of Kintinku, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udh5"
+    },
+    {
+      "event_id": "us6000udgx",
+      "event_time": "2026-11-18T18:22:42.922000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -5.2077,
+      "longitude": 34.9844,
+      "place": "25 km ESE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udgx"
+    },
+    {
+      "event_id": "us7000tz2w",
+      "event_time": "2026-11-18T18:08:01.071000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -5.415,
+      "longitude": 35.0665,
+      "place": "45 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz2w"
+    },
+    {
+      "event_id": "us7000tz32",
+      "event_time": "2026-11-18T18:07:31.326000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": -5.4418,
+      "longitude": 35.0286,
+      "place": "44 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz32"
+    },
+    {
+      "event_id": "us6000udac",
+      "event_time": "2026-11-17T23:04:38.472000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 8.6841,
+      "longitude": 39.9374,
+      "place": "23 km S of Metahāra, Ethiopia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udac"
+    },
+    {
+      "event_id": "us7000tyyp",
+      "event_time": "2026-11-17T22:52:06.057000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 8.8658,
+      "longitude": 40.0035,
+      "place": "10 km ESE of Metahāra, Ethiopia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyyp"
+    },
+    {
+      "event_id": "us7000txi3",
+      "event_time": "2026-11-11T08:46:57.702000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -5.3181,
+      "longitude": 35.0504,
+      "place": "37 km ESE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txi3"
+    },
+    {
+      "event_id": "us7000tx42",
+      "event_time": "2026-11-08T22:07:19.580000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": -3.6055,
+      "longitude": 32.3057,
+      "place": "13 km ENE of Masumbwe, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx42"
+    },
+    {
+      "event_id": "us7000tw76",
+      "event_time": "2026-11-05T09:22:32.515000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": -3.4443,
+      "longitude": 32.1473,
+      "place": "21 km ENE of Ushirombo, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw76"
+    },
+    {
+      "event_id": "us7000ttp7",
+      "event_time": "2026-10-28T13:31:54.233000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 8.906,
+      "longitude": 40.0437,
+      "place": "13 km E of Metahāra, Ethiopia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttp7"
+    },
+    {
+      "event_id": "us6000u2qn",
+      "event_time": "2026-10-16T16:17:25.979000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -5.4619,
+      "longitude": 35.0134,
+      "place": "43 km N of Kilimatinde, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2qn"
+    },
+    {
+      "event_id": "us6000u4eb",
+      "event_time": "2026-10-16T10:26:37.296000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -5.275,
+      "longitude": 34.8345,
+      "place": "17 km SSE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4eb"
+    },
+    {
+      "event_id": "us6000u2ew",
+      "event_time": "2026-10-15T04:41:13.659000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 9.0444,
+      "longitude": 39.9519,
+      "place": "16 km NNE of Metahāra, Ethiopia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2ew"
+    },
+    {
+      "event_id": "us6000u466",
+      "event_time": "2026-10-14T11:30:42.437000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -5.3206,
+      "longitude": 34.9228,
+      "place": "26 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u466"
+    },
+    {
+      "event_id": "us6000u28e",
+      "event_time": "2026-10-14T09:16:18.854000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": -5.4363,
+      "longitude": 35.0241,
+      "place": "44 km SE of Ikungi, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u28e"
+    },
+    {
+      "event_id": "us6000u284",
+      "event_time": "2026-10-14T08:10:14.687000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": -5.4801,
+      "longitude": 35.0007,
+      "place": "41 km N of Kilimatinde, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u284"
+    },
+    {
+      "event_id": "us6000u3mv",
+      "event_time": "2026-10-11T17:08:25.845000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -4.534,
+      "longitude": 35.0644,
+      "place": "18 km S of Basotu, Tanzania",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3mv"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 14,
+      "oldest_before": "2021-12-09",
+      "newest_before": "2026-11-22",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-14",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 14,
+            "newest": "2026-11-22T06:18:31.424000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/east_africa_rift/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "east_africa_rift",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.2444,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

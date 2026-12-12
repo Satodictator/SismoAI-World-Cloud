@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:14Z",
+  "started_at": "2026-12-12T09:43:07Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "caribbean",
+    "name": "Caribe–La Española–Puerto Rico",
+    "group": "Americas",
+    "bbox": [
+      15,
+      23,
+      -76,
+      -59
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:14Z",
+    "day": "2026-12-12",
+    "region_id": "caribbean",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.7941666666666667,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 0.9666666666666667,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0,
+      "goes_lightning_control": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:08:44Z",
+        "last_success": "2026-12-11T20:08:44Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:12Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/caribbean/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:08:36Z",
+        "last_success": "2026-12-11T20:08:36Z",
+        "records": 6455,
+        "freshness_hours": 648.0,
+        "coverage": 0.7777777777777778,
+        "quality": 0.6844444444444444,
+        "message": "14/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:12Z",
+        "last_success": "2026-12-12T09:43:12Z",
+        "records": 17,
+        "freshness_hours": 0.00134173,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:08Z",
+        "last_success": "2026-12-12T09:43:08Z",
+        "records": 38,
+        "freshness_hours": 7.591421168333333,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-12T02:07:39.610000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:08:44Z",
+      "last_success": "2026-12-11T20:08:44Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:12Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/caribbean/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:08:36Z",
+      "last_success": "2026-12-11T20:08:36Z",
+      "records": 6455,
+      "freshness_hours": 648.0,
+      "coverage": 0.7777777777777778,
+      "quality": 0.6844444444444444,
+      "message": "14/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:12Z",
+      "last_success": "2026-12-12T09:43:12Z",
+      "records": 17,
+      "freshness_hours": 0.00134173,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:08Z",
+      "last_success": "2026-12-12T09:43:08Z",
+      "records": 38,
+      "freshness_hours": 7.591421168333333,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-12T02:07:39.610000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 10067,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 18573,
+    "dtrg_r_goes_files": 7126,
+    "dtrg_r_goes_daily": 147,
+    "dtrg_r_insar_scenes": 45243,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7410,
+    "dtrg_r_scores": 1235,
+    "dtrg_r_backtests": 21
+  },
+  "latest_backtest": [
+    {
+      "run_id": "3da274d1-f251-4b7d-9839-79271ac493a2",
+      "created_at": "2026-12-06T13:48:47Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 129,
+      "negatives": 967,
+      "tp": 0,
+      "fp": 0,
+      "tn": 967,
+      "fn": 129,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "auc": 0.5497342536254539,
+      "brier": 0.107692447082938,
+      "base_brier": 0.10384726810165566,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":129,\"negatives\":967,\"tp\":0,\"fp\":0,\"tn\":967,\"fn\":129,\"precision\":null,\"recall\":0.0,\"specificity\":1.0,\"f1\":null,\"auc\":0.5497342536254539,\"brier\":0.107692447082938,\"base_brier\":0.10384726810165566,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "pr71541418",
+      "event_time": "2026-12-12T02:07:39.610000Z",
+      "magnitude": 3.38,
+      "depth_km": 124.94,
+      "latitude": 18.207,
+      "longitude": -68.2836666666667,
+      "place": "39 km ESE of Boca de Yuma, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541418"
+    },
+    {
+      "event_id": "pr71541403",
+      "event_time": "2026-12-11T21:53:20.990000Z",
+      "magnitude": 2.65,
+      "depth_km": 61.78,
+      "latitude": 18.1501666666667,
+      "longitude": -67.2841666666667,
+      "place": "13 km NW of Puerto Real, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541403"
+    },
+    {
+      "event_id": "pr71541353",
+      "event_time": "2026-12-11T06:49:30.710000Z",
+      "magnitude": 2.72,
+      "depth_km": 7.69,
+      "latitude": 18.091,
+      "longitude": -67.164,
+      "place": "1 km WNW of Cabo Rojo, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541353"
+    },
+    {
+      "event_id": "pr2026345001",
+      "event_time": "2026-12-11T03:42:19.570000Z",
+      "magnitude": 3.55,
+      "depth_km": 129.0,
+      "latitude": 18.4986,
+      "longitude": -68.411,
+      "place": "9 km S of Punta Cana, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345001"
+    },
+    {
+      "event_id": "pr2026345000",
+      "event_time": "2026-12-11T02:41:14.250000Z",
+      "magnitude": 3.54,
+      "depth_km": 22.0,
+      "latitude": 18.0763,
+      "longitude": -65.3566,
+      "place": "12 km SE of Isabel Segunda, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345000"
+    },
+    {
+      "event_id": "pr2026345002",
+      "event_time": "2026-12-11T00:35:46.700000Z",
+      "magnitude": 3.85,
+      "depth_km": 92.0,
+      "latitude": 18.4195,
+      "longitude": -68.9716,
+      "place": "0 km S of La Romana, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026345002"
+    },
+    {
+      "event_id": "us7000u5hs",
+      "event_time": "2026-12-11T00:35:42.369000Z",
+      "magnitude": 3.2,
+      "depth_km": 10.0,
+      "latitude": 19.4054,
+      "longitude": -68.8398,
+      "place": "51 km NNE of Miches, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hs"
+    },
+    {
+      "event_id": "pr71541298",
+      "event_time": "2026-12-10T21:34:48.790000Z",
+      "magnitude": 3.25,
+      "depth_km": 71.81,
+      "latitude": 17.5888333333333,
+      "longitude": -64.5591666666667,
+      "place": "23 km SE of Christiansted, U.S. Virgin Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541298"
+    },
+    {
+      "event_id": "pr71541253",
+      "event_time": "2026-12-10T18:36:37.570000Z",
+      "magnitude": 3.05,
+      "depth_km": 20.89,
+      "latitude": 19.1568333333333,
+      "longitude": -67.1801666666667,
+      "place": "74 km N of San Antonio, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541253"
+    },
+    {
+      "event_id": "pr71541248",
+      "event_time": "2026-12-10T11:29:18.810000Z",
+      "magnitude": 2.66,
+      "depth_km": 7.5,
+      "latitude": 18.0896666666667,
+      "longitude": -67.1613333333333,
+      "place": "1 km WNW of Cabo Rojo, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541248"
+    },
+    {
+      "event_id": "pr71541233",
+      "event_time": "2026-12-10T05:25:59.170000Z",
+      "magnitude": 3.25,
+      "depth_km": 30.85,
+      "latitude": 18.884,
+      "longitude": -65.025,
+      "place": "60 km N of Charlotte Amalie, U.S. Virgin Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541233"
+    },
+    {
+      "event_id": "us6000uhc7",
+      "event_time": "2026-12-09T20:44:32.023000Z",
+      "magnitude": 2.8,
+      "depth_km": 7.942,
+      "latitude": 19.0605,
+      "longitude": -68.3565,
+      "place": "53 km N of Punta Cana, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc7"
+    },
+    {
+      "event_id": "pr71541213",
+      "event_time": "2026-12-09T15:39:36.510000Z",
+      "magnitude": 3.29,
+      "depth_km": 20.45,
+      "latitude": 18.9025,
+      "longitude": -64.9816666666667,
+      "place": "62 km N of Charlotte Amalie, U.S. Virgin Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541213"
+    },
+    {
+      "event_id": "pr71541193",
+      "event_time": "2026-12-09T11:41:24.950000Z",
+      "magnitude": 2.54,
+      "depth_km": 10.73,
+      "latitude": 17.8775,
+      "longitude": -66.41,
+      "place": "9 km S of Santa Isabel, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541193"
+    },
+    {
+      "event_id": "pr71541173",
+      "event_time": "2026-12-09T03:08:42.310000Z",
+      "magnitude": 3.28,
+      "depth_km": 39.83,
+      "latitude": 19.1506666666667,
+      "longitude": -64.5901666666667,
+      "place": "93 km NNE of Cruz Bay, U.S. Virgin Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541173"
+    },
+    {
+      "event_id": "pr2026343000",
+      "event_time": "2026-12-09T01:46:57.790000Z",
+      "magnitude": 3.81,
+      "depth_km": 103.0,
+      "latitude": 18.1416,
+      "longitude": -68.64,
+      "place": "26 km S of Boca de Yuma, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026343000"
+    },
+    {
+      "event_id": "pr71541103",
+      "event_time": "2026-12-08T06:51:01.970000Z",
+      "magnitude": 3.38,
+      "depth_km": 96.79,
+      "latitude": 18.3478333333333,
+      "longitude": -67.9656666666667,
+      "place": "53 km ESE of Punta Cana, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541103"
+    },
+    {
+      "event_id": "pr71541093",
+      "event_time": "2026-12-08T06:39:09.350000Z",
+      "magnitude": 2.82,
+      "depth_km": 8.01,
+      "latitude": 17.984,
+      "longitude": -65.4321666666667,
+      "place": "13 km SSE of Esperanza, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541093"
+    },
+    {
+      "event_id": "pr71541088",
+      "event_time": "2026-12-08T01:13:30.620000Z",
+      "magnitude": 2.5,
+      "depth_km": 17.84,
+      "latitude": 18.584,
+      "longitude": -66.9073333333333,
+      "place": "12 km NNE of Quebradillas, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541088"
+    },
+    {
+      "event_id": "pr71541078",
+      "event_time": "2026-12-07T19:37:14.730000Z",
+      "magnitude": 3.37,
+      "depth_km": 34.12,
+      "latitude": 18.0758333333333,
+      "longitude": -68.1155,
+      "place": "62 km ESE of Boca de Yuma, Dominican Republic",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541078"
+    },
+    {
+      "event_id": "pr71541063",
+      "event_time": "2026-12-07T19:11:13.890000Z",
+      "magnitude": 3.23,
+      "depth_km": 34.51,
+      "latitude": 19.1466666666667,
+      "longitude": -64.7538333333333,
+      "place": "90 km N of Cruz Bay, U.S. Virgin Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541063"
+    },
+    {
+      "event_id": "pr71541013",
+      "event_time": "2026-12-07T06:44:06.670000Z",
+      "magnitude": 2.85,
+      "depth_km": 8.41,
+      "latitude": 17.9248333333333,
+      "longitude": -66.8448333333333,
+      "place": "7 km SE of Maria Antonia, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541013"
+    },
+    {
+      "event_id": "pr71540998",
+      "event_time": "2026-12-07T05:26:33.880000Z",
+      "magnitude": 3.32,
+      "depth_km": 26.82,
+      "latitude": 18.2,
+      "longitude": -67.2613333333333,
+      "place": "12 km SW of La Playa, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540998"
+    },
+    {
+      "event_id": "pr71540978",
+      "event_time": "2026-12-06T23:11:35.810000Z",
+      "magnitude": 3.06,
+      "depth_km": 23.69,
+      "latitude": 19.0268333333333,
+      "longitude": -64.9638333333333,
+      "place": "75 km N of Charlotte Amalie, U.S. Virgin Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540978"
+    },
+    {
+      "event_id": "pr71540953",
+      "event_time": "2026-12-06T19:30:39.040000Z",
+      "magnitude": 3.02,
+      "depth_km": 17.17,
+      "latitude": 18.0276666666667,
+      "longitude": -66.8695,
+      "place": "1 km NNE of Palomas, Puerto Rico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540953"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 38,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-11",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-03",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 38,
+            "newest": "2026-12-12T02:07:39.610000Z"
+          }
+        }
+      ]
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 17,
+      "processed_files": 17,
+      "region_flashes": 0,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/caribbean/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "caribbean",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.7942,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 0.9667,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 0.0,
+          "goes_lightning_control": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

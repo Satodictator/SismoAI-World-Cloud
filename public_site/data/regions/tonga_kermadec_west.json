@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:38Z",
+  "started_at": "2026-12-12T09:43:37Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "tonga_kermadec_west",
+    "name": "Tonga–Kermadec Occidental",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      -38,
+      -10,
+      165,
+      180
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:38Z",
+    "day": "2026-12-12",
+    "region_id": "tonga_kermadec_west",
+    "iedc_raw": 3.238,
+    "iedc_provisional": 3.238,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.8611111111111112,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 3.2382
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:53Z",
+        "last_success": "2026-12-11T20:09:53Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:37Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/tonga_kermadec_west/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:48Z",
+        "last_success": "2026-12-11T20:09:48Z",
+        "records": 3347,
+        "freshness_hours": 792.0,
+        "coverage": 0.8571428571428571,
+        "quality": 0.7542857142857142,
+        "message": "6/7 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-12T09:43:37Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:37Z",
+        "last_success": "2026-12-12T09:43:37Z",
+        "records": 12,
+        "freshness_hours": 14.477738251111111,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T19:14:57.393000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:53Z",
+      "last_success": "2026-12-11T20:09:53Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:37Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/tonga_kermadec_west/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:48Z",
+      "last_success": "2026-12-11T20:09:48Z",
+      "records": 3347,
+      "freshness_hours": 792.0,
+      "coverage": 0.8571428571428571,
+      "quality": 0.7542857142857142,
+      "message": "6/7 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-12T09:43:37Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:37Z",
+      "last_success": "2026-12-12T09:43:37Z",
+      "records": 12,
+      "freshness_hours": 14.477738251111111,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T19:14:57.393000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 4816,
+    "dtrg_r_gnss_stations": 7,
+    "dtrg_r_gnss_obs": 9042,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 2442,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4408,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "598783ca-bd48-4d09-bf6d-c38cbafbeae8",
+      "created_at": "2026-12-06T13:50:29Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 447,
+      "negatives": 649,
+      "tp": 10,
+      "fp": 1,
+      "tn": 648,
+      "fn": 437,
+      "precision": 0.9090909090909091,
+      "recall": 0.02237136465324385,
+      "specificity": 0.9984591679506933,
+      "f1": 0.04366812227074236,
+      "auc": 0.5717003960662248,
+      "brier": 0.33690426973503623,
+      "base_brier": 0.24150777212424582,
+      "false_alarms_per_100_days": 0.09124087591240876,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":447,\"negatives\":649,\"tp\":10,\"fp\":1,\"tn\":648,\"fn\":437,\"precision\":0.9090909090909091,\"recall\":0.02237136465324385,\"specificity\":0.9984591679506933,\"f1\":0.04366812227074236,\"auc\":0.5717003960662248,\"brier\":0.33690426973503623,\"base_brier\":0.24150777212424582,\"false_alarms_per_100_days\":0.09124087591240876,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u5pa",
+      "event_time": "2026-12-11T19:14:57.393000Z",
+      "magnitude": 4.4,
+      "depth_km": 229.032,
+      "latitude": -37.1473,
+      "longitude": 176.7889,
+      "place": "74 km NNE of Maketu, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa"
+    },
+    {
+      "event_id": "us7000u5p8",
+      "event_time": "2026-12-11T19:02:14.164000Z",
+      "magnitude": 4.7,
+      "depth_km": 35.0,
+      "latitude": -20.8535,
+      "longitude": 169.231,
+      "place": "145 km S of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8"
+    },
+    {
+      "event_id": "us7000u5im",
+      "event_time": "2026-12-11T03:11:20.345000Z",
+      "magnitude": 4.6,
+      "depth_km": 601.711,
+      "latitude": -23.8559,
+      "longitude": 179.3795,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im"
+    },
+    {
+      "event_id": "us6000uhet",
+      "event_time": "2026-12-10T05:09:48.093000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -13.8232,
+      "longitude": 165.3717,
+      "place": "227 km NW of Port-Olry, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet"
+    },
+    {
+      "event_id": "us6000uhc0",
+      "event_time": "2026-12-09T20:21:12.165000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -16.7422,
+      "longitude": 167.0577,
+      "place": "80 km SSW of Lakatoro, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0"
+    },
+    {
+      "event_id": "us6000uhaa",
+      "event_time": "2026-12-09T16:47:26.248000Z",
+      "magnitude": 4.5,
+      "depth_km": 86.874,
+      "latitude": -22.3683,
+      "longitude": 171.0758,
+      "place": "southeast of the Loyalty Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa"
+    },
+    {
+      "event_id": "us6000uh9k",
+      "event_time": "2026-12-09T14:26:08.713000Z",
+      "magnitude": 4.5,
+      "depth_km": 510.008,
+      "latitude": -25.3327,
+      "longitude": 179.93,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k"
+    },
+    {
+      "event_id": "us6000ugxm",
+      "event_time": "2026-12-08T04:18:11.701000Z",
+      "magnitude": 4.9,
+      "depth_km": 208.9,
+      "latitude": -12.398,
+      "longitude": 166.98,
+      "place": "174 km NNW of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm"
+    },
+    {
+      "event_id": "us6000ug9d",
+      "event_time": "2026-12-07T11:08:53.405000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -13.9821,
+      "longitude": 165.8025,
+      "place": "180 km NW of Port-Olry, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d"
+    },
+    {
+      "event_id": "us6000ug7p",
+      "event_time": "2026-12-07T04:09:34.363000Z",
+      "magnitude": 4.8,
+      "depth_km": 35.0,
+      "latitude": -11.6247,
+      "longitude": 166.1964,
+      "place": "108 km SSE of Lata, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p"
+    },
+    {
+      "event_id": "us6000ug3n",
+      "event_time": "2026-12-06T12:47:38.883000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": -22.0207,
+      "longitude": 170.2432,
+      "place": "249 km ESE of Tadine, New Caledonia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
+    },
+    {
+      "event_id": "us6000ug33",
+      "event_time": "2026-12-05T23:40:22.242000Z",
+      "magnitude": 4.3,
+      "depth_km": 232.653,
+      "latitude": -17.3316,
+      "longitude": 168.4952,
+      "place": "48 km NNE of Port-Vila, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug33"
+    },
+    {
+      "event_id": "us6000uf06",
+      "event_time": "2026-12-02T07:01:52.301000Z",
+      "magnitude": 4.6,
+      "depth_km": 157.128,
+      "latitude": -19.1801,
+      "longitude": 168.9661,
+      "place": "51 km NW of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf06"
+    },
+    {
+      "event_id": "us6000uezw",
+      "event_time": "2026-12-02T06:02:43.034000Z",
+      "magnitude": 5.3,
+      "depth_km": 243.217,
+      "latitude": -18.8952,
+      "longitude": 169.3106,
+      "place": "71 km N of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw"
+    },
+    {
+      "event_id": "us6000uh02",
+      "event_time": "2026-12-01T22:04:40.615000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -35.9794,
+      "longitude": 178.3405,
+      "place": "179 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh02"
+    },
+    {
+      "event_id": "us6000ufau",
+      "event_time": "2026-12-01T21:55:24.563000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -35.9954,
+      "longitude": 178.3947,
+      "place": "178 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufau"
+    },
+    {
+      "event_id": "us6000uesn",
+      "event_time": "2026-12-01T09:26:47.046000Z",
+      "magnitude": 5.0,
+      "depth_km": 576.381,
+      "latitude": -23.5039,
+      "longitude": 179.0002,
+      "place": "south of the Fiji Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn"
+    },
+    {
+      "event_id": "us6000uek9",
+      "event_time": "2026-11-30T17:25:27.839000Z",
+      "magnitude": 4.7,
+      "depth_km": 179.682,
+      "latitude": -21.4435,
+      "longitude": 170.3679,
+      "place": "239 km SSE of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uek9"
+    },
+    {
+      "event_id": "us6000uehf",
+      "event_time": "2026-11-30T10:32:20.269000Z",
+      "magnitude": 5.0,
+      "depth_km": 294.788,
+      "latitude": -19.0523,
+      "longitude": 169.5922,
+      "place": "63 km NNE of Isangel, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf"
+    },
+    {
+      "event_id": "us6000uecw",
+      "event_time": "2026-11-29T20:29:07.811000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": -12.8423,
+      "longitude": 166.345,
+      "place": "173 km NW of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
+    },
+    {
+      "event_id": "us6000ue96",
+      "event_time": "2026-11-29T04:14:10.013000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -16.7684,
+      "longitude": 167.1811,
+      "place": "78 km SSW of Lakatoro, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96"
+    },
+    {
+      "event_id": "us6000ue8s",
+      "event_time": "2026-11-29T02:27:59.301000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -35.9585,
+      "longitude": 178.4101,
+      "place": "182 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s"
+    },
+    {
+      "event_id": "us6000ue7w",
+      "event_time": "2026-11-28T23:31:36.279000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -13.8795,
+      "longitude": 169.4471,
+      "place": "204 km E of Sola, Vanuatu",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w"
+    },
+    {
+      "event_id": "us6000ue52",
+      "event_time": "2026-11-28T17:38:14.430000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": -36.0716,
+      "longitude": 178.3801,
+      "place": "169 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
+    },
+    {
+      "event_id": "us6000ue4w",
+      "event_time": "2026-11-28T17:10:04.081000Z",
+      "magnitude": 5.5,
+      "depth_km": 10.0,
+      "latitude": -35.8894,
+      "longitude": 178.3801,
+      "place": "189 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 12,
+      "oldest_before": "2021-12-07",
+      "newest_before": "2026-12-11",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-03",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 12,
+            "newest": "2026-12-11T19:14:57.393000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/tonga_kermadec_west/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "tonga_kermadec_west",
+        "iedc_raw": 3.238,
+        "iedc_provisional": 3.238,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.8611,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 3.2382
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

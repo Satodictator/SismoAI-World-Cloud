@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:20Z",
+  "started_at": "2026-12-12T09:43:15Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "cascadia",
+    "name": "Cascadia",
+    "group": "Americas",
+    "bbox": [
+      40,
+      52,
+      -132,
+      -120
+    ],
+    "min_magnitude": 2.0,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:20Z",
+    "day": "2026-12-12",
+    "region_id": "cascadia",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.7677777777777778,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 0.8611111111111112,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0,
+      "goes_lightning_control": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:08:30Z",
+        "last_success": "2026-12-11T20:08:30Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:18Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/cascadia/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:08:19Z",
+        "last_success": "2026-12-11T20:08:19Z",
+        "records": 9932,
+        "freshness_hours": 648.0,
+        "coverage": 0.875,
+        "quality": 0.77,
+        "message": "21/24 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:18Z",
+        "last_success": "2026-12-12T09:43:18Z",
+        "records": 17,
+        "freshness_hours": 0.0009182858333333333,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:16Z",
+        "last_success": "2026-12-12T09:43:16Z",
+        "records": 15,
+        "freshness_hours": 10.505528310555556,
+        "coverage": 0.05555555555555555,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-02\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T23:12:56.180000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:08:30Z",
+      "last_success": "2026-12-11T20:08:30Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:18Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/cascadia/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:08:19Z",
+      "last_success": "2026-12-11T20:08:19Z",
+      "records": 9932,
+      "freshness_hours": 648.0,
+      "coverage": 0.875,
+      "quality": 0.77,
+      "message": "21/24 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:18Z",
+      "last_success": "2026-12-12T09:43:18Z",
+      "records": 17,
+      "freshness_hours": 0.0009182858333333333,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:16Z",
+      "last_success": "2026-12-12T09:43:16Z",
+      "records": 15,
+      "freshness_hours": 10.505528310555556,
+      "coverage": 0.05555555555555555,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-02\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T23:12:56.180000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 5589,
+    "dtrg_r_gnss_stations": 24,
+    "dtrg_r_gnss_obs": 31801,
+    "dtrg_r_goes_files": 7123,
+    "dtrg_r_goes_daily": 147,
+    "dtrg_r_insar_scenes": 43506,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7410,
+    "dtrg_r_scores": 1235,
+    "dtrg_r_backtests": 21
+  },
+  "latest_backtest": [
+    {
+      "run_id": "60c775c6-966b-4b87-9ce1-b1821474cdf1",
+      "created_at": "2026-12-06T13:47:20Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 169,
+      "negatives": 927,
+      "tp": 11,
+      "fp": 3,
+      "tn": 924,
+      "fn": 158,
+      "precision": 0.7857142857142857,
+      "recall": 0.0650887573964497,
+      "specificity": 0.9967637540453075,
+      "f1": 0.12021857923497267,
+      "auc": 0.5450074363442549,
+      "brier": 0.1366468840882299,
+      "base_brier": 0.1304203407214001,
+      "false_alarms_per_100_days": 0.2737226277372263,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":169,\"negatives\":927,\"tp\":11,\"fp\":3,\"tn\":924,\"fn\":158,\"precision\":0.7857142857142857,\"recall\":0.0650887573964497,\"specificity\":0.9967637540453075,\"f1\":0.12021857923497267,\"auc\":0.5450074363442549,\"brier\":0.1366468840882299,\"base_brier\":0.1304203407214001,\"false_alarms_per_100_days\":0.2737226277372263,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "uw714148272",
+      "event_time": "2026-12-11T23:12:56.180000Z",
+      "magnitude": 2.16,
+      "depth_km": 30.48,
+      "latitude": 48.189,
+      "longitude": -122.454333333333,
+      "place": "5 km ENE of Camano, Washington",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714148272"
+    },
+    {
+      "event_id": "nc75476446",
+      "event_time": "2026-12-10T17:25:17.570000Z",
+      "magnitude": 2.48,
+      "depth_km": 9.38000011444092,
+      "latitude": 40.283332824707,
+      "longitude": -124.567337036133,
+      "place": "24 km W of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75476446"
+    },
+    {
+      "event_id": "uw714146292",
+      "event_time": "2026-12-10T02:29:54.660000Z",
+      "magnitude": 2.33,
+      "depth_km": 25.36,
+      "latitude": 47.8481666666667,
+      "longitude": -122.541333333333,
+      "place": "6 km NNW of Kingston, Washington",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146292"
+    },
+    {
+      "event_id": "uw714146142",
+      "event_time": "2026-12-09T06:36:20.980000Z",
+      "magnitude": 2.04,
+      "depth_km": 12.25,
+      "latitude": 48.8781666666667,
+      "longitude": -122.163166666667,
+      "place": "4 km SSW of Kendall, Washington",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146142"
+    },
+    {
+      "event_id": "nc75475421",
+      "event_time": "2026-12-08T16:45:23.070000Z",
+      "magnitude": 2.38,
+      "depth_km": -0.879999995231628,
+      "latitude": 40.1318321228027,
+      "longitude": -122.699165344238,
+      "place": "28 km WNW of Rancho Tehama Reserve, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75475421"
+    },
+    {
+      "event_id": "uw714146551",
+      "event_time": "2026-12-08T08:19:47.660000Z",
+      "magnitude": 2.22,
+      "depth_km": 67.96,
+      "latitude": 45.9915,
+      "longitude": -124.981666666667,
+      "place": "79 km W of Cannon Beach, Oregon",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146551"
+    },
+    {
+      "event_id": "uw714146381",
+      "event_time": "2026-12-07T19:40:19.660000Z",
+      "magnitude": 2.45,
+      "depth_km": 12.8,
+      "latitude": 46.3338333333333,
+      "longitude": -122.386333333333,
+      "place": "23 km SSE of Mossyrock, Washington",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146381"
+    },
+    {
+      "event_id": "uw714146151",
+      "event_time": "2026-12-06T22:14:51.360000Z",
+      "magnitude": 2.05,
+      "depth_km": -0.36,
+      "latitude": 49.3305,
+      "longitude": -120.498833333333,
+      "place": "14 km S of Princeton, Canada",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714146151"
+    },
+    {
+      "event_id": "nc75474176",
+      "event_time": "2026-12-06T01:40:00.480000Z",
+      "magnitude": 2.4,
+      "depth_km": -0.319999992847443,
+      "latitude": 40.2101669311523,
+      "longitude": -124.772163391113,
+      "place": "43 km WSW of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474176"
+    },
+    {
+      "event_id": "nc75473841",
+      "event_time": "2026-12-05T04:28:48.380000Z",
+      "magnitude": 2.01,
+      "depth_km": 4.01000022888184,
+      "latitude": 40.9306678771973,
+      "longitude": -122.264167785645,
+      "place": "29 km NNE of Shasta Lake, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473841"
+    },
+    {
+      "event_id": "nc75473831",
+      "event_time": "2026-12-05T03:37:00.400000Z",
+      "magnitude": 2.16,
+      "depth_km": 12.4700002670288,
+      "latitude": 40.2013320922852,
+      "longitude": -124.567665100098,
+      "place": "28 km WSW of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473831"
+    },
+    {
+      "event_id": "nc75473166",
+      "event_time": "2026-12-03T15:22:19.830000Z",
+      "magnitude": 3.47,
+      "depth_km": 10.75,
+      "latitude": 40.3288345336914,
+      "longitude": -124.841331481934,
+      "place": "47 km W of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473166"
+    },
+    {
+      "event_id": "nc75473151",
+      "event_time": "2026-12-03T14:57:34.100000Z",
+      "magnitude": 3.29,
+      "depth_km": 16.1000003814697,
+      "latitude": 40.3293342590332,
+      "longitude": -124.790664672852,
+      "place": "43 km W of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473151"
+    },
+    {
+      "event_id": "nc75472621",
+      "event_time": "2026-12-02T02:46:38.820000Z",
+      "magnitude": 2.39,
+      "depth_km": 29.53,
+      "latitude": 40.4308333333333,
+      "longitude": -123.7665,
+      "place": "30 km ESE of Rio Dell, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472621"
+    },
+    {
+      "event_id": "nc75472601",
+      "event_time": "2026-12-02T01:35:25.560000Z",
+      "magnitude": 2.69,
+      "depth_km": 21.77,
+      "latitude": 40.5948333333333,
+      "longitude": -125.247166666667,
+      "place": "83 km W of Ferndale, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75472601"
+    },
+    {
+      "event_id": "us6000uesm",
+      "event_time": "2026-12-01T09:07:15.109000Z",
+      "magnitude": 3.9,
+      "depth_km": 10.0,
+      "latitude": 43.7163,
+      "longitude": -127.8353,
+      "place": "285 km WNW of Bandon, Oregon",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesm"
+    },
+    {
+      "event_id": "uw714144321",
+      "event_time": "2026-11-30T20:19:01.360000Z",
+      "magnitude": 2.02,
+      "depth_km": -1.53,
+      "latitude": 44.283,
+      "longitude": -121.349333333333,
+      "place": "14 km W of Redmond, Oregon",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714144321"
+    },
+    {
+      "event_id": "nc75471581",
+      "event_time": "2026-11-29T23:37:42.750000Z",
+      "magnitude": 3.01,
+      "depth_km": 10.0,
+      "latitude": 40.3983333333333,
+      "longitude": -125.463833333333,
+      "place": "100 km W of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471581"
+    },
+    {
+      "event_id": "nc75471176",
+      "event_time": "2026-11-29T03:55:48.850000Z",
+      "magnitude": 2.42,
+      "depth_km": 10.0,
+      "latitude": 40.3633333333333,
+      "longitude": -125.12,
+      "place": "71 km W of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75471176"
+    },
+    {
+      "event_id": "nc75470976",
+      "event_time": "2026-11-28T19:41:40.690000Z",
+      "magnitude": 2.81,
+      "depth_km": 20.75,
+      "latitude": 40.2855,
+      "longitude": -124.5285,
+      "place": "21 km WSW of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75470976"
+    },
+    {
+      "event_id": "nc75470926",
+      "event_time": "2026-11-28T18:07:44.930000Z",
+      "magnitude": 2.62,
+      "depth_km": 39.5,
+      "latitude": 41.2138333333333,
+      "longitude": -123.404166666667,
+      "place": "19 km SSE of Somes Bar, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75470926"
+    },
+    {
+      "event_id": "nc75470036",
+      "event_time": "2026-11-27T13:21:24.010000Z",
+      "magnitude": 2.59,
+      "depth_km": 22.93,
+      "latitude": 40.4525,
+      "longitude": -124.695333333333,
+      "place": "38 km WNW of Petrolia, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75470036"
+    },
+    {
+      "event_id": "uw714143031",
+      "event_time": "2026-11-26T23:30:50.980000Z",
+      "magnitude": 2.24,
+      "depth_km": -0.9,
+      "latitude": 46.6858333333333,
+      "longitude": -121.064666666667,
+      "place": "17 km SSW of Nile, Washington",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714143031"
+    },
+    {
+      "event_id": "nc75469706",
+      "event_time": "2026-11-26T19:06:26.610000Z",
+      "magnitude": 2.05,
+      "depth_km": 5.29,
+      "latitude": 40.2331666666667,
+      "longitude": -121.1515,
+      "place": "3 km N of Prattville, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75469706"
+    },
+    {
+      "event_id": "nc75469411",
+      "event_time": "2026-11-26T05:08:25.210000Z",
+      "magnitude": 2.79,
+      "depth_km": 17.29,
+      "latitude": 40.5496666666667,
+      "longitude": -124.2975,
+      "place": "4 km SW of Ferndale, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75469411"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 15,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-10",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-02",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 15,
+            "newest": "2026-12-11T23:12:56.180000Z"
+          }
+        }
+      ]
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 17,
+      "processed_files": 17,
+      "region_flashes": 0,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/cascadia/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "cascadia",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.7678,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 0.8611,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 0.0,
+          "goes_lightning_control": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

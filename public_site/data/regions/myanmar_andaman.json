@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:34Z",
+  "started_at": "2026-12-12T09:43:32Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "myanmar_andaman",
+    "name": "Myanmar–Andamán",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      5,
+      29,
+      90,
+      102
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:34Z",
+    "day": "2026-12-12",
+    "region_id": "myanmar_andaman",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.4111111111111111,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:32Z",
+        "last_success": "2026-12-11T20:09:32Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:33Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/myanmar_andaman/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:25Z",
+        "last_success": "2026-12-11T20:09:25Z",
+        "records": 9673,
+        "freshness_hours": 648.0,
+        "coverage": 0.875,
+        "quality": 0.77,
+        "message": "14/16 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-12T09:43:33Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:33Z",
+        "last_success": "2026-12-12T09:43:33Z",
+        "records": 3,
+        "freshness_hours": 27.94400107888889,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T05:46:54.753000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:32Z",
+      "last_success": "2026-12-11T20:09:32Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:33Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/myanmar_andaman/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:25Z",
+      "last_success": "2026-12-11T20:09:25Z",
+      "records": 9673,
+      "freshness_hours": 648.0,
+      "coverage": 0.875,
+      "quality": 0.77,
+      "message": "14/16 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-12T09:43:33Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:33Z",
+      "last_success": "2026-12-12T09:43:33Z",
+      "records": 3,
+      "freshness_hours": 27.94400107888889,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T05:46:54.753000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 1208,
+    "dtrg_r_gnss_stations": 16,
+    "dtrg_r_gnss_obs": 24984,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 4969,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4408,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "5652cf6f-6268-4c31-9497-48367261cbcb",
+      "created_at": "2026-12-06T13:48:52Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 326,
+      "negatives": 770,
+      "tp": 2,
+      "fp": 3,
+      "tn": 767,
+      "fn": 324,
+      "precision": 0.4,
+      "recall": 0.006134969325153374,
+      "specificity": 0.9961038961038962,
+      "f1": 0.012084592145015106,
+      "auc": 0.5861445303163094,
+      "brier": 0.24894287000337645,
+      "base_brier": 0.2089715754701891,
+      "false_alarms_per_100_days": 0.2737226277372263,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":326,\"negatives\":770,\"tp\":2,\"fp\":3,\"tn\":767,\"fn\":324,\"precision\":0.4,\"recall\":0.006134969325153374,\"specificity\":0.9961038961038962,\"f1\":0.012084592145015106,\"auc\":0.5861445303163094,\"brier\":0.24894287000337645,\"base_brier\":0.2089715754701891,\"false_alarms_per_100_days\":0.2737226277372263,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u5je",
+      "event_time": "2026-12-11T05:46:54.753000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": 28.4659,
+      "longitude": 94.5294,
+      "place": "16 km ESE of Shi Yomi, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
+    },
+    {
+      "event_id": "us6000uhau",
+      "event_time": "2026-12-09T17:32:00.651000Z",
+      "magnitude": 4.6,
+      "depth_km": 106.585,
+      "latitude": 25.2015,
+      "longitude": 95.0957,
+      "place": "79 km SE of Phek, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau"
+    },
+    {
+      "event_id": "us6000ug0b",
+      "event_time": "2026-12-05T22:55:10.097000Z",
+      "magnitude": 4.1,
+      "depth_km": 95.917,
+      "latitude": 25.9402,
+      "longitude": 95.929,
+      "place": "92 km WSW of Sarupathar, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug0b"
+    },
+    {
+      "event_id": "us6000ue1b",
+      "event_time": "2026-11-28T01:17:42.716000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": 22.257,
+      "longitude": 101.7324,
+      "place": "74 km NNW of Phôngsali, Laos",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
+    },
+    {
+      "event_id": "us7000tyeu",
+      "event_time": "2026-11-15T14:32:03.512000Z",
+      "magnitude": 4.4,
+      "depth_km": 80.226,
+      "latitude": 19.9902,
+      "longitude": 94.6731,
+      "place": "29 km SW of Minbu, Burma (Myanmar)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyeu"
+    },
+    {
+      "event_id": "us7000twqr",
+      "event_time": "2026-11-07T06:54:07.341000Z",
+      "magnitude": 4.5,
+      "depth_km": 83.138,
+      "latitude": 6.0594,
+      "longitude": 94.8483,
+      "place": "55 km WNW of Sabang, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twqr"
+    },
+    {
+      "event_id": "us7000ty1e",
+      "event_time": "2026-11-06T01:14:41.211000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 18.7362,
+      "longitude": 94.9603,
+      "place": "29 km WSW of Pyay, Burma (Myanmar)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty1e"
+    },
+    {
+      "event_id": "us7000tv3l",
+      "event_time": "2026-11-03T05:23:43.498000Z",
+      "magnitude": 4.5,
+      "depth_km": 110.59,
+      "latitude": 23.604,
+      "longitude": 94.6839,
+      "place": "28 km E of Mawlaik, Burma (Myanmar)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tv3l"
+    },
+    {
+      "event_id": "us7000tuzg",
+      "event_time": "2026-11-02T20:18:36.054000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 25.4474,
+      "longitude": 101.6881,
+      "place": "86 km E of Xiazhuang, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuzg"
+    },
+    {
+      "event_id": "us7000txjr",
+      "event_time": "2026-11-02T07:21:03.247000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 27.9351,
+      "longitude": 100.308,
+      "place": "37 km WNW of Yongning, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txjr"
+    },
+    {
+      "event_id": "us7000tty7",
+      "event_time": "2026-10-29T08:49:42.262000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": 13.3213,
+      "longitude": 91.6285,
+      "place": "214 km NNW of Bamboo Flat, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tty7"
+    },
+    {
+      "event_id": "us7000ttii",
+      "event_time": "2026-10-27T17:22:45.478000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 14.2825,
+      "longitude": 93.0886,
+      "place": "288 km N of Bamboo Flat, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttii"
+    },
+    {
+      "event_id": "us7000tw0r",
+      "event_time": "2026-10-25T23:37:33.625000Z",
+      "magnitude": 4.1,
+      "depth_km": 92.091,
+      "latitude": 24.8255,
+      "longitude": 94.7994,
+      "place": "77 km ENE of Yairipok, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw0r"
+    },
+    {
+      "event_id": "us6000u4lz",
+      "event_time": "2026-10-24T10:16:23.693000Z",
+      "magnitude": 4.4,
+      "depth_km": 105.638,
+      "latitude": 22.926,
+      "longitude": 94.5231,
+      "place": "80 km S of Mawlaik, Burma (Myanmar)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4lz"
+    },
+    {
+      "event_id": "us7000tv79",
+      "event_time": "2026-10-24T10:06:43.864000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 21.6315,
+      "longitude": 95.4698,
+      "place": "20 km NNE of Myingyan, Burma (Myanmar)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tv79"
+    },
+    {
+      "event_id": "us6000u4f5",
+      "event_time": "2026-10-23T17:06:24.571000Z",
+      "magnitude": 4.6,
+      "depth_km": 110.315,
+      "latitude": 25.9964,
+      "longitude": 95.7372,
+      "place": "96 km ESE of Tuensang, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4f5"
+    },
+    {
+      "event_id": "us6000u49a",
+      "event_time": "2026-10-23T02:17:01.475000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 27.9707,
+      "longitude": 100.5857,
+      "place": "17 km NNW of Yongning, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u49a"
+    },
+    {
+      "event_id": "us7000ttr0",
+      "event_time": "2026-10-19T06:29:43.292000Z",
+      "magnitude": 4.7,
+      "depth_km": 44.344,
+      "latitude": 23.3218,
+      "longitude": 93.2135,
+      "place": "10 km SE of Khawhai, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttr0"
+    },
+    {
+      "event_id": "us6000u321",
+      "event_time": "2026-10-17T21:08:23.937000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 21.8928,
+      "longitude": 99.0928,
+      "place": "72 km WSW of Nuofu, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u321"
+    },
+    {
+      "event_id": "us7000tthn",
+      "event_time": "2026-10-17T09:42:58.499000Z",
+      "magnitude": 4.3,
+      "depth_km": 36.758,
+      "latitude": 9.5769,
+      "longitude": 92.6416,
+      "place": "231 km S of Port Blair, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tthn"
+    },
+    {
+      "event_id": "us6000u46c",
+      "event_time": "2026-10-14T18:02:18.141000Z",
+      "magnitude": 4.4,
+      "depth_km": 15.786,
+      "latitude": 13.3026,
+      "longitude": 92.5017,
+      "place": "178 km N of Bamboo Flat, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u46c"
+    },
+    {
+      "event_id": "us6000u1sk",
+      "event_time": "2026-10-12T15:37:19.261000Z",
+      "magnitude": 4.6,
+      "depth_km": 70.854,
+      "latitude": 10.2284,
+      "longitude": 93.0109,
+      "place": "161 km S of Port Blair, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1sk"
+    },
+    {
+      "event_id": "us6000u1nr",
+      "event_time": "2026-10-12T01:28:19.910000Z",
+      "magnitude": 4.6,
+      "depth_km": 74.25,
+      "latitude": 24.6284,
+      "longitude": 94.439,
+      "place": "38 km E of Wāngjing, India",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1nr"
+    },
+    {
+      "event_id": "us6000u1d3",
+      "event_time": "2026-10-10T01:23:33.986000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 22.016,
+      "longitude": 99.098,
+      "place": "66 km WSW of Nuofu, China",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1d3"
+    },
+    {
+      "event_id": "us6000u0x2",
+      "event_time": "2026-10-08T07:45:11.354000Z",
+      "magnitude": 4.5,
+      "depth_km": 88.608,
+      "latitude": 5.4566,
+      "longitude": 94.7022,
+      "place": "70 km W of Banda Aceh, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0x2"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 3,
+      "oldest_before": "2021-12-10",
+      "newest_before": "2026-12-11",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-03",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 3,
+            "newest": "2026-12-11T05:46:54.753000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/myanmar_andaman/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "myanmar_andaman",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.4111,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:30Z",
+  "started_at": "2026-12-12T09:43:26Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "scotia_sandwich",
+    "name": "Scotia–Sandwich del Sur",
+    "group": "Americas",
+    "bbox": [
+      -63,
+      -48,
+      -65,
+      -15
+    ],
+    "min_magnitude": 3.5,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:30Z",
+    "day": "2026-12-12",
+    "region_id": "scotia_sandwich",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.5888888888888889,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:09:06Z",
+        "last_success": "2026-12-11T20:09:06Z",
+        "records": 626,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "626 escenas/productos SAR; 126 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":126,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:29Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/scotia_sandwich/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:08:56Z",
+        "last_success": "2026-12-11T20:08:56Z",
+        "records": 3913,
+        "freshness_hours": 648.0,
+        "coverage": 0.75,
+        "quality": 0.66,
+        "message": "9/12 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:29Z",
+        "last_success": "2026-12-12T09:43:29Z",
+        "records": 17,
+        "freshness_hours": 0.0008689130555555555,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:26Z",
+        "last_success": "2026-12-12T09:43:26Z",
+        "records": 4,
+        "freshness_hours": 167.32941175805556,
+        "coverage": 0.08333333333333333,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-05T10:23:40.873000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:09:06Z",
+      "last_success": "2026-12-11T20:09:06Z",
+      "records": 626,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "626 escenas/productos SAR; 126 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":126,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:29Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/scotia_sandwich/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:08:56Z",
+      "last_success": "2026-12-11T20:08:56Z",
+      "records": 3913,
+      "freshness_hours": 648.0,
+      "coverage": 0.75,
+      "quality": 0.66,
+      "message": "9/12 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:29Z",
+      "last_success": "2026-12-12T09:43:29Z",
+      "records": 17,
+      "freshness_hours": 0.0008689130555555555,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:26Z",
+      "last_success": "2026-12-12T09:43:26Z",
+      "records": 4,
+      "freshness_hours": 167.32941175805556,
+      "coverage": 0.08333333333333333,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-11-27\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-05T10:23:40.873000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 2075,
+    "dtrg_r_gnss_stations": 12,
+    "dtrg_r_gnss_obs": 12267,
+    "dtrg_r_goes_files": 448,
+    "dtrg_r_goes_daily": 14,
+    "dtrg_r_insar_scenes": 1484,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 6612,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "11676933-cf67-440e-a07f-b6fbd2bf2332",
+      "created_at": "2026-12-06T13:48:22Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 246,
+      "negatives": 850,
+      "tp": 0,
+      "fp": 4,
+      "tn": 846,
+      "fn": 246,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9952941176470588,
+      "f1": null,
+      "auc": 0.4809660449545672,
+      "brier": 0.20547763465100347,
+      "base_brier": 0.1740736054131793,
+      "false_alarms_per_100_days": 0.36496350364963503,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":246,\"negatives\":850,\"tp\":0,\"fp\":4,\"tn\":846,\"fn\":246,\"precision\":0.0,\"recall\":0.0,\"specificity\":0.9952941176470588,\"f1\":null,\"auc\":0.4809660449545672,\"brier\":0.20547763465100347,\"base_brier\":0.1740736054131793,\"false_alarms_per_100_days\":0.36496350364963503,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u5mg",
+      "event_time": "2026-12-05T10:23:40.873000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -59.3787,
+      "longitude": -24.5172,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mg"
+    },
+    {
+      "event_id": "us6000ufwp",
+      "event_time": "2026-12-05T09:17:38.563000Z",
+      "magnitude": 4.7,
+      "depth_km": 106.764,
+      "latitude": -58.0236,
+      "longitude": -25.8486,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp"
+    },
+    {
+      "event_id": "us6000ufl5",
+      "event_time": "2026-12-04T09:18:08.230000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -59.6402,
+      "longitude": -23.9314,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5"
+    },
+    {
+      "event_id": "us6000uemg",
+      "event_time": "2026-11-30T21:52:36.651000Z",
+      "magnitude": 5.0,
+      "depth_km": 115.743,
+      "latitude": -58.2673,
+      "longitude": -26.227,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uemg"
+    },
+    {
+      "event_id": "us6000ucz2",
+      "event_time": "2026-11-23T15:10:58.273000Z",
+      "magnitude": 4.7,
+      "depth_km": 105.343,
+      "latitude": -57.3496,
+      "longitude": -25.98,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucz2"
+    },
+    {
+      "event_id": "us6000udqu",
+      "event_time": "2026-11-20T08:45:40.725000Z",
+      "magnitude": 4.2,
+      "depth_km": 128.882,
+      "latitude": -57.9943,
+      "longitude": -26.3399,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udqu"
+    },
+    {
+      "event_id": "us6000uc2q",
+      "event_time": "2026-11-19T20:07:49.383000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": -55.0035,
+      "longitude": -33.5069,
+      "place": "South Georgia Island region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc2q"
+    },
+    {
+      "event_id": "us6000ubzn",
+      "event_time": "2026-11-19T13:04:33.442000Z",
+      "magnitude": 4.7,
+      "depth_km": 35.0,
+      "latitude": -55.6177,
+      "longitude": -28.3232,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubzn"
+    },
+    {
+      "event_id": "us6000uchr",
+      "event_time": "2026-11-19T08:35:25.739000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": -60.442,
+      "longitude": -31.9647,
+      "place": "Scotia Sea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchr"
+    },
+    {
+      "event_id": "us6000uczf",
+      "event_time": "2026-11-15T04:02:20.087000Z",
+      "magnitude": 4.5,
+      "depth_km": 110.59,
+      "latitude": -56.0246,
+      "longitude": -27.6696,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uczf"
+    },
+    {
+      "event_id": "us7000ty3q",
+      "event_time": "2026-11-13T19:04:07.703000Z",
+      "magnitude": 5.1,
+      "depth_km": 63.81,
+      "latitude": -58.962,
+      "longitude": -25.7253,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty3q"
+    },
+    {
+      "event_id": "us7000txqr",
+      "event_time": "2026-11-12T03:45:53.154000Z",
+      "magnitude": 5.4,
+      "depth_km": 89.956,
+      "latitude": -59.0022,
+      "longitude": -25.8019,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txqr"
+    },
+    {
+      "event_id": "us7000txjg",
+      "event_time": "2026-11-11T15:39:26.868000Z",
+      "magnitude": 5.1,
+      "depth_km": 115.283,
+      "latitude": -56.0392,
+      "longitude": -27.8219,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txjg"
+    },
+    {
+      "event_id": "us7000tx9y",
+      "event_time": "2026-11-09T23:40:12.885000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -56.7629,
+      "longitude": -23.7916,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx9y"
+    },
+    {
+      "event_id": "us7000twqw",
+      "event_time": "2026-11-07T07:14:10.751000Z",
+      "magnitude": 4.6,
+      "depth_km": 102.798,
+      "latitude": -57.9857,
+      "longitude": -25.8077,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twqw"
+    },
+    {
+      "event_id": "us7000tv5i",
+      "event_time": "2026-11-03T13:34:05.471000Z",
+      "magnitude": 4.9,
+      "depth_km": 142.432,
+      "latitude": -58.8765,
+      "longitude": -26.3356,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tv5i"
+    },
+    {
+      "event_id": "us7000tuqk",
+      "event_time": "2026-11-01T17:11:53.731000Z",
+      "magnitude": 5.1,
+      "depth_km": 88.008,
+      "latitude": -56.1727,
+      "longitude": -27.1009,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuqk"
+    },
+    {
+      "event_id": "us7000ttx0",
+      "event_time": "2026-10-29T05:06:48.057000Z",
+      "magnitude": 5.4,
+      "depth_km": 8.388,
+      "latitude": -60.278,
+      "longitude": -27.8685,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttx0"
+    },
+    {
+      "event_id": "us7000twkf",
+      "event_time": "2026-10-28T12:50:39.915000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -55.5928,
+      "longitude": -26.5424,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twkf"
+    },
+    {
+      "event_id": "us7000tw8z",
+      "event_time": "2026-10-27T02:48:07.826000Z",
+      "magnitude": 4.4,
+      "depth_km": 55.484,
+      "latitude": -58.1145,
+      "longitude": -25.4513,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw8z"
+    },
+    {
+      "event_id": "us6000u4z3",
+      "event_time": "2026-10-26T11:01:55.002000Z",
+      "magnitude": 4.6,
+      "depth_km": 166.508,
+      "latitude": -59.8391,
+      "longitude": -27.6417,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4z3"
+    },
+    {
+      "event_id": "us7000tvzn",
+      "event_time": "2026-10-25T07:52:42.860000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -57.9319,
+      "longitude": -25.9035,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tvzn"
+    },
+    {
+      "event_id": "us6000u3zp",
+      "event_time": "2026-10-22T00:25:38.804000Z",
+      "magnitude": 5.0,
+      "depth_km": 59.265,
+      "latitude": -55.9779,
+      "longitude": -27.1072,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3zp"
+    },
+    {
+      "event_id": "us6000u3ft",
+      "event_time": "2026-10-19T17:45:50.994000Z",
+      "magnitude": 5.1,
+      "depth_km": 107.256,
+      "latitude": -56.2815,
+      "longitude": -27.0359,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3ft"
+    },
+    {
+      "event_id": "us7000ttpt",
+      "event_time": "2026-10-18T04:34:55.520000Z",
+      "magnitude": 4.5,
+      "depth_km": 71.45,
+      "latitude": -56.6077,
+      "longitude": -26.2736,
+      "place": "South Sandwich Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttpt"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 4,
+      "oldest_before": "2021-12-07",
+      "newest_before": "2026-12-05",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-11-27",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 4,
+            "newest": "2026-12-05T10:23:40.873000Z"
+          }
+        }
+      ]
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 17,
+      "processed_files": 17,
+      "region_flashes": 0,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/scotia_sandwich/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "scotia_sandwich",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.5889,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

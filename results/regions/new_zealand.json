@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-12T09:43:14Z",
+  "started_at": "2026-12-12T09:43:13Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "new_zealand",
+    "name": "Nueva Zelanda",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      -48,
+      -33,
+      165,
+      180
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-12T09:43:14Z",
+    "day": "2026-12-12",
+    "region_id": "new_zealand",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.39444444444444443,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:10:34Z",
+        "last_success": "2026-12-11T20:10:34Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-12T09:43:13Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/new_zealand/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-11T20:10:30Z",
+        "last_success": "2026-12-11T20:10:30Z",
+        "records": 2001,
+        "freshness_hours": 792.0,
+        "coverage": 0.75,
+        "quality": 0.66,
+        "message": "3/4 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-12T09:43:13Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-12T09:43:13Z",
+        "last_success": "2026-12-12T09:43:13Z",
+        "records": 1,
+        "freshness_hours": 14.471097173055556,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T19:14:57.393000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:10:34Z",
+      "last_success": "2026-12-11T20:10:34Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-12T09:43:13Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/new_zealand/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-11T20:10:30Z",
+      "last_success": "2026-12-11T20:10:30Z",
+      "records": 2001,
+      "freshness_hours": 792.0,
+      "coverage": 0.75,
+      "quality": 0.66,
+      "message": "3/4 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-12T09:43:13Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-12T09:43:13Z",
+      "last_success": "2026-12-12T09:43:13Z",
+      "records": 1,
+      "freshness_hours": 14.471097173055556,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-03\",\"end\":\"2026-12-12\",\"newest\":\"2026-12-11T19:14:57.393000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 601,
+    "dtrg_r_gnss_stations": 4,
+    "dtrg_r_gnss_obs": 5226,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 3637,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4408,
+    "dtrg_r_scores": 1102,
+    "dtrg_r_backtests": 1
+  },
+  "latest_backtest": [
+    {
+      "run_id": "03536d39-ead5-4fbb-b74f-846b20f3032e",
+      "created_at": "2026-12-06T13:50:12Z",
+      "start_day": "2023-12-07",
+      "end_day": "2026-12-06",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 157,
+      "negatives": 939,
+      "tp": 0,
+      "fp": 13,
+      "tn": 926,
+      "fn": 157,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9861554845580405,
+      "f1": null,
+      "auc": 0.46089823161921817,
+      "brier": 0.14408357086468981,
+      "base_brier": 0.12272813548937092,
+      "false_alarms_per_100_days": 1.186131386861314,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":157,\"negatives\":939,\"tp\":0,\"fp\":13,\"tn\":926,\"fn\":157,\"precision\":0.0,\"recall\":0.0,\"specificity\":0.9861554845580405,\"f1\":null,\"auc\":0.46089823161921817,\"brier\":0.14408357086468981,\"base_brier\":0.12272813548937092,\"false_alarms_per_100_days\":1.186131386861314,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u5pa",
+      "event_time": "2026-12-11T19:14:57.393000Z",
+      "magnitude": 4.4,
+      "depth_km": 229.032,
+      "latitude": -37.1473,
+      "longitude": 176.7889,
+      "place": "74 km NNE of Maketu, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa"
+    },
+    {
+      "event_id": "us6000uh02",
+      "event_time": "2026-12-01T22:04:40.615000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -35.9794,
+      "longitude": 178.3405,
+      "place": "179 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh02"
+    },
+    {
+      "event_id": "us6000ufau",
+      "event_time": "2026-12-01T21:55:24.563000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -35.9954,
+      "longitude": 178.3947,
+      "place": "178 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufau"
+    },
+    {
+      "event_id": "us6000uegm",
+      "event_time": "2026-11-30T07:49:00.239000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -44.4711,
+      "longitude": 168.2714,
+      "place": "64 km NNW of Arthurs Point, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegm"
+    },
+    {
+      "event_id": "us6000uegl",
+      "event_time": "2026-11-30T07:45:34.577000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": -44.4355,
+      "longitude": 168.2249,
+      "place": "70 km NNW of Arthurs Point, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegl"
+    },
+    {
+      "event_id": "us6000uegk",
+      "event_time": "2026-11-30T07:44:35.096000Z",
+      "magnitude": 4.0,
+      "depth_km": 10.0,
+      "latitude": -44.5212,
+      "longitude": 168.274,
+      "place": "60 km NNW of Arthurs Point, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegk"
+    },
+    {
+      "event_id": "us6000ue9g",
+      "event_time": "2026-11-29T04:59:50.212000Z",
+      "magnitude": 4.3,
+      "depth_km": 83.63,
+      "latitude": -41.8352,
+      "longitude": 172.6781,
+      "place": "57 km SSW of Wakefield, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9g"
+    },
+    {
+      "event_id": "us6000ue8s",
+      "event_time": "2026-11-29T02:27:59.301000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -35.9585,
+      "longitude": 178.4101,
+      "place": "182 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s"
+    },
+    {
+      "event_id": "us6000ue82",
+      "event_time": "2026-11-29T00:13:32.331000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -38.139,
+      "longitude": 178.792,
+      "place": "73 km SE of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue82"
+    },
+    {
+      "event_id": "us6000ue52",
+      "event_time": "2026-11-28T17:38:14.430000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": -36.0716,
+      "longitude": 178.3801,
+      "place": "169 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
+    },
+    {
+      "event_id": "us6000ue4w",
+      "event_time": "2026-11-28T17:10:04.081000Z",
+      "magnitude": 5.5,
+      "depth_km": 10.0,
+      "latitude": -35.8894,
+      "longitude": 178.3801,
+      "place": "189 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
+    },
+    {
+      "event_id": "us6000ue1a",
+      "event_time": "2026-11-28T01:08:45.461000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -36.0518,
+      "longitude": 178.4143,
+      "place": "172 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1a"
+    },
+    {
+      "event_id": "us6000udjz",
+      "event_time": "2026-11-26T02:09:17.972000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": -35.934,
+      "longitude": 178.26,
+      "place": "184 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udjz"
+    },
+    {
+      "event_id": "us6000udjx",
+      "event_time": "2026-11-26T01:48:44.213000Z",
+      "magnitude": 5.2,
+      "depth_km": 12.687,
+      "latitude": -35.9665,
+      "longitude": 178.6429,
+      "place": "183 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udjx"
+    },
+    {
+      "event_id": "us6000udib",
+      "event_time": "2026-11-25T21:32:33.479000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -35.8981,
+      "longitude": 178.5628,
+      "place": "190 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udib"
+    },
+    {
+      "event_id": "us6000ude3",
+      "event_time": "2026-11-25T06:34:08.672000Z",
+      "magnitude": 5.2,
+      "depth_km": 25.327,
+      "latitude": -36.0191,
+      "longitude": 178.3688,
+      "place": "175 km N of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ude3"
+    },
+    {
+      "event_id": "us6000ucsu",
+      "event_time": "2026-11-22T14:51:34.751000Z",
+      "magnitude": 4.0,
+      "depth_km": 210.973,
+      "latitude": -37.1505,
+      "longitude": 176.5755,
+      "place": "63 km E of Whangamata, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucsu"
+    },
+    {
+      "event_id": "us6000ucdj",
+      "event_time": "2026-11-20T19:04:54.178000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": -47.5959,
+      "longitude": 166.2638,
+      "place": "192 km SW of Bluff, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucdj"
+    },
+    {
+      "event_id": "us7000tyrv",
+      "event_time": "2026-11-17T10:30:48.584000Z",
+      "magnitude": 4.9,
+      "depth_km": 11.956,
+      "latitude": -43.031,
+      "longitude": 171.75,
+      "place": "46 km NW of Oxford, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyrv"
+    },
+    {
+      "event_id": "us7000ty9x",
+      "event_time": "2026-11-14T17:51:29.113000Z",
+      "magnitude": 4.3,
+      "depth_km": 27.863,
+      "latitude": -40.0345,
+      "longitude": 176.3623,
+      "place": "29 km NE of Dannevirke, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty9x"
+    },
+    {
+      "event_id": "us7000tx1w",
+      "event_time": "2026-11-09T05:50:17.844000Z",
+      "magnitude": 4.1,
+      "depth_km": 169.371,
+      "latitude": -36.6221,
+      "longitude": 177.6746,
+      "place": "121 km NNW of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx1w"
+    },
+    {
+      "event_id": "us7000tv1e",
+      "event_time": "2026-11-02T23:35:14.081000Z",
+      "magnitude": 4.1,
+      "depth_km": 65.568,
+      "latitude": -39.5812,
+      "longitude": 176.0415,
+      "place": "63 km W of Flaxmere, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tv1e"
+    },
+    {
+      "event_id": "us7000txd2",
+      "event_time": "2026-11-01T17:04:08.470000Z",
+      "magnitude": 4.4,
+      "depth_km": 118.409,
+      "latitude": -35.842,
+      "longitude": 179.0862,
+      "place": "207 km NNE of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txd2"
+    },
+    {
+      "event_id": "us6000u4ya",
+      "event_time": "2026-10-26T06:24:29.336000Z",
+      "magnitude": 4.2,
+      "depth_km": 41.426,
+      "latitude": -41.6748,
+      "longitude": 173.7796,
+      "place": "19 km SSW of Renwick, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4ya"
+    },
+    {
+      "event_id": "us6000u4js",
+      "event_time": "2026-10-24T04:01:43.252000Z",
+      "magnitude": 4.6,
+      "depth_km": 42.382,
+      "latitude": -36.7798,
+      "longitude": 179.3914,
+      "place": "132 km NE of Hicks Bay, New Zealand",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4js"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 1,
+      "oldest_before": "2021-12-07",
+      "newest_before": "2026-12-11",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-03",
+          "end": "2026-12-12",
+          "result": {
+            "status": "OK",
+            "records_received": 1,
+            "newest": "2026-12-11T19:14:57.393000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/new_zealand/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-12",
+        "region_id": "new_zealand",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.3944,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}
