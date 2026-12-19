@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-19T12:26:32Z",
+  "started_at": "2026-12-19T12:26:30Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "greece_aegean",
+    "name": "Grecia–Egeo",
+    "group": "Europa–África",
+    "bbox": [
+      33,
+      43,
+      18,
+      31
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-19T12:26:32Z",
+    "day": "2026-12-19",
+    "region_id": "greece_aegean",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.40555555555555556,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-19T09:43:30Z",
+        "last_success": "2026-12-19T09:43:30Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-19T12:26:31Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/greece_aegean/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-19T09:43:24Z",
+        "last_success": "2026-12-19T09:43:24Z",
+        "records": 9374,
+        "freshness_hours": 840.0,
+        "coverage": 0.7777777777777778,
+        "quality": 0.6844444444444444,
+        "message": "14/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-19T12:26:30Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-19T12:26:30Z",
+        "last_success": "2026-12-19T12:26:30Z",
+        "records": 4,
+        "freshness_hours": 3.9293218058333332,
+        "coverage": 0.044444444444444446,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-11\",\"end\":\"2026-12-19\",\"newest\":\"2026-12-19T08:30:45.439000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-19T09:43:30Z",
+      "last_success": "2026-12-19T09:43:30Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-19T12:26:31Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/greece_aegean/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-19T09:43:24Z",
+      "last_success": "2026-12-19T09:43:24Z",
+      "records": 9374,
+      "freshness_hours": 840.0,
+      "coverage": 0.7777777777777778,
+      "quality": 0.6844444444444444,
+      "message": "14/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-19T12:26:30Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-19T12:26:30Z",
+      "last_success": "2026-12-19T12:26:30Z",
+      "records": 4,
+      "freshness_hours": 3.9293218058333332,
+      "coverage": 0.044444444444444446,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-11\",\"end\":\"2026-12-19\",\"newest\":\"2026-12-19T08:30:45.439000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 1668,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 25852,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 93616,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4968,
+    "dtrg_r_scores": 1242,
+    "dtrg_r_backtests": 22
+  },
+  "latest_backtest": [
+    {
+      "run_id": "bf03972a-6161-415c-a607-77ea388e8a46",
+      "created_at": "2026-12-13T19:23:49Z",
+      "start_day": "2023-12-14",
+      "end_day": "2026-12-13",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 250,
+      "negatives": 846,
+      "tp": 11,
+      "fp": 1,
+      "tn": 845,
+      "fn": 239,
+      "precision": 0.9166666666666666,
+      "recall": 0.044,
+      "specificity": 0.9988179669030733,
+      "f1": 0.08396946564885496,
+      "auc": 0.5119810874704491,
+      "brier": 0.198709990956752,
+      "base_brier": 0.17607158079812668,
+      "false_alarms_per_100_days": 0.09124087591240876,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":250,\"negatives\":846,\"tp\":11,\"fp\":1,\"tn\":845,\"fn\":239,\"precision\":0.9166666666666666,\"recall\":0.044,\"specificity\":0.9988179669030733,\"f1\":0.08396946564885496,\"auc\":0.5119810874704491,\"brier\":0.198709990956752,\"base_brier\":0.17607158079812668,\"false_alarms_per_100_days\":0.09124087591240876,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u79f",
+      "event_time": "2026-12-19T08:30:45.439000Z",
+      "magnitude": 4.6,
+      "depth_km": 127.872,
+      "latitude": 36.2756,
+      "longitude": 26.6955,
+      "place": "43 km SE of Astypálaia, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f"
+    },
+    {
+      "event_id": "us7000u78k",
+      "event_time": "2026-12-19T06:16:59.489000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 35.2683,
+      "longitude": 26.5693,
+      "place": "29 km ENE of Palekastro, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78k"
+    },
+    {
+      "event_id": "us7000u6ca",
+      "event_time": "2026-12-15T15:26:45.436000Z",
+      "magnitude": 4.5,
+      "depth_km": 48.9,
+      "latitude": 35.2901,
+      "longitude": 23.2459,
+      "place": "40 km W of Palaióchora, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca"
+    },
+    {
+      "event_id": "us7000u5lw",
+      "event_time": "2026-12-11T15:13:28.637000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 34.169,
+      "longitude": 26.5086,
+      "place": "116 km SSE of Palekastro, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lw"
+    },
+    {
+      "event_id": "us6000uhdn",
+      "event_time": "2026-12-10T00:17:23.110000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 35.4048,
+      "longitude": 23.7425,
+      "place": "12 km SE of Kíssamos, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn"
+    },
+    {
+      "event_id": "us6000uhd1",
+      "event_time": "2026-12-09T22:35:01.328000Z",
+      "magnitude": 4.4,
+      "depth_km": 52.253,
+      "latitude": 35.0938,
+      "longitude": 23.6549,
+      "place": "15 km S of Palaióchora, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd1"
+    },
+    {
+      "event_id": "us6000ugyu",
+      "event_time": "2026-12-08T11:07:27.257000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 38.2558,
+      "longitude": 21.2933,
+      "place": "17 km S of Neochórion, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu"
+    },
+    {
+      "event_id": "us6000ufi6",
+      "event_time": "2026-12-04T00:57:12.188000Z",
+      "magnitude": 4.1,
+      "depth_km": 137.205,
+      "latitude": 37.0577,
+      "longitude": 30.8866,
+      "place": "20 km NNW of Kumköy, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufi6"
+    },
+    {
+      "event_id": "us6000uha5",
+      "event_time": "2026-12-03T23:35:18.904000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 34.4552,
+      "longitude": 25.5016,
+      "place": "63 km SSW of Néa Anatolí, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uha5"
+    },
+    {
+      "event_id": "us6000ugs0",
+      "event_time": "2026-11-30T10:10:57.636000Z",
+      "magnitude": 4.1,
+      "depth_km": 46.772,
+      "latitude": 35.7829,
+      "longitude": 21.734,
+      "place": "114 km S of Koróni, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugs0"
+    },
+    {
+      "event_id": "us6000uea3",
+      "event_time": "2026-11-29T06:49:26.635000Z",
+      "magnitude": 4.2,
+      "depth_km": 35.765,
+      "latitude": 34.0104,
+      "longitude": 25.2578,
+      "place": "110 km S of Pýrgos, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea3"
+    },
+    {
+      "event_id": "us6000ue2i",
+      "event_time": "2026-11-28T06:47:40.930000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 40.6898,
+      "longitude": 21.414,
+      "place": "10 km S of Flórina, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue2i"
+    },
+    {
+      "event_id": "us6000udt4",
+      "event_time": "2026-11-26T23:31:08.719000Z",
+      "magnitude": 4.1,
+      "depth_km": 41.306,
+      "latitude": 35.6983,
+      "longitude": 29.7665,
+      "place": "57 km SSE of Kaş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udt4"
+    },
+    {
+      "event_id": "us6000udhb",
+      "event_time": "2026-11-25T18:07:59.725000Z",
+      "magnitude": 4.4,
+      "depth_km": 49.971,
+      "latitude": 38.4121,
+      "longitude": 20.6921,
+      "place": "5 km NNW of Itháki, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udhb"
+    },
+    {
+      "event_id": "us6000uev6",
+      "event_time": "2026-11-24T22:04:10.634000Z",
+      "magnitude": 4.0,
+      "depth_km": 45.212,
+      "latitude": 36.1,
+      "longitude": 28.4856,
+      "place": "35 km ESE of Archángelos, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uev6"
+    },
+    {
+      "event_id": "us6000ud82",
+      "event_time": "2026-11-24T15:55:22.846000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 39.9395,
+      "longitude": 20.8439,
+      "place": "14 km SSE of Kónitsa, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud82"
+    },
+    {
+      "event_id": "us6000ud7z",
+      "event_time": "2026-11-24T15:39:43.392000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 37.0918,
+      "longitude": 27.779,
+      "place": "18 km ESE of Güvercinlik, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7z"
+    },
+    {
+      "event_id": "us6000ucv1",
+      "event_time": "2026-11-22T23:42:47.731000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.058,
+      "latitude": 36.8298,
+      "longitude": 26.5448,
+      "place": "35 km NNE of Astypálaia, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucv1"
+    },
+    {
+      "event_id": "us6000udy7",
+      "event_time": "2026-11-22T01:54:12.371000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 38.3541,
+      "longitude": 21.8097,
+      "place": "4 km SSW of Náfpaktos, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udy7"
+    },
+    {
+      "event_id": "us6000uc8d",
+      "event_time": "2026-11-20T10:16:14.294000Z",
+      "magnitude": 4.6,
+      "depth_km": 41.976,
+      "latitude": 36.4406,
+      "longitude": 22.082,
+      "place": "40 km SSE of Koróni, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc8d"
+    },
+    {
+      "event_id": "us6000udae",
+      "event_time": "2026-11-17T23:33:16.882000Z",
+      "magnitude": 4.2,
+      "depth_km": 41.702,
+      "latitude": 34.829,
+      "longitude": 26.4653,
+      "place": "45 km SSE of Palekastro, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udae"
+    },
+    {
+      "event_id": "us6000ucc2",
+      "event_time": "2026-11-14T04:18:21.443000Z",
+      "magnitude": 4.0,
+      "depth_km": 35.0,
+      "latitude": 34.1169,
+      "longitude": 26.5301,
+      "place": "122 km SSE of Palekastro, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucc2"
+    },
+    {
+      "event_id": "us7000txx9",
+      "event_time": "2026-11-13T00:05:03.969000Z",
+      "magnitude": 5.2,
+      "depth_km": 38.216,
+      "latitude": 34.7345,
+      "longitude": 24.8554,
+      "place": "35 km S of Moíres, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txx9"
+    },
+    {
+      "event_id": "us6000uc0r",
+      "event_time": "2026-11-11T03:32:54.974000Z",
+      "magnitude": 4.2,
+      "depth_km": 59.107,
+      "latitude": 34.79,
+      "longitude": 23.1935,
+      "place": "66 km SW of Palaióchora, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uc0r"
+    },
+    {
+      "event_id": "us7000twhq",
+      "event_time": "2026-11-06T15:26:57.295000Z",
+      "magnitude": 4.5,
+      "depth_km": 38.196,
+      "latitude": 34.2194,
+      "longitude": 26.4639,
+      "place": "110 km SE of Ierápetra, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twhq"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 4,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-19",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-11",
+          "end": "2026-12-19",
+          "result": {
+            "status": "OK",
+            "records_received": 4,
+            "newest": "2026-12-19T08:30:45.439000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/greece_aegean/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-19",
+        "region_id": "greece_aegean",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.4056,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}
