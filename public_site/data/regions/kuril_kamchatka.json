@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-26T21:59:23Z",
+  "started_at": "2026-12-26T21:59:22Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "kuril_kamchatka",
+    "name": "Kuriles–Kamchatka",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      43,
+      62,
+      145,
+      180
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-26T21:59:23Z",
+    "day": "2026-12-26",
+    "region_id": "kuril_kamchatka",
+    "iedc_raw": 6.847,
+    "iedc_provisional": 6.847,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.9444444444444444,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 6.8473
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:40:40Z",
+        "last_success": "2026-12-26T10:40:40Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-26T21:59:23Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/kuril_kamchatka/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:40:36Z",
+        "last_success": "2026-12-26T10:40:36Z",
+        "records": 3416,
+        "freshness_hours": 336.0,
+        "coverage": 0.42857142857142855,
+        "quality": 0.3771428571428571,
+        "message": "6/14 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-26T21:59:23Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-26T21:59:23Z",
+        "last_success": "2026-12-26T21:59:23Z",
+        "records": 37,
+        "freshness_hours": 23.434713571666666,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-25T22:33:18.042000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:40:40Z",
+      "last_success": "2026-12-26T10:40:40Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-26T21:59:23Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/kuril_kamchatka/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:40:36Z",
+      "last_success": "2026-12-26T10:40:36Z",
+      "records": 3416,
+      "freshness_hours": 336.0,
+      "coverage": 0.42857142857142855,
+      "quality": 0.3771428571428571,
+      "message": "6/14 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-26T21:59:23Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-26T21:59:23Z",
+      "last_success": "2026-12-26T21:59:23Z",
+      "records": 37,
+      "freshness_hours": 23.434713571666666,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-25T22:33:18.042000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 9058,
+    "dtrg_r_gnss_stations": 14,
+    "dtrg_r_gnss_obs": 7285,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 10712,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4464,
+    "dtrg_r_scores": 1116,
+    "dtrg_r_backtests": 3
+  },
+  "latest_backtest": [
+    {
+      "run_id": "e340414c-809a-42b1-b157-f259c8f5bb78",
+      "created_at": "2026-12-20T10:20:04Z",
+      "start_day": "2023-12-21",
+      "end_day": "2026-12-20",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 397,
+      "negatives": 699,
+      "tp": 34,
+      "fp": 2,
+      "tn": 697,
+      "fn": 363,
+      "precision": 0.9444444444444444,
+      "recall": 0.08564231738035265,
+      "specificity": 0.9971387696709585,
+      "f1": 0.15704387990762125,
+      "auc": 0.6075123512178247,
+      "brier": 0.28522369529169656,
+      "base_brier": 0.23101840135329468,
+      "false_alarms_per_100_days": 0.18248175182481752,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":397,\"negatives\":699,\"tp\":34,\"fp\":2,\"tn\":697,\"fn\":363,\"precision\":0.9444444444444444,\"recall\":0.08564231738035265,\"specificity\":0.9971387696709585,\"f1\":0.15704387990762125,\"auc\":0.6075123512178247,\"brier\":0.28522369529169656,\"base_brier\":0.23101840135329468,\"false_alarms_per_100_days\":0.18248175182481752,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u8k5",
+      "event_time": "2026-12-25T22:33:18.042000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 51.7232,
+      "longitude": 176.8662,
+      "place": "280 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5"
+    },
+    {
+      "event_id": "us7000u8jm",
+      "event_time": "2026-12-25T16:18:38.342000Z",
+      "magnitude": 3.4,
+      "depth_km": 10.0,
+      "latitude": 51.8627,
+      "longitude": 177.2574,
+      "place": "298 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jm"
+    },
+    {
+      "event_id": "us7000u8jl",
+      "event_time": "2026-12-25T16:08:38.057000Z",
+      "magnitude": 3.6,
+      "depth_km": 10.0,
+      "latitude": 51.6193,
+      "longitude": 177.192,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jl"
+    },
+    {
+      "event_id": "us7000u8jk",
+      "event_time": "2026-12-25T13:15:57.724000Z",
+      "magnitude": 3.4,
+      "depth_km": 10.0,
+      "latitude": 51.8877,
+      "longitude": 177.3627,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jk"
+    },
+    {
+      "event_id": "aka2026zlpyqj",
+      "event_time": "2026-12-25T05:03:30.019000Z",
+      "magnitude": 4.3,
+      "depth_km": 1.2,
+      "latitude": 51.44,
+      "longitude": 176.878,
+      "place": "297 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlpyqj"
+    },
+    {
+      "event_id": "aka2026zksfaz",
+      "event_time": "2026-12-24T17:13:32.595000Z",
+      "magnitude": 3.6,
+      "depth_km": 10.0,
+      "latitude": 50.176,
+      "longitude": 179.96,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zksfaz"
+    },
+    {
+      "event_id": "aka2026zipifr",
+      "event_time": "2026-12-23T13:45:39.260000Z",
+      "magnitude": 3.3,
+      "depth_km": 19.5,
+      "latitude": 50.98,
+      "longitude": 179.32,
+      "place": "298 km WSW of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zipifr"
+    },
+    {
+      "event_id": "aka2026zinwji",
+      "event_time": "2026-12-23T13:01:43.370000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 51.732,
+      "longitude": 176.452,
+      "place": "254 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zinwji"
+    },
+    {
+      "event_id": "aka2026zimcsc",
+      "event_time": "2026-12-23T12:09:46.764000Z",
+      "magnitude": 3.4,
+      "depth_km": 52.8,
+      "latitude": 51.374,
+      "longitude": 179.503,
+      "place": "273 km WSW of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zimcsc"
+    },
+    {
+      "event_id": "aka2026zhqrvt",
+      "event_time": "2026-12-23T01:27:05.836000Z",
+      "magnitude": 3.3,
+      "depth_km": 44.5,
+      "latitude": 51.379,
+      "longitude": 178.785,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhqrvt"
+    },
+    {
+      "event_id": "aka2026zgqqow",
+      "event_time": "2026-12-22T12:26:00.460000Z",
+      "magnitude": 3.2,
+      "depth_km": 12.1,
+      "latitude": 51.512,
+      "longitude": 179.989,
+      "place": "236 km W of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgqqow"
+    },
+    {
+      "event_id": "us7000u7vj",
+      "event_time": "2026-12-22T11:33:18.465000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 55.5117,
+      "longitude": 165.4691,
+      "place": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj"
+    },
+    {
+      "event_id": "aka2026zgkaqn",
+      "event_time": "2026-12-22T09:07:30.968000Z",
+      "magnitude": 3.6,
+      "depth_km": 5.5,
+      "latitude": 51.574,
+      "longitude": 177.168,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgkaqn"
+    },
+    {
+      "event_id": "aka2026zgikne",
+      "event_time": "2026-12-22T08:19:06.711000Z",
+      "magnitude": 3.2,
+      "depth_km": 18.2,
+      "latitude": 51.055,
+      "longitude": 179.732,
+      "place": "268 km WSW of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgikne"
+    },
+    {
+      "event_id": "aka2026zgcvqd",
+      "event_time": "2026-12-22T05:32:00.538000Z",
+      "magnitude": 3.3,
+      "depth_km": 3.9,
+      "latitude": 51.735,
+      "longitude": 176.82,
+      "place": "277 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgcvqd"
+    },
+    {
+      "event_id": "us7000u7tf",
+      "event_time": "2026-12-22T01:16:19.029000Z",
+      "magnitude": 4.9,
+      "depth_km": 23.278,
+      "latitude": 51.8132,
+      "longitude": 160.2466,
+      "place": "176 km SE of Vilyuchinsk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf"
+    },
+    {
+      "event_id": "us7000u7nj",
+      "event_time": "2026-12-21T07:37:53.489000Z",
+      "magnitude": 3.9,
+      "depth_km": 81.59,
+      "latitude": 51.5569,
+      "longitude": 179.4645,
+      "place": "271 km W of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nj"
+    },
+    {
+      "event_id": "aka2026zelafh",
+      "event_time": "2026-12-21T07:37:53.383000Z",
+      "magnitude": 3.7,
+      "depth_km": 34.3,
+      "latitude": 51.27,
+      "longitude": 179.453,
+      "place": "279 km WSW of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zelafh"
+    },
+    {
+      "event_id": "us7000u7jd",
+      "event_time": "2026-12-21T05:03:48.916000Z",
+      "magnitude": 4.3,
+      "depth_km": 35.0,
+      "latitude": 51.7655,
+      "longitude": 174.7845,
+      "place": "162 km SE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7jd"
+    },
+    {
+      "event_id": "aka2026zcofig",
+      "event_time": "2026-12-20T07:14:31.013000Z",
+      "magnitude": 4.0,
+      "depth_km": 5.0,
+      "latitude": 51.575,
+      "longitude": 176.949,
+      "place": "293 km ESE of Attu Station, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcofig"
+    },
+    {
+      "event_id": "aka2026zchduu",
+      "event_time": "2026-12-20T03:43:09.096000Z",
+      "magnitude": 3.7,
+      "depth_km": 40.4,
+      "latitude": 51.4,
+      "longitude": 178.72,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zchduu"
+    },
+    {
+      "event_id": "us7000u7dc",
+      "event_time": "2026-12-20T03:43:08.623000Z",
+      "magnitude": 3.7,
+      "depth_km": 40.422,
+      "latitude": 51.379,
+      "longitude": 178.7393,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dc"
+    },
+    {
+      "event_id": "us7000u7bi",
+      "event_time": "2026-12-19T20:53:19.061000Z",
+      "magnitude": 4.7,
+      "depth_km": 61.97,
+      "latitude": 49.1678,
+      "longitude": 155.1675,
+      "place": "181 km SSW of Severo-Kuril’sk, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi"
+    },
+    {
+      "event_id": "aka2026zbrxcc",
+      "event_time": "2026-12-19T20:05:30.306000Z",
+      "magnitude": 3.9,
+      "depth_km": 91.6,
+      "latitude": 51.64,
+      "longitude": 179.195,
+      "place": "289 km W of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbrxcc"
+    },
+    {
+      "event_id": "us7000u7c9",
+      "event_time": "2026-12-19T20:05:29.561000Z",
+      "magnitude": 3.9,
+      "depth_km": 98.031,
+      "latitude": 51.6965,
+      "longitude": 179.1911,
+      "place": "288 km W of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7c9"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 37,
+      "oldest_before": "2021-12-07",
+      "newest_before": "2026-12-25",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-17",
+          "end": "2026-12-26",
+          "result": {
+            "status": "OK",
+            "records_received": 37,
+            "newest": "2026-12-25T22:33:18.042000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/kuril_kamchatka/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-26",
+        "region_id": "kuril_kamchatka",
+        "iedc_raw": 6.847,
+        "iedc_provisional": 6.847,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.9444,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 6.8473
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

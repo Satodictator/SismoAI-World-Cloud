@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-26T22:00:00Z",
+  "started_at": "2026-12-26T21:59:52Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "mexico",
+    "name": "México y Golfo de California",
+    "group": "Americas",
+    "bbox": [
+      14,
+      33,
+      -118,
+      -86
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2026-12-26T22:00:00Z",
+    "day": "2026-12-26",
+    "region_id": "mexico",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.7816666666666666,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 0.9166666666666666,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0,
+      "goes_lightning_control": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:40:39Z",
+        "last_success": "2026-12-26T10:40:39Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-26T21:59:58Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/mexico/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:40:33Z",
+        "last_success": "2026-12-26T10:40:33Z",
+        "records": 10092,
+        "freshness_hours": 336.0,
+        "coverage": 0.8,
+        "quality": 0.7040000000000001,
+        "message": "16/20 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2026-12-26T21:59:58Z",
+        "last_success": "2026-12-26T21:59:58Z",
+        "records": 16,
+        "freshness_hours": 0.0013546705555555556,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "16/16 archivos GLM procesados; 0 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-26T21:59:57Z",
+        "last_success": "2026-12-26T21:59:57Z",
+        "records": 15,
+        "freshness_hours": 10.816629074444444,
+        "coverage": 0.044444444444444446,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-18\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-26T11:10:57.620000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:40:39Z",
+      "last_success": "2026-12-26T10:40:39Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-26T21:59:58Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/mexico/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:40:33Z",
+      "last_success": "2026-12-26T10:40:33Z",
+      "records": 10092,
+      "freshness_hours": 336.0,
+      "coverage": 0.8,
+      "quality": 0.7040000000000001,
+      "message": "16/20 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2026-12-26T21:59:58Z",
+      "last_success": "2026-12-26T21:59:58Z",
+      "records": 16,
+      "freshness_hours": 0.0013546705555555556,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "16/16 archivos GLM procesados; 0 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-26T21:59:57Z",
+      "last_success": "2026-12-26T21:59:57Z",
+      "records": 15,
+      "freshness_hours": 10.816629074444444,
+      "coverage": 0.044444444444444446,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-18\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-26T11:10:57.620000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 6332,
+    "dtrg_r_gnss_stations": 20,
+    "dtrg_r_gnss_obs": 26629,
+    "dtrg_r_goes_files": 7790,
+    "dtrg_r_goes_daily": 161,
+    "dtrg_r_insar_scenes": 111616,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7494,
+    "dtrg_r_scores": 1249,
+    "dtrg_r_backtests": 23
+  },
+  "latest_backtest": [
+    {
+      "run_id": "ab176ddd-2264-41b2-95c9-503ac0c92646",
+      "created_at": "2026-12-20T10:20:52Z",
+      "start_day": "2023-12-21",
+      "end_day": "2026-12-20",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 481,
+      "negatives": 615,
+      "tp": 0,
+      "fp": 0,
+      "tn": 615,
+      "fn": 481,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "auc": 0.5196457245237733,
+      "brier": 0.38065694858321136,
+      "base_brier": 0.24626295354041317,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":481,\"negatives\":615,\"tp\":0,\"fp\":0,\"tn\":615,\"fn\":481,\"precision\":null,\"recall\":0.0,\"specificity\":1.0,\"f1\":null,\"auc\":0.5196457245237733,\"brier\":0.38065694858321136,\"base_brier\":0.24626295354041317,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "ci41380703",
+      "event_time": "2026-12-26T11:10:57.620000Z",
+      "magnitude": 2.79,
+      "depth_km": 7.27,
+      "latitude": 31.488,
+      "longitude": -115.50167,
+      "place": "88 km SSW of Alberto Oviedo Mota, B.C., MX",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380703"
+    },
+    {
+      "event_id": "tx2026zjfckl",
+      "event_time": "2026-12-26T02:43:10.269000Z",
+      "magnitude": 2.6,
+      "depth_km": 8.8135,
+      "latitude": 32.107,
+      "longitude": -101.924,
+      "place": "13 km W of Stanton, Texas",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zjfckl"
+    },
+    {
+      "event_id": "tx2026zindvq",
+      "event_time": "2026-12-25T17:42:07.020000Z",
+      "magnitude": 2.5,
+      "depth_km": 7.1893,
+      "latitude": 31.954,
+      "longitude": -103.36,
+      "place": "23 km SW of Jal, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zindvq"
+    },
+    {
+      "event_id": "us7000u8gl",
+      "event_time": "2026-12-25T10:48:00.641000Z",
+      "magnitude": 3.2,
+      "depth_km": 3.635,
+      "latitude": 32.3577,
+      "longitude": -104.6614,
+      "place": "33 km NW of Whites City, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gl"
+    },
+    {
+      "event_id": "us7000u8a6",
+      "event_time": "2026-12-24T07:03:57.071000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 16.228,
+      "longitude": -98.5026,
+      "place": "13 km SSW of Santiago Tepextla, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6"
+    },
+    {
+      "event_id": "us7000u899",
+      "event_time": "2026-12-24T03:02:07.579000Z",
+      "magnitude": 4.2,
+      "depth_km": 40.422,
+      "latitude": 16.7213,
+      "longitude": -98.3367,
+      "place": "1 km S of Cumbre de Barranca Honda, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u899"
+    },
+    {
+      "event_id": "ci41379551",
+      "event_time": "2026-12-23T20:23:07.740000Z",
+      "magnitude": 2.7,
+      "depth_km": 12.68,
+      "latitude": 32.97383,
+      "longitude": -115.538,
+      "place": "1 km SW of Brawley, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41379551"
+    },
+    {
+      "event_id": "us7000u830",
+      "event_time": "2026-12-23T13:36:43.256000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 19.567,
+      "longitude": -109.1358,
+      "place": "Revilla Gigedo Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u830"
+    },
+    {
+      "event_id": "us7000u7el",
+      "event_time": "2026-12-20T10:13:55.068000Z",
+      "magnitude": 2.7,
+      "depth_km": 4.046,
+      "latitude": 32.3151,
+      "longitude": -104.6394,
+      "place": "29 km WNW of Whites City, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7el"
+    },
+    {
+      "event_id": "tx2026yxrret",
+      "event_time": "2026-12-19T20:08:45.127000Z",
+      "magnitude": 3.0,
+      "depth_km": 6.8689,
+      "latitude": 31.663,
+      "longitude": -104.449,
+      "place": "57 km S of Whites City, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yxrret"
+    },
+    {
+      "event_id": "us7000u7aj",
+      "event_time": "2026-12-19T15:19:09.282000Z",
+      "magnitude": 2.7,
+      "depth_km": 10.0,
+      "latitude": 31.6598,
+      "longitude": -104.4024,
+      "place": "57 km S of Whites City, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj"
+    },
+    {
+      "event_id": "us7000u76d",
+      "event_time": "2026-12-18T22:11:23.794000Z",
+      "magnitude": 5.0,
+      "depth_km": 86.06,
+      "latitude": 14.553,
+      "longitude": -92.9272,
+      "place": "57 km WSW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d"
+    },
+    {
+      "event_id": "us7000u75a",
+      "event_time": "2026-12-18T19:41:51.651000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 14.131,
+      "longitude": -93.0866,
+      "place": "96 km SW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75a"
+    },
+    {
+      "event_id": "ci41591824",
+      "event_time": "2026-12-18T16:40:36.870000Z",
+      "magnitude": 3.21,
+      "depth_km": 9.99,
+      "latitude": 32.109,
+      "longitude": -115.088,
+      "place": "12 km SW of Estacion Coahuila, B.C., MX",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591824"
+    },
+    {
+      "event_id": "us7000u72i",
+      "event_time": "2026-12-18T13:33:35.131000Z",
+      "magnitude": 3.0,
+      "depth_km": 8.386,
+      "latitude": 32.3149,
+      "longitude": -104.152,
+      "place": "6 km WNW of Loving, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72i"
+    },
+    {
+      "event_id": "ci41591784",
+      "event_time": "2026-12-18T11:15:24.310000Z",
+      "magnitude": 3.06,
+      "depth_km": 0.32,
+      "latitude": 31.874,
+      "longitude": -114.98717,
+      "place": "36 km S of Estacion Coahuila, B.C., MX",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591784"
+    },
+    {
+      "event_id": "ci41591616",
+      "event_time": "2026-12-17T22:40:47.160000Z",
+      "magnitude": 2.56,
+      "depth_km": 15.55,
+      "latitude": 32.75167,
+      "longitude": -115.41933,
+      "place": "8 km SSW of Holtville, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591616"
+    },
+    {
+      "event_id": "us7000u6rn",
+      "event_time": "2026-12-17T08:49:56.694000Z",
+      "magnitude": 3.6,
+      "depth_km": 8.858,
+      "latitude": 32.3667,
+      "longitude": -104.6628,
+      "place": "34 km NW of Whites City, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rn"
+    },
+    {
+      "event_id": "tx2026ytbeyv",
+      "event_time": "2026-12-17T07:33:38.889000Z",
+      "magnitude": 2.6,
+      "depth_km": 7.5867,
+      "latitude": 31.645,
+      "longitude": -104.386,
+      "place": "58 km S of Whites City, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ytbeyv"
+    },
+    {
+      "event_id": "tx2026yrfaqo",
+      "event_time": "2026-12-16T07:20:21.984000Z",
+      "magnitude": 2.7,
+      "depth_km": 7.1124,
+      "latitude": 31.949,
+      "longitude": -103.378,
+      "place": "25 km SW of Jal, New Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yrfaqo"
+    },
+    {
+      "event_id": "us7000u6hb",
+      "event_time": "2026-12-16T05:59:49.675000Z",
+      "magnitude": 5.4,
+      "depth_km": 47.581,
+      "latitude": 14.994,
+      "longitude": -93.887,
+      "place": "91 km SW of El Palmarcito, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb"
+    },
+    {
+      "event_id": "us7000u6bi",
+      "event_time": "2026-12-15T12:18:42.029000Z",
+      "magnitude": 3.0,
+      "depth_km": 10.0,
+      "latitude": 31.7744,
+      "longitude": -114.2734,
+      "place": "23 km ENE of Golfo de Santa Clara, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi"
+    },
+    {
+      "event_id": "us7000u68q",
+      "event_time": "2026-12-15T00:57:50.802000Z",
+      "magnitude": 4.2,
+      "depth_km": 182.032,
+      "latitude": 17.4316,
+      "longitude": -94.2942,
+      "place": "19 km N of Helio García Alfaro, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u68q"
+    },
+    {
+      "event_id": "tx2026ymzafk",
+      "event_time": "2026-12-14T00:00:57.994000Z",
+      "magnitude": 2.5,
+      "depth_km": 7.3453,
+      "latitude": 28.769,
+      "longitude": -99.038,
+      "place": "14 km SSE of Pearsall, Texas",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ymzafk"
+    },
+    {
+      "event_id": "us7000u61z",
+      "event_time": "2026-12-13T22:09:50.130000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": 16.248,
+      "longitude": -96.469,
+      "place": "5 km NE of San Andrés Paxtlán, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 15,
+      "oldest_before": "2021-07-28",
+      "newest_before": "2026-12-26",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-18",
+          "end": "2026-12-26",
+          "result": {
+            "status": "OK",
+            "records_received": 15,
+            "newest": "2026-12-26T11:10:57.620000Z"
+          }
+        }
+      ]
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 16,
+      "processed_files": 16,
+      "region_flashes": 0,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/mexico/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-26",
+        "region_id": "mexico",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.7817,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 0.9167,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 0.0,
+          "goes_lightning_control": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

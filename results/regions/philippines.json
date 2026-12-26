@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-26T22:01:03Z",
+  "started_at": "2026-12-26T22:01:01Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "philippines",
+    "name": "Filipinas",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      4,
+      22,
+      116,
+      130
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-26T22:01:03Z",
+    "day": "2026-12-26",
+    "region_id": "philippines",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.7611111111111111,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:42:46Z",
+        "last_success": "2026-12-26T10:42:46Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-26T22:01:02Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/philippines/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:42:41Z",
+        "last_success": "2026-12-26T10:42:41Z",
+        "records": 11305,
+        "freshness_hours": 336.0,
+        "coverage": 0.9444444444444444,
+        "quality": 0.8311111111111111,
+        "message": "17/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-26T22:01:02Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-26T22:01:02Z",
+        "last_success": "2026-12-26T22:01:02Z",
+        "records": 2,
+        "freshness_hours": 55.39727063666667,
+        "coverage": 0.05555555555555555,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-16\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-24T14:37:12.397000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:42:46Z",
+      "last_success": "2026-12-26T10:42:46Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-26T22:01:02Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/philippines/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:42:41Z",
+      "last_success": "2026-12-26T10:42:41Z",
+      "records": 11305,
+      "freshness_hours": 336.0,
+      "coverage": 0.9444444444444444,
+      "quality": 0.8311111111111111,
+      "message": "17/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-26T22:01:02Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-26T22:01:02Z",
+      "last_success": "2026-12-26T22:01:02Z",
+      "records": 2,
+      "freshness_hours": 55.39727063666667,
+      "coverage": 0.05555555555555555,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-16\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-24T14:37:12.397000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 5019,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 31816,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 65305,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4996,
+    "dtrg_r_scores": 1249,
+    "dtrg_r_backtests": 23
+  },
+  "latest_backtest": [
+    {
+      "run_id": "dbe7811d-8268-46f0-8af7-a8dff780896d",
+      "created_at": "2026-12-20T10:23:48Z",
+      "start_day": "2023-12-21",
+      "end_day": "2026-12-20",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 302,
+      "negatives": 794,
+      "tp": 2,
+      "fp": 3,
+      "tn": 791,
+      "fn": 300,
+      "precision": 0.4,
+      "recall": 0.006622516556291391,
+      "specificity": 0.9962216624685138,
+      "f1": 0.013029315960912053,
+      "auc": 0.5814052412964785,
+      "brier": 0.22241048884032857,
+      "base_brier": 0.19962105066865535,
+      "false_alarms_per_100_days": 0.2737226277372263,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":302,\"negatives\":794,\"tp\":2,\"fp\":3,\"tn\":791,\"fn\":300,\"precision\":0.4,\"recall\":0.006622516556291391,\"specificity\":0.9962216624685138,\"f1\":0.013029315960912053,\"auc\":0.5814052412964785,\"brier\":0.22241048884032857,\"base_brier\":0.19962105066865535,\"false_alarms_per_100_days\":0.2737226277372263,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u8bk",
+      "event_time": "2026-12-24T14:37:12.397000Z",
+      "magnitude": 5.3,
+      "depth_km": 114.925,
+      "latitude": 5.6923,
+      "longitude": 126.344,
+      "place": "76 km SSE of Pondaguitan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk"
+    },
+    {
+      "event_id": "us7000u6iq",
+      "event_time": "2026-12-16T11:51:36.872000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": 8.7919,
+      "longitude": 126.5443,
+      "place": "27 km E of Marihatag, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq"
+    },
+    {
+      "event_id": "us7000u7ww",
+      "event_time": "2026-12-15T20:02:22.109000Z",
+      "magnitude": 4.2,
+      "depth_km": 167.985,
+      "latitude": 6.0754,
+      "longitude": 125.7156,
+      "place": "1 km SE of Lamitan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ww"
+    },
+    {
+      "event_id": "us7000u6br",
+      "event_time": "2026-12-15T13:11:51.274000Z",
+      "magnitude": 4.9,
+      "depth_km": 53.597,
+      "latitude": 5.6486,
+      "longitude": 125.4073,
+      "place": "3 km WNW of Nuing, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br"
+    },
+    {
+      "event_id": "us7000u6bq",
+      "event_time": "2026-12-15T13:01:21.038000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.769,
+      "latitude": 5.446,
+      "longitude": 125.4266,
+      "place": "6 km NW of Sarangani, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq"
+    },
+    {
+      "event_id": "us7000u694",
+      "event_time": "2026-12-15T02:25:40.376000Z",
+      "magnitude": 4.7,
+      "depth_km": 77.804,
+      "latitude": 5.4061,
+      "longitude": 125.3333,
+      "place": "14 km W of Sarangani, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694"
+    },
+    {
+      "event_id": "us7000u61x",
+      "event_time": "2026-12-13T22:03:36.327000Z",
+      "magnitude": 4.5,
+      "depth_km": 76.991,
+      "latitude": 13.0293,
+      "longitude": 124.3419,
+      "place": "22 km ENE of Bagacay, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x"
+    },
+    {
+      "event_id": "us7000u5y4",
+      "event_time": "2026-12-13T04:16:00.929000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 8.372,
+      "longitude": 127.2791,
+      "place": "96 km ENE of Barcelona, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4"
+    },
+    {
+      "event_id": "us7000u5u2",
+      "event_time": "2026-12-12T09:27:47.263000Z",
+      "magnitude": 5.0,
+      "depth_km": 204.392,
+      "latitude": 5.4958,
+      "longitude": 125.4495,
+      "place": "9 km SSE of Bukid, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2"
+    },
+    {
+      "event_id": "us7000u5m4",
+      "event_time": "2026-12-11T16:24:55.582000Z",
+      "magnitude": 4.9,
+      "depth_km": 88.826,
+      "latitude": 4.3731,
+      "longitude": 125.8271,
+      "place": "120 km SSE of Sarangani, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4"
+    },
+    {
+      "event_id": "us6000ug9i",
+      "event_time": "2026-12-07T12:22:31.761000Z",
+      "magnitude": 4.5,
+      "depth_km": 149.764,
+      "latitude": 7.0329,
+      "longitude": 126.5007,
+      "place": "6 km SE of Jovellar, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i"
+    },
+    {
+      "event_id": "us6000ug6b",
+      "event_time": "2026-12-06T22:22:30.576000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 13.5785,
+      "longitude": 125.6555,
+      "place": "120 km NNE of Cabodiongan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b"
+    },
+    {
+      "event_id": "us7000u5nr",
+      "event_time": "2026-12-06T16:21:20.775000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 9.3132,
+      "longitude": 127.6426,
+      "place": "153 km ENE of Aras-asan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5nr"
+    },
+    {
+      "event_id": "us6000ufwh",
+      "event_time": "2026-12-05T09:03:26.855000Z",
+      "magnitude": 4.5,
+      "depth_km": 70.06,
+      "latitude": 6.3273,
+      "longitude": 126.2271,
+      "place": "6 km SE of Pondaguitan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwh"
+    },
+    {
+      "event_id": "us6000ufq1",
+      "event_time": "2026-12-04T18:54:13.277000Z",
+      "magnitude": 4.2,
+      "depth_km": 273.878,
+      "latitude": 6.3753,
+      "longitude": 125.0554,
+      "place": "6 km S of Lampitak, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufq1"
+    },
+    {
+      "event_id": "us6000ugzx",
+      "event_time": "2026-12-01T16:14:55.925000Z",
+      "magnitude": 4.3,
+      "depth_km": 15.62,
+      "latitude": 10.849,
+      "longitude": 127.3839,
+      "place": "170 km E of Sulangan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugzx"
+    },
+    {
+      "event_id": "us6000ugzt",
+      "event_time": "2026-12-01T14:50:19.077000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 12.0343,
+      "longitude": 121.4656,
+      "place": "6 km ENE of Tinogboc, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugzt"
+    },
+    {
+      "event_id": "us6000ugzr",
+      "event_time": "2026-12-01T13:42:07.221000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 20.0703,
+      "longitude": 120.158,
+      "place": "179 km NNW of Pagudpud, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugzr"
+    },
+    {
+      "event_id": "us6000ugr6",
+      "event_time": "2026-11-30T00:51:35.553000Z",
+      "magnitude": 4.4,
+      "depth_km": 35.0,
+      "latitude": 8.1067,
+      "longitude": 127.0083,
+      "place": "63 km ENE of Santa Maria, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugr6"
+    },
+    {
+      "event_id": "us6000ufph",
+      "event_time": "2026-11-29T19:36:35.263000Z",
+      "magnitude": 4.0,
+      "depth_km": 122.603,
+      "latitude": 5.7675,
+      "longitude": 126.0757,
+      "place": "50 km ESE of Mangili, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufph"
+    },
+    {
+      "event_id": "us6000ufmh",
+      "event_time": "2026-11-28T02:43:16.510000Z",
+      "magnitude": 4.3,
+      "depth_km": 35.0,
+      "latitude": 17.5817,
+      "longitude": 120.2134,
+      "place": "15 km W of Cabittaogan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufmh"
+    },
+    {
+      "event_id": "us6000udqa",
+      "event_time": "2026-11-26T16:18:00.579000Z",
+      "magnitude": 4.5,
+      "depth_km": 166.5,
+      "latitude": 4.6258,
+      "longitude": 125.8,
+      "place": "93 km SSE of Sarangani, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udqa"
+    },
+    {
+      "event_id": "us6000uf2p",
+      "event_time": "2026-11-25T15:02:19.971000Z",
+      "magnitude": 4.1,
+      "depth_km": 156.564,
+      "latitude": 13.6453,
+      "longitude": 120.8117,
+      "place": "6 km WSW of Tingloy, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf2p"
+    },
+    {
+      "event_id": "us6000udef",
+      "event_time": "2026-11-25T08:47:16.359000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 21.8308,
+      "longitude": 121.4702,
+      "place": "77 km ESE of Hengchun, Taiwan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udef"
+    },
+    {
+      "event_id": "us6000udck",
+      "event_time": "2026-11-24T23:29:55.122000Z",
+      "magnitude": 4.7,
+      "depth_km": 36.512,
+      "latitude": 10.8781,
+      "longitude": 122.474,
+      "place": "1 km W of Cabatuan, Philippines",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udck"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 2,
+      "oldest_before": "2021-07-28",
+      "newest_before": "2026-12-24",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-16",
+          "end": "2026-12-26",
+          "result": {
+            "status": "OK",
+            "records_received": 2,
+            "newest": "2026-12-24T14:37:12.397000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/philippines/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-26",
+        "region_id": "philippines",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.7611,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

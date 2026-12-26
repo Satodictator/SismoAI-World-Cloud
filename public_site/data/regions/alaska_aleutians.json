@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-26T21:59:09Z",
+  "started_at": "2026-12-26T21:59:01Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "alaska_aleutians",
+    "name": "Alaska–Aleutianas",
+    "group": "Americas",
+    "bbox": [
+      45,
+      72,
+      -180,
+      -130
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-26T21:59:09Z",
+    "day": "2026-12-26",
+    "region_id": "alaska_aleutians",
+    "iedc_raw": 14.004,
+    "iedc_provisional": 14.004,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.8025,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 1.0,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 16.8044,
+      "goes_lightning_control": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:38:30Z",
+        "last_success": "2026-12-26T10:38:30Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-26T21:59:07Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/alaska_aleutians/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:38:19Z",
+        "last_success": "2026-12-26T10:38:19Z",
+        "records": 10275,
+        "freshness_hours": 336.0,
+        "coverage": 0.8333333333333334,
+        "quality": 0.7333333333333334,
+        "message": "15/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2026-12-26T21:59:07Z",
+        "last_success": "2026-12-26T21:59:07Z",
+        "records": 17,
+        "freshness_hours": 0.0012846072222222223,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-26T21:59:04Z",
+        "last_success": "2026-12-26T21:59:04Z",
+        "records": 80,
+        "freshness_hours": 28.126675996111114,
+        "coverage": 0.05,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-25T17:51:28.311000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:38:30Z",
+      "last_success": "2026-12-26T10:38:30Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-26T21:59:07Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/alaska_aleutians/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:38:19Z",
+      "last_success": "2026-12-26T10:38:19Z",
+      "records": 10275,
+      "freshness_hours": 336.0,
+      "coverage": 0.8333333333333334,
+      "quality": 0.7333333333333334,
+      "message": "15/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2026-12-26T21:59:07Z",
+      "last_success": "2026-12-26T21:59:07Z",
+      "records": 17,
+      "freshness_hours": 0.0012846072222222223,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "17/17 archivos GLM procesados; 0 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":30}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-26T21:59:04Z",
+      "last_success": "2026-12-26T21:59:04Z",
+      "records": 80,
+      "freshness_hours": 28.126675996111114,
+      "coverage": 0.05,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-25T17:51:28.311000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 13507,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 27234,
+    "dtrg_r_goes_files": 7786,
+    "dtrg_r_goes_daily": 161,
+    "dtrg_r_insar_scenes": 98026,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7494,
+    "dtrg_r_scores": 1249,
+    "dtrg_r_backtests": 23
+  },
+  "latest_backtest": [
+    {
+      "run_id": "4be31fe4-5532-4ef0-bc1e-a443c24d9d0e",
+      "created_at": "2026-12-20T10:17:53Z",
+      "start_day": "2023-12-21",
+      "end_day": "2026-12-20",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 208,
+      "negatives": 888,
+      "tp": 0,
+      "fp": 0,
+      "tn": 888,
+      "fn": 208,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "auc": 0.5281179617117117,
+      "brier": 0.16789797165073003,
+      "base_brier": 0.15376418562523408,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":208,\"negatives\":888,\"tp\":0,\"fp\":0,\"tn\":888,\"fn\":208,\"precision\":null,\"recall\":0.0,\"specificity\":1.0,\"f1\":null,\"auc\":0.5281179617117117,\"brier\":0.16789797165073003,\"base_brier\":0.15376418562523408,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "aka2026zmppqc",
+      "event_time": "2026-12-25T17:51:28.311000Z",
+      "magnitude": 4.0,
+      "depth_km": 16.8,
+      "latitude": 66.665,
+      "longitude": -173.671,
+      "place": "157 km NW of Lorino, Russia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmppqc"
+    },
+    {
+      "event_id": "aka2026zmltiz",
+      "event_time": "2026-12-25T15:57:04.284000Z",
+      "magnitude": 3.7,
+      "depth_km": 11.0,
+      "latitude": 59.544,
+      "longitude": -138.994,
+      "place": "41 km E of Yakutat, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmltiz"
+    },
+    {
+      "event_id": "attqlyja",
+      "event_time": "2026-12-25T15:47:34Z",
+      "magnitude": 4.1,
+      "depth_km": 8.0,
+      "latitude": 59.6,
+      "longitude": -139.1,
+      "place": "35 km E of Yakutat, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/attqlyja"
+    },
+    {
+      "event_id": "aka2026zmlkgb",
+      "event_time": "2026-12-25T15:46:36.805000Z",
+      "magnitude": 4.0,
+      "depth_km": 5.0,
+      "latitude": 59.526,
+      "longitude": -139.073,
+      "place": "37 km E of Yakutat, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmlkgb"
+    },
+    {
+      "event_id": "aka2026zmdyjy",
+      "event_time": "2026-12-25T12:02:44.613000Z",
+      "magnitude": 3.4,
+      "depth_km": 20.0,
+      "latitude": 53.855,
+      "longitude": -153.619,
+      "place": "south of Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmdyjy"
+    },
+    {
+      "event_id": "aka2026zlzxlu",
+      "event_time": "2026-12-25T10:01:50.598000Z",
+      "magnitude": 3.0,
+      "depth_km": 1.4,
+      "latitude": 54.849,
+      "longitude": -160.029,
+      "place": "62 km SSE of Sand Point, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlzxlu"
+    },
+    {
+      "event_id": "aka2026zlxfyq",
+      "event_time": "2026-12-25T08:41:53.185000Z",
+      "magnitude": 3.2,
+      "depth_km": 6.0,
+      "latitude": 54.586,
+      "longitude": -160.224,
+      "place": "85 km SSE of Sand Point, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlxfyq"
+    },
+    {
+      "event_id": "aka2026zlwqil",
+      "event_time": "2026-12-25T08:24:00.158000Z",
+      "magnitude": 3.4,
+      "depth_km": 32.2,
+      "latitude": 51.617,
+      "longitude": -173.739,
+      "place": "71 km SSE of Atka, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlwqil"
+    },
+    {
+      "event_id": "aka2026zlughb",
+      "event_time": "2026-12-25T07:12:20.770000Z",
+      "magnitude": 4.0,
+      "depth_km": 105.6,
+      "latitude": 59.808,
+      "longitude": -152.574,
+      "place": "41 km W of Anchor Point, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlughb"
+    },
+    {
+      "event_id": "aka2026zlmuda",
+      "event_time": "2026-12-25T03:28:22.400000Z",
+      "magnitude": 3.0,
+      "depth_km": 48.2,
+      "latitude": 51.572,
+      "longitude": -175.965,
+      "place": "57 km SE of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlmuda"
+    },
+    {
+      "event_id": "aka2026zlalju",
+      "event_time": "2026-12-24T21:18:03.536000Z",
+      "magnitude": 3.5,
+      "depth_km": 20.0,
+      "latitude": 53.266,
+      "longitude": -160.53,
+      "place": "230 km S of Sand Point, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlalju"
+    },
+    {
+      "event_id": "aka2026zkolzg",
+      "event_time": "2026-12-24T15:19:41.506000Z",
+      "magnitude": 3.4,
+      "depth_km": 37.1,
+      "latitude": 56.255,
+      "longitude": -149.454,
+      "place": "228 km SE of Chiniak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkolzg"
+    },
+    {
+      "event_id": "aka2026zkiojv",
+      "event_time": "2026-12-24T12:22:09.799000Z",
+      "magnitude": 3.2,
+      "depth_km": 11.7,
+      "latitude": 50.908,
+      "longitude": -176.371,
+      "place": "109 km S of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkiojv"
+    },
+    {
+      "event_id": "aka2026zkfwex",
+      "event_time": "2026-12-24T11:01:10.167000Z",
+      "magnitude": 3.5,
+      "depth_km": 4.6,
+      "latitude": 53.407,
+      "longitude": -165.147,
+      "place": "90 km SSE of Akutan, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkfwex"
+    },
+    {
+      "event_id": "aka2026zkaide",
+      "event_time": "2026-12-24T08:15:07.552000Z",
+      "magnitude": 3.9,
+      "depth_km": 12.3,
+      "latitude": 50.963,
+      "longitude": -176.391,
+      "place": "102 km S of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkaide"
+    },
+    {
+      "event_id": "aka2026zjycbx",
+      "event_time": "2026-12-24T07:08:04.110000Z",
+      "magnitude": 3.9,
+      "depth_km": 5.0,
+      "latitude": 58.689,
+      "longitude": -134.621,
+      "place": "44 km NNW of Juneau, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjycbx"
+    },
+    {
+      "event_id": "us7000u8a2",
+      "event_time": "2026-12-24T06:32:31.471000Z",
+      "magnitude": 3.3,
+      "depth_km": 10.0,
+      "latitude": 54.5051,
+      "longitude": -155.2388,
+      "place": "279 km SSW of Akhiok, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a2"
+    },
+    {
+      "event_id": "aka2026zjqezh",
+      "event_time": "2026-12-24T03:11:31.629000Z",
+      "magnitude": 3.3,
+      "depth_km": 57.6,
+      "latitude": 56.472,
+      "longitude": -157.358,
+      "place": "67 km ENE of Chignik, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjqezh"
+    },
+    {
+      "event_id": "aka2026zjnjyu",
+      "event_time": "2026-12-24T01:47:17.486000Z",
+      "magnitude": 3.7,
+      "depth_km": 22.4,
+      "latitude": 51.384,
+      "longitude": -175.876,
+      "place": "75 km SE of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjnjyu"
+    },
+    {
+      "event_id": "aka2026zjlxpx",
+      "event_time": "2026-12-24T01:03:06.436000Z",
+      "magnitude": 3.0,
+      "depth_km": 19.3,
+      "latitude": 54.877,
+      "longitude": -157.948,
+      "place": "137 km SSE of Perryville, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlxpx"
+    },
+    {
+      "event_id": "aka2026zjlldh",
+      "event_time": "2026-12-24T00:48:35.927000Z",
+      "magnitude": 3.8,
+      "depth_km": 29.1,
+      "latitude": 53.496,
+      "longitude": -165.244,
+      "place": "79 km SSE of Akutan, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjlldh"
+    },
+    {
+      "event_id": "us7000u86p",
+      "event_time": "2026-12-23T20:58:29.784000Z",
+      "magnitude": 4.3,
+      "depth_km": 29.316,
+      "latitude": 51.0111,
+      "longitude": -176.3815,
+      "place": "97 km S of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u86p"
+    },
+    {
+      "event_id": "aka2026zjaoym",
+      "event_time": "2026-12-23T19:23:20.706000Z",
+      "magnitude": 3.0,
+      "depth_km": 2.7,
+      "latitude": 52.546,
+      "longitude": -166.778,
+      "place": "147 km ESE of Nikolski, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjaoym"
+    },
+    {
+      "event_id": "aka2026ziqjfo",
+      "event_time": "2026-12-23T14:16:57.172000Z",
+      "magnitude": 3.0,
+      "depth_km": 18.8,
+      "latitude": 53.534,
+      "longitude": -163.172,
+      "place": "147 km S of False Pass, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ziqjfo"
+    },
+    {
+      "event_id": "us7000u86q",
+      "event_time": "2026-12-23T09:34:53.736000Z",
+      "magnitude": 3.5,
+      "depth_km": 34.125,
+      "latitude": 51.4314,
+      "longitude": -176.7398,
+      "place": "49 km S of Adak, Alaska",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u86q"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 80,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-25",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-17",
+          "end": "2026-12-26",
+          "result": {
+            "status": "OK",
+            "records_received": 80,
+            "newest": "2026-12-25T17:51:28.311000Z"
+          }
+        }
+      ]
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 17,
+      "processed_files": 17,
+      "region_flashes": 0,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/alaska_aleutians/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-26",
+        "region_id": "alaska_aleutians",
+        "iedc_raw": 14.004,
+        "iedc_provisional": 14.004,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.8025,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 1.0,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 16.8044,
+          "goes_lightning_control": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

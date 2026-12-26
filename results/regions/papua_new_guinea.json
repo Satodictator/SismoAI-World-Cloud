@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2026-12-26T22:01:15Z",
+  "started_at": "2026-12-26T22:01:13Z",
+  "mode": "fast",
+  "status": "OK",
+  "region": {
+    "id": "papua_new_guinea",
+    "name": "Papúa Nueva Guinea",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      -12,
+      2,
+      135,
+      155
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2026-12-26T22:01:15Z",
+    "day": "2026-12-26",
+    "region_id": "papua_new_guinea",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.7333333333333333,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:42:40Z",
+        "last_success": "2026-12-26T10:42:40Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2026-12-26T22:01:14Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/papua_new_guinea/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2026-12-26T10:42:35Z",
+        "last_success": "2026-12-26T10:42:35Z",
+        "records": 4802,
+        "freshness_hours": 336.0,
+        "coverage": 0.5714285714285714,
+        "quality": 0.5028571428571428,
+        "message": "8/14 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2026-12-26T22:01:14Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2026-12-26T22:01:14Z",
+        "last_success": "2026-12-26T22:01:14Z",
+        "records": 11,
+        "freshness_hours": 53.02149398222222,
+        "coverage": 0.05555555555555555,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-16\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-24T16:59:57.192000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:42:40Z",
+      "last_success": "2026-12-26T10:42:40Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2026-12-26T22:01:14Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/papua_new_guinea/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2026-12-26T10:42:35Z",
+      "last_success": "2026-12-26T10:42:35Z",
+      "records": 4802,
+      "freshness_hours": 336.0,
+      "coverage": 0.5714285714285714,
+      "quality": 0.5028571428571428,
+      "message": "8/14 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2026-12-26T22:01:14Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2026-12-26T22:01:14Z",
+      "last_success": "2026-12-26T22:01:14Z",
+      "records": 11,
+      "freshness_hours": 53.02149398222222,
+      "coverage": 0.05555555555555555,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-16\",\"end\":\"2026-12-26\",\"newest\":\"2026-12-24T16:59:57.192000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 4028,
+    "dtrg_r_gnss_stations": 14,
+    "dtrg_r_gnss_obs": 14315,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 65385,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4996,
+    "dtrg_r_scores": 1249,
+    "dtrg_r_backtests": 23
+  },
+  "latest_backtest": [
+    {
+      "run_id": "1a9ae62e-25e0-4ef3-9819-9279c9ca90b0",
+      "created_at": "2026-12-20T10:22:58Z",
+      "start_day": "2023-12-21",
+      "end_day": "2026-12-20",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 350,
+      "negatives": 746,
+      "tp": 0,
+      "fp": 0,
+      "tn": 746,
+      "fn": 350,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "auc": 0.49644963615473,
+      "brier": 0.27925866557673346,
+      "base_brier": 0.21736307208695022,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":350,\"negatives\":746,\"tp\":0,\"fp\":0,\"tn\":746,\"fn\":350,\"precision\":null,\"recall\":0.0,\"specificity\":1.0,\"f1\":null,\"auc\":0.49644963615473,\"brier\":0.27925866557673346,\"base_brier\":0.21736307208695022,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u8cb",
+      "event_time": "2026-12-24T16:59:57.192000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -5.5214,
+      "longitude": 152.1982,
+      "place": "130 km S of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb"
+    },
+    {
+      "event_id": "us7000u8bf",
+      "event_time": "2026-12-24T13:44:51.920000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -2.9078,
+      "longitude": 136.3705,
+      "place": "108 km ENE of Nabire, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bf"
+    },
+    {
+      "event_id": "us7000u85u",
+      "event_time": "2026-12-23T20:12:15.246000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -5.4651,
+      "longitude": 152.2608,
+      "place": "124 km S of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u"
+    },
+    {
+      "event_id": "us7000u7w9",
+      "event_time": "2026-12-22T15:00:29.682000Z",
+      "magnitude": 4.5,
+      "depth_km": 68.056,
+      "latitude": -6.5535,
+      "longitude": 149.3026,
+      "place": "46 km SW of Kandrian, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9"
+    },
+    {
+      "event_id": "us7000u7j0",
+      "event_time": "2026-12-21T04:11:00.728000Z",
+      "magnitude": 4.5,
+      "depth_km": 46.888,
+      "latitude": -7.2934,
+      "longitude": 147.6117,
+      "place": "85 km SSW of Finschhafen, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0"
+    },
+    {
+      "event_id": "us7000u7ep",
+      "event_time": "2026-12-20T10:40:22.785000Z",
+      "magnitude": 4.7,
+      "depth_km": 143.923,
+      "latitude": -5.2479,
+      "longitude": 146.3345,
+      "place": "60 km E of Madang, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep"
+    },
+    {
+      "event_id": "us7000u7ae",
+      "event_time": "2026-12-19T14:39:20.993000Z",
+      "magnitude": 4.3,
+      "depth_km": 183.341,
+      "latitude": -5.5269,
+      "longitude": 147.0957,
+      "place": "132 km N of Lae, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ae"
+    },
+    {
+      "event_id": "us7000u79d",
+      "event_time": "2026-12-19T08:22:59.141000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -6.181,
+      "longitude": 151.5398,
+      "place": "170 km ESE of Kimbe, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d"
+    },
+    {
+      "event_id": "us7000u72g",
+      "event_time": "2026-12-18T13:23:51.558000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -2.7961,
+      "longitude": 147.7652,
+      "place": "100 km SSE of Lorengau, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g"
+    },
+    {
+      "event_id": "us7000u6ih",
+      "event_time": "2026-12-16T10:30:51.788000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -7.9496,
+      "longitude": 154.7383,
+      "place": "198 km SSW of Panguna, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih"
+    },
+    {
+      "event_id": "us7000u6hu",
+      "event_time": "2026-12-16T08:09:02.169000Z",
+      "magnitude": 4.6,
+      "depth_km": 106.562,
+      "latitude": -5.5514,
+      "longitude": 150.1676,
+      "place": "3 km E of Kimbe, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu"
+    },
+    {
+      "event_id": "us7000u616",
+      "event_time": "2026-12-13T18:15:12.991000Z",
+      "magnitude": 5.1,
+      "depth_km": 10.0,
+      "latitude": -6.1878,
+      "longitude": 151.2795,
+      "place": "144 km ESE of Kimbe, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616"
+    },
+    {
+      "event_id": "us7000u5xn",
+      "event_time": "2026-12-13T01:51:55.884000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -6.381,
+      "longitude": 143.5522,
+      "place": "28 km SSW of Mendi, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn"
+    },
+    {
+      "event_id": "us7000u5wd",
+      "event_time": "2026-12-12T19:38:47.454000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -1.1657,
+      "longitude": 138.6842,
+      "place": "268 km NW of Abepura, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd"
+    },
+    {
+      "event_id": "us7000u6vd",
+      "event_time": "2026-12-10T17:38:52.088000Z",
+      "magnitude": 4.0,
+      "depth_km": 60.312,
+      "latitude": -4.5803,
+      "longitude": 152.9476,
+      "place": "79 km ESE of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6vd"
+    },
+    {
+      "event_id": "us7000u6v0",
+      "event_time": "2026-12-10T07:42:29.993000Z",
+      "magnitude": 4.5,
+      "depth_km": 43.006,
+      "latitude": -2.2998,
+      "longitude": 138.9592,
+      "place": "188 km W of Abepura, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6v0"
+    },
+    {
+      "event_id": "us6000uhct",
+      "event_time": "2026-12-09T21:41:44.656000Z",
+      "magnitude": 5.1,
+      "depth_km": 97.338,
+      "latitude": -5.8403,
+      "longitude": 150.0851,
+      "place": "32 km S of Kimbe, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct"
+    },
+    {
+      "event_id": "us6000uh6v",
+      "event_time": "2026-12-09T09:08:54.566000Z",
+      "magnitude": 5.1,
+      "depth_km": 24.326,
+      "latitude": -6.9292,
+      "longitude": 146.9016,
+      "place": "25 km SSW of Lae, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v"
+    },
+    {
+      "event_id": "us7000u6dd",
+      "event_time": "2026-12-08T23:43:21.470000Z",
+      "magnitude": 4.1,
+      "depth_km": 35.0,
+      "latitude": -3.0144,
+      "longitude": 139.4586,
+      "place": "138 km WSW of Abepura, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dd"
+    },
+    {
+      "event_id": "us6000ugxt",
+      "event_time": "2026-12-08T05:12:05.581000Z",
+      "magnitude": 4.9,
+      "depth_km": 66.655,
+      "latitude": -5.3252,
+      "longitude": 151.6477,
+      "place": "128 km SSW of Kokopo, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt"
+    },
+    {
+      "event_id": "us6000ug9g",
+      "event_time": "2026-12-07T12:14:08.465000Z",
+      "magnitude": 4.7,
+      "depth_km": 92.145,
+      "latitude": -5.5735,
+      "longitude": 146.5345,
+      "place": "91 km ESE of Madang, Papua New Guinea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g"
+    },
+    {
+      "event_id": "us6000ug3j",
+      "event_time": "2026-12-06T12:21:33.714000Z",
+      "magnitude": 5.5,
+      "depth_km": 10.0,
+      "latitude": -9.8637,
+      "longitude": 154.1606,
+      "place": "D'Entrecasteaux Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
+    },
+    {
+      "event_id": "us6000ug3i",
+      "event_time": "2026-12-06T12:17:47.788000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": -10.0212,
+      "longitude": 154.3157,
+      "place": "D'Entrecasteaux Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i"
+    },
+    {
+      "event_id": "us6000ug3f",
+      "event_time": "2026-12-06T11:40:28.019000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": -9.7557,
+      "longitude": 154.4646,
+      "place": "D'Entrecasteaux Islands region",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f"
+    },
+    {
+      "event_id": "us6000ug36",
+      "event_time": "2026-12-06T09:12:24.705000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": -9.8671,
+      "longitude": 154.8311,
+      "place": "294 km SW of Gizo, Solomon Islands",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 11,
+      "oldest_before": "2021-07-29",
+      "newest_before": "2026-12-24",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-16",
+          "end": "2026-12-26",
+          "result": {
+            "status": "OK",
+            "records_received": 11,
+            "newest": "2026-12-24T16:59:57.192000Z"
+          }
+        }
+      ]
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/papua_new_guinea/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 401,
+      "current": {
+        "day": "2026-12-26",
+        "region_id": "papua_new_guinea",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.7333,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}
