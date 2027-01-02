@@ -1,0 +1,564 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2027-01-02T10:55:15Z",
+  "started_at": "2027-01-02T10:54:52Z",
+  "mode": "daily",
+  "status": "OK",
+  "region": {
+    "id": "chile_north",
+    "name": "Chile Norte",
+    "group": "Americas",
+    "bbox": [
+      -32,
+      -18,
+      -75,
+      -65
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2027-01-02T10:55:15Z",
+    "day": "2027-01-02",
+    "region_id": "chile_north",
+    "iedc_raw": 19.757,
+    "iedc_provisional": 19.757,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.7386111111111111,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 0.7444444444444445,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [
+      {
+        "family": "goes_lightning_control",
+        "feature": "goes_flash_count",
+        "score": 99.97,
+        "reason": "Actividad de rayos GLM por encima de su línea base atmosférica",
+        "z": 17.604
+      },
+      {
+        "family": "goes_lightning_control",
+        "feature": "goes_energy",
+        "score": 98.81,
+        "reason": "Energía óptica GLM agregada por encima de su línea base",
+        "z": 9.744
+      }
+    ],
+    "family_scores": {
+      "seismic": 3.8307,
+      "goes_lightning_control": 99.3869
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:55:14Z",
+        "last_success": "2027-01-02T10:55:14Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2027-01-02T10:55:14Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/chile_north/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:55:06Z",
+        "last_success": "2027-01-02T10:55:06Z",
+        "records": 4052,
+        "freshness_hours": 504.0,
+        "coverage": 0.4,
+        "quality": 0.35200000000000004,
+        "message": "8/20 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:55:09Z",
+        "last_success": "2027-01-02T10:55:09Z",
+        "records": 31,
+        "freshness_hours": 0.0047094983333333335,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "31/31 archivos GLM procesados; 133 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":60}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:54:52Z",
+        "last_success": "2027-01-02T10:54:52Z",
+        "records": 28,
+        "freshness_hours": 32.5773010275,
+        "coverage": 0.08888888888888889,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2027-01-02\",\"newest\":\"2027-01-01T02:20:14.656000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:55:14Z",
+      "last_success": "2027-01-02T10:55:14Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2027-01-02T10:55:14Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/chile_north/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:55:06Z",
+      "last_success": "2027-01-02T10:55:06Z",
+      "records": 4052,
+      "freshness_hours": 504.0,
+      "coverage": 0.4,
+      "quality": 0.35200000000000004,
+      "message": "8/20 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:55:09Z",
+      "last_success": "2027-01-02T10:55:09Z",
+      "records": 31,
+      "freshness_hours": 0.0047094983333333335,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "31/31 archivos GLM procesados; 133 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":60}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:54:52Z",
+      "last_success": "2027-01-02T10:54:52Z",
+      "records": 28,
+      "freshness_hours": 32.5773010275,
+      "coverage": 0.08888888888888889,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2027-01-02\",\"newest\":\"2027-01-01T02:20:14.656000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 3820,
+    "dtrg_r_gnss_stations": 20,
+    "dtrg_r_gnss_obs": 13549,
+    "dtrg_r_goes_files": 8079,
+    "dtrg_r_goes_daily": 168,
+    "dtrg_r_insar_scenes": 77052,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7536,
+    "dtrg_r_scores": 1256,
+    "dtrg_r_backtests": 24
+  },
+  "latest_backtest": [
+    {
+      "run_id": "c0ec3f9a-d743-4fd5-9d94-e9554371f14c",
+      "created_at": "2026-12-27T11:23:34Z",
+      "start_day": "2023-12-28",
+      "end_day": "2026-12-27",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 553,
+      "negatives": 543,
+      "tp": 0,
+      "fp": 0,
+      "tn": 543,
+      "fn": 553,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "auc": 0.49363425347759915,
+      "brier": 0.44282621311140474,
+      "base_brier": 0.24997918775640604,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":553,\"negatives\":543,\"tp\":0,\"fp\":0,\"tn\":543,\"fn\":553,\"precision\":null,\"recall\":0.0,\"specificity\":1.0,\"f1\":null,\"auc\":0.49363425347759915,\"brier\":0.44282621311140474,\"base_brier\":0.24997918775640604,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u9ps",
+      "event_time": "2027-01-01T02:20:14.656000Z",
+      "magnitude": 3.9,
+      "depth_km": 19.114,
+      "latitude": -29.6331,
+      "longitude": -72.1652,
+      "place": "87 km WNW of Coquimbo, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ps"
+    },
+    {
+      "event_id": "us7000u9dy",
+      "event_time": "2026-12-30T17:17:56.266000Z",
+      "magnitude": 4.4,
+      "depth_km": 163.865,
+      "latitude": -22.6002,
+      "longitude": -67.6064,
+      "place": "70 km ENE of San Pedro de Atacama, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9dy"
+    },
+    {
+      "event_id": "us7000u9d2",
+      "event_time": "2026-12-30T13:08:41.538000Z",
+      "magnitude": 6.0,
+      "depth_km": 186.875,
+      "latitude": -23.9806,
+      "longitude": -66.7402,
+      "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+    },
+    {
+      "event_id": "us7000u97s",
+      "event_time": "2026-12-29T15:09:39.049000Z",
+      "magnitude": 4.2,
+      "depth_km": 123.222,
+      "latitude": -21.857,
+      "longitude": -68.772,
+      "place": "68 km NNE of Calama, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97s"
+    },
+    {
+      "event_id": "us7000u8z2",
+      "event_time": "2026-12-28T07:21:05.135000Z",
+      "magnitude": 4.5,
+      "depth_km": 50.372,
+      "latitude": -29.7404,
+      "longitude": -71.4942,
+      "place": "27 km NNW of Coquimbo, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2"
+    },
+    {
+      "event_id": "us7000u8yg",
+      "event_time": "2026-12-28T02:49:57.992000Z",
+      "magnitude": 4.4,
+      "depth_km": 174.254,
+      "latitude": -24.2844,
+      "longitude": -67.1706,
+      "place": "86 km W of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yg"
+    },
+    {
+      "event_id": "us7000u8rj",
+      "event_time": "2026-12-27T03:28:22.772000Z",
+      "magnitude": 4.7,
+      "depth_km": 112.964,
+      "latitude": -19.471,
+      "longitude": -69.1896,
+      "place": "30 km SE of Camiña, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj"
+    },
+    {
+      "event_id": "us7000u8nl",
+      "event_time": "2026-12-26T14:57:32.896000Z",
+      "magnitude": 5.0,
+      "depth_km": 38.209,
+      "latitude": -26.2793,
+      "longitude": -70.7562,
+      "place": "72 km W of Diego de Almagro, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
+    },
+    {
+      "event_id": "us7000u8jr",
+      "event_time": "2026-12-25T21:35:44.207000Z",
+      "magnitude": 4.3,
+      "depth_km": 101.161,
+      "latitude": -25.9842,
+      "longitude": -69.3131,
+      "place": "85 km ENE of Diego de Almagro, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jr"
+    },
+    {
+      "event_id": "us7000u8jf",
+      "event_time": "2026-12-25T20:28:02.617000Z",
+      "magnitude": 4.1,
+      "depth_km": 197.288,
+      "latitude": -24.1662,
+      "longitude": -66.9098,
+      "place": "60 km W of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jf"
+    },
+    {
+      "event_id": "us7000u8j3",
+      "event_time": "2026-12-25T19:23:43.912000Z",
+      "magnitude": 4.1,
+      "depth_km": 205.525,
+      "latitude": -23.2388,
+      "longitude": -66.614,
+      "place": "95 km W of El Aguilar, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8j3"
+    },
+    {
+      "event_id": "us7000u8ep",
+      "event_time": "2026-12-25T03:29:13.181000Z",
+      "magnitude": 4.5,
+      "depth_km": 236.364,
+      "latitude": -21.6658,
+      "longitude": -66.6767,
+      "place": "93 km SSW of Atocha, Bolivia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep"
+    },
+    {
+      "event_id": "us7000u8ad",
+      "event_time": "2026-12-24T07:55:11.495000Z",
+      "magnitude": 4.1,
+      "depth_km": 56.611,
+      "latitude": -19.283,
+      "longitude": -70.1776,
+      "place": "13 km S of Cuya, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ad"
+    },
+    {
+      "event_id": "us7000u83i",
+      "event_time": "2026-12-23T15:57:04.809000Z",
+      "magnitude": 4.9,
+      "depth_km": 89.38,
+      "latitude": -27.9537,
+      "longitude": -70.026,
+      "place": "71 km SSE of Copiapó, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
+    },
+    {
+      "event_id": "us7000u820",
+      "event_time": "2026-12-23T09:11:12.351000Z",
+      "magnitude": 4.6,
+      "depth_km": 122.837,
+      "latitude": -20.3034,
+      "longitude": -68.7062,
+      "place": "99 km E of La Tirana, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820"
+    },
+    {
+      "event_id": "us7000u7zv",
+      "event_time": "2026-12-23T00:05:05.160000Z",
+      "magnitude": 4.7,
+      "depth_km": 266.679,
+      "latitude": -22.3661,
+      "longitude": -66.1691,
+      "place": "62 km NW of Abra Pampa, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
+    },
+    {
+      "event_id": "us7000u7up",
+      "event_time": "2026-12-22T06:24:05.536000Z",
+      "magnitude": 4.4,
+      "depth_km": 220.185,
+      "latitude": -23.9262,
+      "longitude": -66.7779,
+      "place": "56 km NW of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7up"
+    },
+    {
+      "event_id": "us7000u7u6",
+      "event_time": "2026-12-22T04:39:42.895000Z",
+      "magnitude": 3.4,
+      "depth_km": 57.022,
+      "latitude": -20.6381,
+      "longitude": -69.5112,
+      "place": "36 km SSE of La Tirana, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6"
+    },
+    {
+      "event_id": "us7000u7kb",
+      "event_time": "2026-12-21T07:23:11.957000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": -27.7143,
+      "longitude": -65.5325,
+      "place": "8 km NE of La Cocha, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb"
+    },
+    {
+      "event_id": "us7000u7h9",
+      "event_time": "2026-12-20T20:42:27.499000Z",
+      "magnitude": 4.3,
+      "depth_km": 188.006,
+      "latitude": -21.2464,
+      "longitude": -67.3412,
+      "place": "94 km E of Ollagüe, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7h9"
+    },
+    {
+      "event_id": "us7000u7fm",
+      "event_time": "2026-12-20T14:41:03.591000Z",
+      "magnitude": 4.5,
+      "depth_km": 203.268,
+      "latitude": -23.2648,
+      "longitude": -66.6695,
+      "place": "101 km W of El Aguilar, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm"
+    },
+    {
+      "event_id": "us7000u7d6",
+      "event_time": "2026-12-20T03:19:28.705000Z",
+      "magnitude": 4.4,
+      "depth_km": 207.296,
+      "latitude": -24.3063,
+      "longitude": -67.3824,
+      "place": "108 km W of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d6"
+    },
+    {
+      "event_id": "us7000u76t",
+      "event_time": "2026-12-18T22:38:17.823000Z",
+      "magnitude": 5.1,
+      "depth_km": 202.816,
+      "latitude": -23.1934,
+      "longitude": -66.6654,
+      "place": "100 km W of El Aguilar, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
+    },
+    {
+      "event_id": "us7000u72r",
+      "event_time": "2026-12-18T14:24:18.411000Z",
+      "magnitude": 4.5,
+      "depth_km": 179.254,
+      "latitude": -23.8365,
+      "longitude": -67.1044,
+      "place": "90 km WNW of San Antonio de los Cobres, Argentina",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r"
+    },
+    {
+      "event_id": "us7000u71v",
+      "event_time": "2026-12-18T10:29:22.052000Z",
+      "magnitude": 4.5,
+      "depth_km": 119.581,
+      "latitude": -23.1834,
+      "longitude": -67.831,
+      "place": "48 km SE of San Pedro de Atacama, Chile",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 28,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2027-01-01",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-17",
+          "end": "2027-01-02",
+          "result": {
+            "status": "OK",
+            "records_received": 28,
+            "newest": "2027-01-01T02:20:14.656000Z"
+          }
+        }
+      ]
+    },
+    "gnss": {
+      "status": "OK",
+      "stations_discovered": 20,
+      "stations_ok": 8,
+      "observations": 4052,
+      "last_observation": "2026-12-12"
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 31,
+      "processed_files": 31,
+      "region_flashes": 133,
+      "errors": []
+    },
+    "insar_catalog": {
+      "status": "OK",
+      "scenes": 1000,
+      "opera_products": 500,
+      "disp_candidates": 0,
+      "downloaded": 0,
+      "notice": "ASF catalog search; displacement analysis requires downloaded/local InSAR products.",
+      "download_errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/chile_north/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 451,
+      "current": {
+        "day": "2027-01-02",
+        "region_id": "chile_north",
+        "iedc_raw": 19.757,
+        "iedc_provisional": 19.757,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.7386,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 0.7444,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 3.8307,
+          "goes_lightning_control": 99.3869
+        },
+        "reasons": [
+          {
+            "family": "goes_lightning_control",
+            "feature": "goes_flash_count",
+            "score": 99.97,
+            "reason": "Actividad de rayos GLM por encima de su línea base atmosférica",
+            "z": 17.604
+          },
+          {
+            "family": "goes_lightning_control",
+            "feature": "goes_energy",
+            "score": 98.81,
+            "reason": "Energía óptica GLM agregada por encima de su línea base",
+            "z": 9.744
+          }
+        ],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

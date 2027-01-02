@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2027-01-02T10:56:48Z",
+  "started_at": "2027-01-02T10:56:29Z",
+  "mode": "daily",
+  "status": "OK",
+  "region": {
+    "id": "banda_molucca",
+    "name": "Banda–Molucas",
+    "group": "Asia–Oceanía",
+    "bbox": [
+      -12,
+      5,
+      116,
+      136
+    ],
+    "min_magnitude": 3.0,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2027-01-02T10:56:48Z",
+    "day": "2027-01-02",
+    "region_id": "banda_molucca",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.95,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:56:47Z",
+        "last_success": "2027-01-02T10:56:47Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2027-01-02T10:56:47Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/banda_molucca/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:56:42Z",
+        "last_success": "2027-01-02T10:56:42Z",
+        "records": 7335,
+        "freshness_hours": 504.0,
+        "coverage": 0.75,
+        "quality": 0.66,
+        "message": "12/16 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2027-01-02T10:56:42Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:56:30Z",
+        "last_success": "2027-01-02T10:56:30Z",
+        "records": 27,
+        "freshness_hours": 26.99143533138889,
+        "coverage": 0.08888888888888889,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2027-01-02\",\"newest\":\"2027-01-01T07:57:01.222000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:56:47Z",
+      "last_success": "2027-01-02T10:56:47Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2027-01-02T10:56:47Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/banda_molucca/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:56:42Z",
+      "last_success": "2027-01-02T10:56:42Z",
+      "records": 7335,
+      "freshness_hours": 504.0,
+      "coverage": 0.75,
+      "quality": 0.66,
+      "message": "12/16 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2027-01-02T10:56:42Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:56:30Z",
+      "last_success": "2027-01-02T10:56:30Z",
+      "records": 27,
+      "freshness_hours": 26.99143533138889,
+      "coverage": 0.08888888888888889,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-17\",\"end\":\"2027-01-02\",\"newest\":\"2027-01-01T07:57:01.222000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 8100,
+    "dtrg_r_gnss_stations": 16,
+    "dtrg_r_gnss_obs": 21702,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 84123,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 5024,
+    "dtrg_r_scores": 1256,
+    "dtrg_r_backtests": 24
+  },
+  "latest_backtest": [
+    {
+      "run_id": "569cdbbc-a639-48d8-a9d4-307403426cad",
+      "created_at": "2026-12-27T11:24:44Z",
+      "start_day": "2023-12-28",
+      "end_day": "2026-12-27",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 453,
+      "negatives": 643,
+      "tp": 7,
+      "fp": 0,
+      "tn": 643,
+      "fn": 446,
+      "precision": 1.0,
+      "recall": 0.01545253863134658,
+      "specificity": 1.0,
+      "f1": 0.03043478260869565,
+      "auc": 0.517328746665568,
+      "brier": 0.34965118639598536,
+      "base_brier": 0.24248678006287153,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":453,\"negatives\":643,\"tp\":7,\"fp\":0,\"tn\":643,\"fn\":446,\"precision\":1.0,\"recall\":0.01545253863134658,\"specificity\":1.0,\"f1\":0.03043478260869565,\"auc\":0.517328746665568,\"brier\":0.34965118639598536,\"base_brier\":0.24248678006287153,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u9qv",
+      "event_time": "2027-01-01T07:57:01.222000Z",
+      "magnitude": 4.5,
+      "depth_km": 9.654,
+      "latitude": -5.5896,
+      "longitude": 125.3039,
+      "place": "297 km ESE of Katobu, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv"
+    },
+    {
+      "event_id": "us7000u99p",
+      "event_time": "2026-12-29T22:40:50.903000Z",
+      "magnitude": 4.4,
+      "depth_km": 73.396,
+      "latitude": 3.3405,
+      "longitude": 126.4474,
+      "place": "248 km NW of Tobelo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99p"
+    },
+    {
+      "event_id": "us7000u97k",
+      "event_time": "2026-12-29T13:55:01.796000Z",
+      "magnitude": 4.1,
+      "depth_km": 102.733,
+      "latitude": -4.0357,
+      "longitude": 128.9282,
+      "place": "76 km S of Amahai, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97k"
+    },
+    {
+      "event_id": "us7000u91t",
+      "event_time": "2026-12-28T18:45:33.494000Z",
+      "magnitude": 5.1,
+      "depth_km": 64.499,
+      "latitude": 0.5208,
+      "longitude": 126.9013,
+      "place": "61 km WSW of Ternate, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
+    },
+    {
+      "event_id": "us7000u8wa",
+      "event_time": "2026-12-27T20:32:58.193000Z",
+      "magnitude": 4.7,
+      "depth_km": 177.272,
+      "latitude": -6.5956,
+      "longitude": 129.8352,
+      "place": "Banda Sea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa"
+    },
+    {
+      "event_id": "us7000u8ry",
+      "event_time": "2026-12-27T04:49:56.998000Z",
+      "magnitude": 4.5,
+      "depth_km": 118.62,
+      "latitude": -6.1334,
+      "longitude": 130.6849,
+      "place": "235 km WSW of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry"
+    },
+    {
+      "event_id": "us7000u8rs",
+      "event_time": "2026-12-27T04:03:08.377000Z",
+      "magnitude": 5.4,
+      "depth_km": 10.0,
+      "latitude": -3.1129,
+      "longitude": 127.2231,
+      "place": "124 km WNW of Ambon, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs"
+    },
+    {
+      "event_id": "us7000u8r8",
+      "event_time": "2026-12-27T01:59:25.597000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -7.3514,
+      "longitude": 127.6472,
+      "place": "147 km NNE of Lospalos, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r8"
+    },
+    {
+      "event_id": "us7000u8pf",
+      "event_time": "2026-12-26T21:08:37.510000Z",
+      "magnitude": 5.5,
+      "depth_km": 639.433,
+      "latitude": -6.9537,
+      "longitude": 123.4662,
+      "place": "190 km SSE of Baubau, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf"
+    },
+    {
+      "event_id": "us7000u8l8",
+      "event_time": "2026-12-26T02:47:11.850000Z",
+      "magnitude": 4.1,
+      "depth_km": 408.564,
+      "latitude": -7.5411,
+      "longitude": 127.6024,
+      "place": "127 km NNE of Lospalos, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l8"
+    },
+    {
+      "event_id": "us7000u8jv",
+      "event_time": "2026-12-25T21:52:23.612000Z",
+      "magnitude": 5.5,
+      "depth_km": 35.0,
+      "latitude": 0.8933,
+      "longitude": 119.93,
+      "place": "199 km N of Palu, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv"
+    },
+    {
+      "event_id": "us7000u8je",
+      "event_time": "2026-12-25T20:19:18.161000Z",
+      "magnitude": 4.3,
+      "depth_km": 51.721,
+      "latitude": -6.5345,
+      "longitude": 130.3128,
+      "place": "288 km WSW of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8je"
+    },
+    {
+      "event_id": "us7000u890",
+      "event_time": "2026-12-24T02:04:11.887000Z",
+      "magnitude": 4.6,
+      "depth_km": 187.454,
+      "latitude": -5.4834,
+      "longitude": 129.7653,
+      "place": "254 km SSE of Amahai, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890"
+    },
+    {
+      "event_id": "us7000u85g",
+      "event_time": "2026-12-23T19:45:57.331000Z",
+      "magnitude": 4.5,
+      "depth_km": 9.643,
+      "latitude": -5.0358,
+      "longitude": 130.5594,
+      "place": "251 km WNW of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85g"
+    },
+    {
+      "event_id": "us7000u821",
+      "event_time": "2026-12-23T09:26:30.481000Z",
+      "magnitude": 4.3,
+      "depth_km": 156.694,
+      "latitude": -7.2727,
+      "longitude": 129.0201,
+      "place": "262 km ENE of Lospalos, Timor Leste",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u821"
+    },
+    {
+      "event_id": "us7000u7vv",
+      "event_time": "2026-12-22T12:48:21.255000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": -7.5189,
+      "longitude": 120.9106,
+      "place": "130 km NNE of Ruteng, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vv"
+    },
+    {
+      "event_id": "us7000u7tc",
+      "event_time": "2026-12-22T00:48:58.228000Z",
+      "magnitude": 4.6,
+      "depth_km": 100.951,
+      "latitude": -5.3599,
+      "longitude": 130.447,
+      "place": "257 km W of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tc"
+    },
+    {
+      "event_id": "us7000u7hy",
+      "event_time": "2026-12-20T22:33:45.790000Z",
+      "magnitude": 4.4,
+      "depth_km": 198.638,
+      "latitude": -6.429,
+      "longitude": 129.1208,
+      "place": "Banda Sea",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7hy"
+    },
+    {
+      "event_id": "us7000u7e5",
+      "event_time": "2026-12-20T08:16:55.179000Z",
+      "magnitude": 4.9,
+      "depth_km": 35.0,
+      "latitude": 0.5122,
+      "longitude": 126.098,
+      "place": "146 km WSW of Ternate, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5"
+    },
+    {
+      "event_id": "us7000u7df",
+      "event_time": "2026-12-20T04:49:09.350000Z",
+      "magnitude": 4.6,
+      "depth_km": 73.315,
+      "latitude": -5.3676,
+      "longitude": 130.3766,
+      "place": "264 km W of Tual, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df"
+    },
+    {
+      "event_id": "us7000u78j",
+      "event_time": "2026-12-19T06:03:01.622000Z",
+      "magnitude": 5.7,
+      "depth_km": 10.0,
+      "latitude": -5.059,
+      "longitude": 130.4188,
+      "place": "252 km SE of Masohi, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j"
+    },
+    {
+      "event_id": "us7000u74t",
+      "event_time": "2026-12-18T18:03:22.303000Z",
+      "magnitude": 4.5,
+      "depth_km": 193.271,
+      "latitude": 0.256,
+      "longitude": 121.9855,
+      "place": "123 km WSW of Gorontalo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t"
+    },
+    {
+      "event_id": "us7000u6yx",
+      "event_time": "2026-12-18T07:06:48.168000Z",
+      "magnitude": 5.9,
+      "depth_km": 104.467,
+      "latitude": -9.4871,
+      "longitude": 121.3981,
+      "place": "76 km SSW of Ende, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
+    },
+    {
+      "event_id": "us7000u6xp",
+      "event_time": "2026-12-18T01:40:56.707000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": -5.932,
+      "longitude": 127.0568,
+      "place": "277 km SSW of Ambon, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp"
+    },
+    {
+      "event_id": "us7000u6uv",
+      "event_time": "2026-12-17T17:51:11.085000Z",
+      "magnitude": 4.4,
+      "depth_km": 192.298,
+      "latitude": -8.2192,
+      "longitude": 119.5898,
+      "place": "42 km NNE of Komodo, Indonesia",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uv"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 27,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2027-01-01",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-17",
+          "end": "2027-01-02",
+          "result": {
+            "status": "OK",
+            "records_received": 27,
+            "newest": "2027-01-01T07:57:01.222000Z"
+          }
+        }
+      ]
+    },
+    "gnss": {
+      "status": "OK",
+      "stations_discovered": 16,
+      "stations_ok": 12,
+      "observations": 7335,
+      "last_observation": "2026-12-12"
+    },
+    "insar_catalog": {
+      "status": "OK",
+      "scenes": 1000,
+      "opera_products": 500,
+      "disp_candidates": 0,
+      "downloaded": 0,
+      "notice": "ASF catalog search; displacement analysis requires downloaded/local InSAR products.",
+      "download_errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/banda_molucca/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 451,
+      "current": {
+        "day": "2027-01-02",
+        "region_id": "banda_molucca",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.95,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

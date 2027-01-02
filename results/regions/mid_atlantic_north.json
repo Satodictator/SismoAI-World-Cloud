@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2027-01-02T10:57:22Z",
+  "started_at": "2027-01-02T10:57:12Z",
+  "mode": "daily",
+  "status": "OK",
+  "region": {
+    "id": "mid_atlantic_north",
+    "name": "Dorsal Mesoatlántica Norte",
+    "group": "Océanos",
+    "bbox": [
+      0,
+      65,
+      -45,
+      -10
+    ],
+    "min_magnitude": 3.5,
+    "backtest_event_magnitude": 5.5
+  },
+  "current": {
+    "calculated_at": "2027-01-02T10:57:22Z",
+    "day": "2027-01-02",
+    "region_id": "mid_atlantic_north",
+    "iedc_raw": 0.232,
+    "iedc_provisional": 0.232,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.6483333333333333,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 0.38333333333333336,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0,
+      "goes_lightning_control": 1.3898
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2027-01-02T10:57:21Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Catálogo InSAR desactivado para esta macroregión oceánica",
+        "details_json": "{\"reason\":\"Catálogo InSAR desactivado para esta macroregión oceánica\"}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2027-01-02T10:57:21Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/mid_atlantic_north/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:57:18Z",
+        "last_success": "2027-01-02T10:57:18Z",
+        "records": 4722,
+        "freshness_hours": 504.0,
+        "coverage": 0.8,
+        "quality": 0.7040000000000001,
+        "message": "8/10 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:57:21Z",
+        "last_success": "2027-01-02T10:57:21Z",
+        "records": 31,
+        "freshness_hours": 0.0025718633333333333,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "31/31 archivos GLM procesados; 226 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":60}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:57:12Z",
+        "last_success": "2027-01-02T10:57:12Z",
+        "records": 14,
+        "freshness_hours": 137.36597708333335,
+        "coverage": 0.11666666666666667,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-12\",\"end\":\"2027-01-02\",\"newest\":\"2026-12-27T17:35:14.850000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2027-01-02T10:57:21Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Catálogo InSAR desactivado para esta macroregión oceánica",
+      "details_json": "{\"reason\":\"Catálogo InSAR desactivado para esta macroregión oceánica\"}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2027-01-02T10:57:21Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/mid_atlantic_north/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:57:18Z",
+      "last_success": "2027-01-02T10:57:18Z",
+      "records": 4722,
+      "freshness_hours": 504.0,
+      "coverage": 0.8,
+      "quality": 0.7040000000000001,
+      "message": "8/10 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:57:21Z",
+      "last_success": "2027-01-02T10:57:21Z",
+      "records": 31,
+      "freshness_hours": 0.0025718633333333333,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "31/31 archivos GLM procesados; 226 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":60}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:57:12Z",
+      "last_success": "2027-01-02T10:57:12Z",
+      "records": 14,
+      "freshness_hours": 137.36597708333335,
+      "coverage": 0.11666666666666667,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-12\",\"end\":\"2027-01-02\",\"newest\":\"2026-12-27T17:35:14.850000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 1616,
+    "dtrg_r_gnss_stations": 10,
+    "dtrg_r_gnss_obs": 13502,
+    "dtrg_r_goes_files": 8089,
+    "dtrg_r_goes_daily": 168,
+    "dtrg_r_insar_scenes": 0,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7536,
+    "dtrg_r_scores": 1256,
+    "dtrg_r_backtests": 24
+  },
+  "latest_backtest": [
+    {
+      "run_id": "efd77343-e92e-4ce7-a779-2894325f2fb2",
+      "created_at": "2026-12-27T11:25:26Z",
+      "start_day": "2023-12-28",
+      "end_day": "2026-12-27",
+      "horizon_days": 7,
+      "event_magnitude": 5.5,
+      "threshold": 50.0,
+      "positives": 133,
+      "negatives": 963,
+      "tp": 2,
+      "fp": 4,
+      "tn": 959,
+      "fn": 131,
+      "precision": 0.3333333333333333,
+      "recall": 0.015037593984962405,
+      "specificity": 0.995846313603323,
+      "f1": 0.02877697841726619,
+      "auc": 0.6525777059471107,
+      "brier": 0.10634385467071149,
+      "base_brier": 0.10662445388673082,
+      "false_alarms_per_100_days": 0.36496350364963503,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":133,\"negatives\":963,\"tp\":2,\"fp\":4,\"tn\":959,\"fn\":131,\"precision\":0.3333333333333333,\"recall\":0.015037593984962405,\"specificity\":0.995846313603323,\"f1\":0.02877697841726619,\"auc\":0.6525777059471107,\"brier\":0.10634385467071149,\"base_brier\":0.10662445388673082,\"false_alarms_per_100_days\":0.36496350364963503,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u95n",
+      "event_time": "2026-12-27T17:35:14.850000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 57.886,
+      "longitude": -32.7205,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95n"
+    },
+    {
+      "event_id": "us7000u95k",
+      "event_time": "2026-12-27T12:43:52.200000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 57.4973,
+      "longitude": -32.8532,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95k"
+    },
+    {
+      "event_id": "us7000u8tj",
+      "event_time": "2026-12-27T11:47:22.498000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 57.7208,
+      "longitude": -32.7721,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj"
+    },
+    {
+      "event_id": "us7000u8tg",
+      "event_time": "2026-12-27T11:27:48.593000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 57.8537,
+      "longitude": -32.8488,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg"
+    },
+    {
+      "event_id": "us7000u8s7",
+      "event_time": "2026-12-27T06:27:55.469000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 36.2266,
+      "longitude": -10.6515,
+      "place": "175 km WSW of Sagres, Portugal",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8s7"
+    },
+    {
+      "event_id": "us7000u7xj",
+      "event_time": "2026-12-22T17:43:31.332000Z",
+      "magnitude": 5.4,
+      "depth_km": 10.0,
+      "latitude": 64.6137,
+      "longitude": -17.7905,
+      "place": "120 km S of Akureyri, Iceland",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
+    },
+    {
+      "event_id": "us7000u7ea",
+      "event_time": "2026-12-20T08:56:45.246000Z",
+      "magnitude": 5.4,
+      "depth_km": 10.0,
+      "latitude": 45.951,
+      "longitude": -27.619,
+      "place": "northern Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea"
+    },
+    {
+      "event_id": "us7000u775",
+      "event_time": "2026-12-18T23:00:13.875000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 1.0695,
+      "longitude": -26.4298,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775"
+    },
+    {
+      "event_id": "us7000u75e",
+      "event_time": "2026-12-18T19:42:55.695000Z",
+      "magnitude": 5.5,
+      "depth_km": 10.0,
+      "latitude": 0.7752,
+      "longitude": -26.5406,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
+    },
+    {
+      "event_id": "us7000u6h6",
+      "event_time": "2026-12-16T04:53:17.389000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 40.0722,
+      "longitude": -29.559,
+      "place": "150 km ENE of Santa Cruz das Flores, Portugal",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6"
+    },
+    {
+      "event_id": "us7000u6i3",
+      "event_time": "2026-12-12T21:51:56.182000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 9.5651,
+      "longitude": -40.7833,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6i3"
+    },
+    {
+      "event_id": "us7000u5v3",
+      "event_time": "2026-12-12T14:02:35.758000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": 58.9085,
+      "longitude": -31.2237,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3"
+    },
+    {
+      "event_id": "us7000u5uz",
+      "event_time": "2026-12-12T13:44:20.909000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": 58.8612,
+      "longitude": -30.8914,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz"
+    },
+    {
+      "event_id": "us7000u5ur",
+      "event_time": "2026-12-12T13:09:09.826000Z",
+      "magnitude": 5.2,
+      "depth_km": 10.0,
+      "latitude": 58.9183,
+      "longitude": -30.8203,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur"
+    },
+    {
+      "event_id": "us6000uflv",
+      "event_time": "2026-12-03T14:46:23.031000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 45.5366,
+      "longitude": -27.3143,
+      "place": "northern Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflv"
+    },
+    {
+      "event_id": "us6000ufb4",
+      "event_time": "2026-12-03T14:15:06.414000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 45.6585,
+      "longitude": -27.8483,
+      "place": "northern Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4"
+    },
+    {
+      "event_id": "us6000uflq",
+      "event_time": "2026-12-02T14:13:33.220000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 45.527,
+      "longitude": -27.5468,
+      "place": "northern Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflq"
+    },
+    {
+      "event_id": "us6000uea9",
+      "event_time": "2026-11-29T07:34:59.746000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 8.2395,
+      "longitude": -39.5199,
+      "place": "central Mid-Atlantic Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9"
+    },
+    {
+      "event_id": "us6000udyk",
+      "event_time": "2026-11-22T07:42:18.263000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 58.5897,
+      "longitude": -31.4462,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udyk"
+    },
+    {
+      "event_id": "us6000ucgj",
+      "event_time": "2026-11-21T02:24:36.721000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 58.4767,
+      "longitude": -31.746,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucgj"
+    },
+    {
+      "event_id": "us6000udx3",
+      "event_time": "2026-11-21T02:12:14.173000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 58.2892,
+      "longitude": -31.6662,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udx3"
+    },
+    {
+      "event_id": "us6000ucga",
+      "event_time": "2026-11-21T01:26:19.163000Z",
+      "magnitude": 4.8,
+      "depth_km": 10.0,
+      "latitude": 58.3321,
+      "longitude": -31.8079,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucga"
+    },
+    {
+      "event_id": "us6000uci1",
+      "event_time": "2026-11-20T22:31:20.461000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 57.3114,
+      "longitude": -32.8087,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uci1"
+    },
+    {
+      "event_id": "us6000uchy",
+      "event_time": "2026-11-20T22:30:46.271000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 57.6118,
+      "longitude": -32.2621,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchy"
+    },
+    {
+      "event_id": "us6000uce0",
+      "event_time": "2026-11-20T20:29:51.959000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 58.4869,
+      "longitude": -31.6011,
+      "place": "Reykjanes Ridge",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uce0"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 14,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-27",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-12",
+          "end": "2027-01-02",
+          "result": {
+            "status": "OK",
+            "records_received": 14,
+            "newest": "2026-12-27T17:35:14.850000Z"
+          }
+        }
+      ]
+    },
+    "gnss": {
+      "status": "OK",
+      "stations_discovered": 10,
+      "stations_ok": 8,
+      "observations": 4722,
+      "last_observation": "2026-12-12"
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 31,
+      "processed_files": 31,
+      "region_flashes": 226,
+      "errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/mid_atlantic_north/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 451,
+      "current": {
+        "day": "2027-01-02",
+        "region_id": "mid_atlantic_north",
+        "iedc_raw": 0.232,
+        "iedc_provisional": 0.232,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.6483,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 0.3833,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 0.0,
+          "goes_lightning_control": 1.3898
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2027-01-02T10:52:38Z",
+  "started_at": "2027-01-02T10:52:26Z",
+  "mode": "daily",
+  "status": "OK",
+  "region": {
+    "id": "iran_zagros",
+    "name": "Irán–Zagros",
+    "group": "Europa–África",
+    "bbox": [
+      24,
+      41,
+      43,
+      64
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2027-01-02T10:52:38Z",
+    "day": "2027-01-02",
+    "region_id": "iran_zagros",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.4388888888888889,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:52:37Z",
+        "last_success": "2027-01-02T10:52:37Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2027-01-02T10:52:37Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/iran_zagros/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:52:31Z",
+        "last_success": "2027-01-02T10:52:31Z",
+        "records": 3581,
+        "freshness_hours": 504.0,
+        "coverage": 0.3888888888888889,
+        "quality": 0.3422222222222222,
+        "message": "7/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2027-01-02T10:52:31Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:52:27Z",
+        "last_success": "2027-01-02T10:52:27Z",
+        "records": 7,
+        "freshness_hours": 61.405803588888894,
+        "coverage": 0.1,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-15\",\"end\":\"2027-01-02\",\"newest\":\"2026-12-30T21:28:06.345000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:52:37Z",
+      "last_success": "2027-01-02T10:52:37Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2027-01-02T10:52:37Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/iran_zagros/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:52:31Z",
+      "last_success": "2027-01-02T10:52:31Z",
+      "records": 3581,
+      "freshness_hours": 504.0,
+      "coverage": 0.3888888888888889,
+      "quality": 0.3422222222222222,
+      "message": "7/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2027-01-02T10:52:31Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:52:27Z",
+      "last_success": "2027-01-02T10:52:27Z",
+      "records": 7,
+      "freshness_hours": 61.405803588888894,
+      "coverage": 0.1,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-15\",\"end\":\"2027-01-02\",\"newest\":\"2026-12-30T21:28:06.345000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 1097,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 7313,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 21397,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4492,
+    "dtrg_r_scores": 1123,
+    "dtrg_r_backtests": 4
+  },
+  "latest_backtest": [
+    {
+      "run_id": "b60774b3-2bfa-4146-ac08-0c1f3b2d1fd6",
+      "created_at": "2026-12-27T11:20:56Z",
+      "start_day": "2023-12-28",
+      "end_day": "2026-12-27",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 168,
+      "negatives": 928,
+      "tp": 0,
+      "fp": 3,
+      "tn": 925,
+      "fn": 168,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 0.9967672413793104,
+      "f1": null,
+      "auc": 0.5681092210591133,
+      "brier": 0.14041391139872247,
+      "base_brier": 0.12978848100591364,
+      "false_alarms_per_100_days": 0.2737226277372263,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":168,\"negatives\":928,\"tp\":0,\"fp\":3,\"tn\":925,\"fn\":168,\"precision\":0.0,\"recall\":0.0,\"specificity\":0.9967672413793104,\"f1\":null,\"auc\":0.5681092210591133,\"brier\":0.14041391139872247,\"base_brier\":0.12978848100591364,\"false_alarms_per_100_days\":0.2737226277372263,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u9fs",
+      "event_time": "2026-12-30T21:28:06.345000Z",
+      "magnitude": 4.0,
+      "depth_km": 10.0,
+      "latitude": 32.418,
+      "longitude": 56.0779,
+      "place": "110 km NE of Bāfq, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fs"
+    },
+    {
+      "event_id": "us7000u7v0",
+      "event_time": "2026-12-22T08:33:41.685000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 29.3081,
+      "longitude": 52.0973,
+      "place": "53 km SW of Shiraz, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v0"
+    },
+    {
+      "event_id": "us7000u7rg",
+      "event_time": "2026-12-21T21:13:41.296000Z",
+      "magnitude": 4.4,
+      "depth_km": 37.446,
+      "latitude": 39.0475,
+      "longitude": 55.9018,
+      "place": "33 km WNW of Serdar, Turkmenistan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7rg"
+    },
+    {
+      "event_id": "us7000u7lg",
+      "event_time": "2026-12-21T12:40:37.432000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 38.866,
+      "longitude": 43.6766,
+      "place": "32 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
+    },
+    {
+      "event_id": "us7000u7fl",
+      "event_time": "2026-12-20T14:37:03.001000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 28.2863,
+      "longitude": 57.2327,
+      "place": "117 km SSE of Kūh Sefīd, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl"
+    },
+    {
+      "event_id": "us7000u7d7",
+      "event_time": "2026-12-20T03:54:51.634000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 32.0558,
+      "longitude": 48.2911,
+      "place": "15 km SSE of Shūsh, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7"
+    },
+    {
+      "event_id": "us7000u7bn",
+      "event_time": "2026-12-19T21:36:22.332000Z",
+      "magnitude": 5.8,
+      "depth_km": 10.0,
+      "latitude": 38.91,
+      "longitude": 43.7259,
+      "place": "34 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+    },
+    {
+      "event_id": "us7000u5ta",
+      "event_time": "2026-12-12T07:01:24.758000Z",
+      "magnitude": 4.7,
+      "depth_km": 38.476,
+      "latitude": 39.5336,
+      "longitude": 49.3624,
+      "place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta"
+    },
+    {
+      "event_id": "us7000u5ht",
+      "event_time": "2026-12-11T00:49:06.099000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 38.1195,
+      "longitude": 45.7583,
+      "place": "33 km W of Kujuvar, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ht"
+    },
+    {
+      "event_id": "us6000uh3a",
+      "event_time": "2026-12-08T23:29:30.587000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 33.3668,
+      "longitude": 46.8015,
+      "place": "46 km SE of Īlām, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh3a"
+    },
+    {
+      "event_id": "us6000ugds",
+      "event_time": "2026-12-07T14:24:36.478000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 38.6188,
+      "longitude": 44.7175,
+      "place": "21 km WNW of Khowy, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
+    },
+    {
+      "event_id": "us6000uf1b",
+      "event_time": "2026-12-02T08:48:24.262000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 33.3753,
+      "longitude": 46.6928,
+      "place": "38 km SE of Īlām, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1b"
+    },
+    {
+      "event_id": "us6000uh7y",
+      "event_time": "2026-12-02T00:16:08.985000Z",
+      "magnitude": 4.0,
+      "depth_km": 10.0,
+      "latitude": 27.8847,
+      "longitude": 53.1418,
+      "place": "44 km NE of Mohr, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7y"
+    },
+    {
+      "event_id": "us6000uesx",
+      "event_time": "2026-12-01T09:56:27.335000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": 33.4586,
+      "longitude": 46.8699,
+      "place": "46 km ESE of Īlām, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx"
+    },
+    {
+      "event_id": "us6000ueqp",
+      "event_time": "2026-12-01T03:34:15.029000Z",
+      "magnitude": 4.1,
+      "depth_km": 10.0,
+      "latitude": 38.8827,
+      "longitude": 56.7308,
+      "place": "40 km ESE of Serdar, Turkmenistan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqp"
+    },
+    {
+      "event_id": "us6000ufd6",
+      "event_time": "2026-11-26T20:09:40.083000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 36.7347,
+      "longitude": 55.131,
+      "place": "37 km NNE of Shahrud, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufd6"
+    },
+    {
+      "event_id": "us6000udqd",
+      "event_time": "2026-11-26T16:24:15.657000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 40.5772,
+      "longitude": 48.8419,
+      "place": "8 km WNW of Qobustan, Azerbaijan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udqd"
+    },
+    {
+      "event_id": "us6000uct0",
+      "event_time": "2026-11-22T15:05:46.404000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 28.7736,
+      "longitude": 56.7447,
+      "place": "55 km S of Kūh Sefīd, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uct0"
+    },
+    {
+      "event_id": "us6000ucp5",
+      "event_time": "2026-11-21T21:25:55.075000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 38.7936,
+      "longitude": 44.7738,
+      "place": "24 km WSW of Qarah Ẕīā’ od Dīn, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucp5"
+    },
+    {
+      "event_id": "us7000tyt1",
+      "event_time": "2026-11-17T14:54:00.982000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 36.358,
+      "longitude": 55.077,
+      "place": "11 km SE of Shahrud, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyt1"
+    },
+    {
+      "event_id": "us6000uccd",
+      "event_time": "2026-11-14T11:05:12.268000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 28.225,
+      "longitude": 52.422,
+      "place": "70 km SSW of Fīrūzābād, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uccd"
+    },
+    {
+      "event_id": "us7000txv8",
+      "event_time": "2026-11-12T18:23:56.367000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 28.2465,
+      "longitude": 57.1703,
+      "place": "119 km SSE of Kūh Sefīd, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000txv8"
+    },
+    {
+      "event_id": "us7000twwm",
+      "event_time": "2026-11-08T07:31:51.776000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 33.2384,
+      "longitude": 47.311,
+      "place": "12 km NNW of Darreh Shahr, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twwm"
+    },
+    {
+      "event_id": "us7000ty1h",
+      "event_time": "2026-11-06T01:48:27.500000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 31.5181,
+      "longitude": 49.0612,
+      "place": "28 km NE of sedeyen-e Yek, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty1h"
+    },
+    {
+      "event_id": "us7000twb9",
+      "event_time": "2026-11-05T18:59:01.960000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 31.6395,
+      "longitude": 49.196,
+      "place": "34 km SSW of Masjed Soleymān, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000twb9"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 7,
+      "oldest_before": "2021-12-07",
+      "newest_before": "2026-12-30",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-15",
+          "end": "2027-01-02",
+          "result": {
+            "status": "OK",
+            "records_received": 7,
+            "newest": "2026-12-30T21:28:06.345000Z"
+          }
+        }
+      ]
+    },
+    "gnss": {
+      "status": "OK",
+      "stations_discovered": 18,
+      "stations_ok": 7,
+      "observations": 3581,
+      "last_observation": "2026-12-12"
+    },
+    "insar_catalog": {
+      "status": "OK",
+      "scenes": 1000,
+      "opera_products": 500,
+      "disp_candidates": 0,
+      "downloaded": 0,
+      "notice": "ASF catalog search; displacement analysis requires downloaded/local InSAR products.",
+      "download_errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/iran_zagros/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 451,
+      "current": {
+        "day": "2027-01-02",
+        "region_id": "iran_zagros",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.4389,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2027-01-02T10:54:46Z",
+  "started_at": "2027-01-02T10:54:03Z",
+  "mode": "daily",
+  "status": "OK",
+  "region": {
+    "id": "central_america",
+    "name": "Centroamérica",
+    "group": "Americas",
+    "bbox": [
+      5,
+      19,
+      -93,
+      -77
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2027-01-02T10:54:46Z",
+    "day": "2027-01-02",
+    "region_id": "central_america",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.7219444444444445,
+    "coverage": 0.6000000000000001,
+    "data_quality": 0.9416666666666667,
+    "baseline_progress": 0.6777777777777778,
+    "available_families": 2,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0,
+      "goes_lightning_control": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:54:45Z",
+        "last_success": "2027-01-02T10:54:45Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2027-01-02T10:54:45Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/central_america/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:54:37Z",
+        "last_success": "2027-01-02T10:54:37Z",
+        "records": 3890,
+        "freshness_hours": 504.0,
+        "coverage": 0.3888888888888889,
+        "quality": 0.3422222222222222,
+        "message": "7/18 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:54:40Z",
+        "last_success": "2027-01-02T10:54:40Z",
+        "records": 31,
+        "freshness_hours": 0.009911180833333333,
+        "coverage": 1.0,
+        "quality": 0.9,
+        "message": "31/31 archivos GLM procesados; 1 flashes regionales",
+        "details_json": "{\"errors\":[],\"sampling_minutes\":60}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:54:06Z",
+        "last_success": "2027-01-02T10:54:06Z",
+        "records": 14,
+        "freshness_hours": 5.836868619166667,
+        "coverage": 0.09444444444444444,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-16\",\"end\":\"2027-01-02\",\"newest\":\"2027-01-02T05:03:53.849000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:54:45Z",
+      "last_success": "2027-01-02T10:54:45Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2027-01-02T10:54:45Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/central_america/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:54:37Z",
+      "last_success": "2027-01-02T10:54:37Z",
+      "records": 3890,
+      "freshness_hours": 504.0,
+      "coverage": 0.3888888888888889,
+      "quality": 0.3422222222222222,
+      "message": "7/18 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/llh.out\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:54:40Z",
+      "last_success": "2027-01-02T10:54:40Z",
+      "records": 31,
+      "freshness_hours": 0.009911180833333333,
+      "coverage": 1.0,
+      "quality": 0.9,
+      "message": "31/31 archivos GLM procesados; 1 flashes regionales",
+      "details_json": "{\"errors\":[],\"sampling_minutes\":60}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:54:06Z",
+      "last_success": "2027-01-02T10:54:06Z",
+      "records": 14,
+      "freshness_hours": 5.836868619166667,
+      "coverage": 0.09444444444444444,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-16\",\"end\":\"2027-01-02\",\"newest\":\"2027-01-02T05:03:53.849000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 2184,
+    "dtrg_r_gnss_stations": 18,
+    "dtrg_r_gnss_obs": 9367,
+    "dtrg_r_goes_files": 8082,
+    "dtrg_r_goes_daily": 168,
+    "dtrg_r_insar_scenes": 73611,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 7536,
+    "dtrg_r_scores": 1256,
+    "dtrg_r_backtests": 24
+  },
+  "latest_backtest": [
+    {
+      "run_id": "80dd3705-5109-4881-9324-5b1f2f6124b7",
+      "created_at": "2026-12-27T11:23:05Z",
+      "start_day": "2023-12-28",
+      "end_day": "2026-12-27",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 567,
+      "negatives": 529,
+      "tp": 0,
+      "fp": 0,
+      "tn": 529,
+      "fn": 567,
+      "precision": null,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": null,
+      "auc": 0.5495127407540766,
+      "brier": 0.42744835263530984,
+      "base_brier": 0.2496994712025187,
+      "false_alarms_per_100_days": 0.0,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1096,\"positives\":567,\"negatives\":529,\"tp\":0,\"fp\":0,\"tn\":529,\"fn\":567,\"precision\":null,\"recall\":0.0,\"specificity\":1.0,\"f1\":null,\"auc\":0.5495127407540766,\"brier\":0.42744835263530984,\"base_brier\":0.2496994712025187,\"false_alarms_per_100_days\":0.0,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u9ue",
+      "event_time": "2027-01-02T05:03:53.849000Z",
+      "magnitude": 4.6,
+      "depth_km": 10.0,
+      "latitude": 6.1973,
+      "longitude": -82.7056,
+      "place": "203 km S of Burica, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ue"
+    },
+    {
+      "event_id": "us7000u9ke",
+      "event_time": "2026-12-31T07:47:42.677000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 17.4359,
+      "longitude": -85.2235,
+      "place": "127 km NNE of Savannah Bight, Honduras",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ke"
+    },
+    {
+      "event_id": "us7000u9k0",
+      "event_time": "2026-12-31T06:44:19.787000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 16.0463,
+      "longitude": -90.2528,
+      "place": "23 km ESE of Flor de Cacao, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0"
+    },
+    {
+      "event_id": "us7000u928",
+      "event_time": "2026-12-28T19:48:14.766000Z",
+      "magnitude": 5.3,
+      "depth_km": 26.168,
+      "latitude": 12.8949,
+      "longitude": -90.1782,
+      "place": "86 km SSW of Acajutla, El Salvador",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
+    },
+    {
+      "event_id": "us7000u8yx",
+      "event_time": "2026-12-28T06:09:05.894000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 8.2981,
+      "longitude": -84.2061,
+      "place": "104 km SW of Puerto Cortés, Costa Rica",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yx"
+    },
+    {
+      "event_id": "us7000u8mg",
+      "event_time": "2026-12-26T07:17:48.280000Z",
+      "magnitude": 4.4,
+      "depth_km": 32.459,
+      "latitude": 7.8166,
+      "longitude": -77.5747,
+      "place": "20 km SSW of Púcuro, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mg"
+    },
+    {
+      "event_id": "us7000u804",
+      "event_time": "2026-12-23T00:45:13.918000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 7.406,
+      "longitude": -80.3572,
+      "place": "7 km SE of El Cacao, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804"
+    },
+    {
+      "event_id": "us7000u7qc",
+      "event_time": "2026-12-21T20:12:06.778000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 7.6776,
+      "longitude": -80.8167,
+      "place": "9 km WSW of Quebrada del Rosario, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qc"
+    },
+    {
+      "event_id": "us7000u7dn",
+      "event_time": "2026-12-20T05:48:14.452000Z",
+      "magnitude": 4.9,
+      "depth_km": 123.393,
+      "latitude": 12.4815,
+      "longitude": -87.1141,
+      "place": "6 km E of Corinto, Nicaragua",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn"
+    },
+    {
+      "event_id": "us7000u78h",
+      "event_time": "2026-12-19T05:42:53.637000Z",
+      "magnitude": 4.5,
+      "depth_km": 35.0,
+      "latitude": 13.9482,
+      "longitude": -91.7017,
+      "place": "44 km SSE of Champerico, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h"
+    },
+    {
+      "event_id": "us7000u78e",
+      "event_time": "2026-12-19T04:56:46.701000Z",
+      "magnitude": 5.5,
+      "depth_km": 35.0,
+      "latitude": 13.7809,
+      "longitude": -91.9133,
+      "place": "56 km S of Champerico, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e"
+    },
+    {
+      "event_id": "us7000u78b",
+      "event_time": "2026-12-19T04:12:31.922000Z",
+      "magnitude": 5.3,
+      "depth_km": 35.0,
+      "latitude": 13.8943,
+      "longitude": -91.8242,
+      "place": "45 km SSE of Champerico, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b"
+    },
+    {
+      "event_id": "us7000u76d",
+      "event_time": "2026-12-18T22:11:23.794000Z",
+      "magnitude": 5.0,
+      "depth_km": 86.06,
+      "latitude": 14.553,
+      "longitude": -92.9272,
+      "place": "57 km WSW of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d"
+    },
+    {
+      "event_id": "us7000u724",
+      "event_time": "2026-12-18T12:23:23.335000Z",
+      "magnitude": 4.3,
+      "depth_km": 66.509,
+      "latitude": 13.2001,
+      "longitude": -89.2556,
+      "place": "32 km SSE of La Libertad, El Salvador",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u724"
+    },
+    {
+      "event_id": "us7000u5zs",
+      "event_time": "2026-12-13T10:34:46.535000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 13.8559,
+      "longitude": -92.98,
+      "place": "110 km SW of Brisas Barra de Suchiate, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zs"
+    },
+    {
+      "event_id": "us7000u5k5",
+      "event_time": "2026-12-11T07:42:16.011000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 7.7227,
+      "longitude": -80.4693,
+      "place": "2 km NW of Bahía Honda, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k5"
+    },
+    {
+      "event_id": "us6000uhe3",
+      "event_time": "2026-12-10T02:06:39.272000Z",
+      "magnitude": 4.3,
+      "depth_km": 69.076,
+      "latitude": 10.1472,
+      "longitude": -84.3942,
+      "place": "4 km S of Zarcero, Costa Rica",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe3"
+    },
+    {
+      "event_id": "us6000uh6a",
+      "event_time": "2026-12-09T06:30:19.800000Z",
+      "magnitude": 4.4,
+      "depth_km": 37.357,
+      "latitude": 13.0869,
+      "longitude": -90.2681,
+      "place": "73 km SW of Acajutla, El Salvador",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6a"
+    },
+    {
+      "event_id": "us6000uh19",
+      "event_time": "2026-12-08T19:51:36.187000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 7.8211,
+      "longitude": -81.351,
+      "place": "10 km WNW of Guarumal, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh19"
+    },
+    {
+      "event_id": "us6000ug75",
+      "event_time": "2026-12-07T01:08:45.482000Z",
+      "magnitude": 5.0,
+      "depth_km": 226.58,
+      "latitude": 15.704,
+      "longitude": -91.877,
+      "place": "6 km WNW of Santa Ana Huista, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
+    },
+    {
+      "event_id": "us6000ufin",
+      "event_time": "2026-12-04T01:35:54.672000Z",
+      "magnitude": 4.4,
+      "depth_km": 114.984,
+      "latitude": 15.2264,
+      "longitude": -92.5331,
+      "place": "4 km ENE of Villa Comaltitlán, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufin"
+    },
+    {
+      "event_id": "us6000ufdw",
+      "event_time": "2026-12-03T17:42:51.883000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 7.3728,
+      "longitude": -80.4949,
+      "place": "6 km NW of Ave María, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
+    },
+    {
+      "event_id": "us6000uf8m",
+      "event_time": "2026-12-03T01:02:28.334000Z",
+      "magnitude": 4.4,
+      "depth_km": 69.317,
+      "latitude": 14.708,
+      "longitude": -92.6549,
+      "place": "25 km W of Puerto Madero, Mexico",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8m"
+    },
+    {
+      "event_id": "us6000uf4v",
+      "event_time": "2026-12-02T17:45:12.082000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 8.6766,
+      "longitude": -77.7057,
+      "place": "30 km S of Mulatupo, Panama",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v"
+    },
+    {
+      "event_id": "us6000uej0",
+      "event_time": "2026-11-30T15:50:25.642000Z",
+      "magnitude": 4.7,
+      "depth_km": 86.779,
+      "latitude": 14.1755,
+      "longitude": -91.5417,
+      "place": "22 km WSW of Tiquisate, Guatemala",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 14,
+      "oldest_before": "2021-07-27",
+      "newest_before": "2026-12-31",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-16",
+          "end": "2027-01-02",
+          "result": {
+            "status": "OK",
+            "records_received": 14,
+            "newest": "2027-01-02T05:03:53.849000Z"
+          }
+        }
+      ]
+    },
+    "gnss": {
+      "status": "OK",
+      "stations_discovered": 18,
+      "stations_ok": 7,
+      "observations": 3890,
+      "last_observation": "2026-12-12"
+    },
+    "goes": {
+      "status": "OK",
+      "selected_files": 31,
+      "processed_files": 31,
+      "region_flashes": 1,
+      "errors": []
+    },
+    "insar_catalog": {
+      "status": "OK",
+      "scenes": 1000,
+      "opera_products": 500,
+      "disp_candidates": 0,
+      "downloaded": 0,
+      "notice": "ASF catalog search; displacement analysis requires downloaded/local InSAR products.",
+      "download_errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/central_america/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 451,
+      "current": {
+        "day": "2027-01-02",
+        "region_id": "central_america",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.7219,
+        "coverage": 0.6,
+        "data_quality": 0.9417,
+        "baseline_progress": 0.6778,
+        "available_families": 2,
+        "family_scores": {
+          "seismic": 0.0,
+          "goes_lightning_control": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}

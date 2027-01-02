@@ -1,0 +1,525 @@
+{
+  "schema_version": 1,
+  "model_version": "SismoAI-World-Cloud-1.0.0",
+  "generated_at": "2027-01-02T10:52:47Z",
+  "started_at": "2027-01-02T10:52:35Z",
+  "mode": "daily",
+  "status": "OK",
+  "region": {
+    "id": "turkey_anatolia",
+    "name": "Turquía–Anatolia",
+    "group": "Europa–África",
+    "bbox": [
+      35,
+      43,
+      25,
+      46
+    ],
+    "min_magnitude": 2.5,
+    "backtest_event_magnitude": 5.0
+  },
+  "current": {
+    "calculated_at": "2027-01-02T10:52:47Z",
+    "day": "2027-01-02",
+    "region_id": "turkey_anatolia",
+    "iedc_raw": 0.0,
+    "iedc_provisional": 0.0,
+    "iedc_public": null,
+    "public_valid": false,
+    "state": "NORMAL",
+    "confidence": 0.45,
+    "coverage": 0.5000000000000001,
+    "data_quality": 0.95,
+    "baseline_progress": 0.31666666666666665,
+    "available_families": 1,
+    "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+    "reasons": [],
+    "family_scores": {
+      "seismic": 0.0
+    },
+    "source_status": [
+      {
+        "source": "ASF_SENTINEL1_CATALOG",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:52:45Z",
+        "last_success": "2027-01-02T10:52:45Z",
+        "records": 1000,
+        "freshness_hours": null,
+        "coverage": 1.0,
+        "quality": 0.85,
+        "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+        "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+      },
+      {
+        "source": "LOCAL_INSAR_PRODUCTS",
+        "status": "WAITING_FOR_PRODUCTS",
+        "last_attempt": "2027-01-02T10:52:45Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "0/0 productos locales analizados",
+        "details_json": "{\"folder\":\"runtime/regions/turkey_anatolia/data/insar\",\"errors\":[]}"
+      },
+      {
+        "source": "NGL_GNSS",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:52:40Z",
+        "last_success": "2027-01-02T10:52:40Z",
+        "records": 443,
+        "freshness_hours": 840.0,
+        "coverage": 0.05,
+        "quality": 0.044000000000000004,
+        "message": "1/20 estaciones con series",
+        "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+      },
+      {
+        "source": "NOAA_GOES_GLM",
+        "status": "NOT_APPLICABLE",
+        "last_attempt": "2027-01-02T10:52:40Z",
+        "last_success": null,
+        "records": 0,
+        "freshness_hours": null,
+        "coverage": 0.0,
+        "quality": 0.0,
+        "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+        "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+      },
+      {
+        "source": "USGS_FDSN",
+        "status": "OK",
+        "last_attempt": "2027-01-02T10:52:35Z",
+        "last_success": "2027-01-02T10:52:35Z",
+        "records": 14,
+        "freshness_hours": 76.44786394694445,
+        "coverage": 0.1,
+        "quality": 0.95,
+        "message": "Catálogo sísmico real actualizado",
+        "details_json": "{\"start\":\"2026-12-15\",\"end\":\"2027-01-02\",\"newest\":\"2026-12-30T06:25:43.532000Z\"}"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source": "ASF_SENTINEL1_CATALOG",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:52:45Z",
+      "last_success": "2027-01-02T10:52:45Z",
+      "records": 1000,
+      "freshness_hours": null,
+      "coverage": 1.0,
+      "quality": 0.85,
+      "message": "1000 escenas/productos SAR; 500 OPERA-S1",
+      "details_json": "{\"notice\":\"ASF catalog search; displacement analysis requires downloaded/local InSAR products.\",\"opera_products\":500,\"opera_error\":null,\"disp_candidates\":0,\"downloaded_with_earthdata_token\":0,\"download_errors\":[]}"
+    },
+    {
+      "source": "LOCAL_INSAR_PRODUCTS",
+      "status": "WAITING_FOR_PRODUCTS",
+      "last_attempt": "2027-01-02T10:52:45Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "0/0 productos locales analizados",
+      "details_json": "{\"folder\":\"runtime/regions/turkey_anatolia/data/insar\",\"errors\":[]}"
+    },
+    {
+      "source": "NGL_GNSS",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:52:40Z",
+      "last_success": "2027-01-02T10:52:40Z",
+      "records": 443,
+      "freshness_hours": 840.0,
+      "coverage": 0.05,
+      "quality": 0.044000000000000004,
+      "message": "1/20 estaciones con series",
+      "details_json": "{\"coordinate_source\":\"https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt\",\"errors\":[]}"
+    },
+    {
+      "source": "NOAA_GOES_GLM",
+      "status": "NOT_APPLICABLE",
+      "last_attempt": "2027-01-02T10:52:40Z",
+      "last_success": null,
+      "records": 0,
+      "freshness_hours": null,
+      "coverage": 0.0,
+      "quality": 0.0,
+      "message": "Fuera de la cobertura regional configurada para GOES-GLM",
+      "details_json": "{\"reason\":\"Fuera de la cobertura regional configurada para GOES-GLM\"}"
+    },
+    {
+      "source": "USGS_FDSN",
+      "status": "OK",
+      "last_attempt": "2027-01-02T10:52:35Z",
+      "last_success": "2027-01-02T10:52:35Z",
+      "records": 14,
+      "freshness_hours": 76.44786394694445,
+      "coverage": 0.1,
+      "quality": 0.95,
+      "message": "Catálogo sísmico real actualizado",
+      "details_json": "{\"start\":\"2026-12-15\",\"end\":\"2027-01-02\",\"newest\":\"2026-12-30T06:25:43.532000Z\"}"
+    }
+  ],
+  "counts": {
+    "dtrg_r_events": 1704,
+    "dtrg_r_gnss_stations": 20,
+    "dtrg_r_gnss_obs": 6157,
+    "dtrg_r_goes_files": 0,
+    "dtrg_r_goes_daily": 0,
+    "dtrg_r_insar_scenes": 22278,
+    "dtrg_r_insar_obs": 0,
+    "dtrg_r_features": 4492,
+    "dtrg_r_scores": 1123,
+    "dtrg_r_backtests": 4
+  },
+  "latest_backtest": [
+    {
+      "run_id": "fc78be43-5441-4869-83f3-9371815c0963",
+      "created_at": "2026-12-27T11:20:58Z",
+      "start_day": "2023-12-28",
+      "end_day": "2026-12-27",
+      "horizon_days": 7,
+      "event_magnitude": 5.0,
+      "threshold": 50.0,
+      "positives": 225,
+      "negatives": 864,
+      "tp": 13,
+      "fp": 6,
+      "tn": 858,
+      "fn": 212,
+      "precision": 0.6842105263157895,
+      "recall": 0.057777777777777775,
+      "specificity": 0.9930555555555556,
+      "f1": 0.10655737704918032,
+      "auc": 0.5571193415637861,
+      "brier": 0.17694071814426043,
+      "base_brier": 0.1639232292876167,
+      "false_alarms_per_100_days": 0.5509641873278237,
+      "public_gate_pass": 0,
+      "metrics_json": "{\"samples\":1089,\"positives\":225,\"negatives\":864,\"tp\":13,\"fp\":6,\"tn\":858,\"fn\":212,\"precision\":0.6842105263157895,\"recall\":0.057777777777777775,\"specificity\":0.9930555555555556,\"f1\":0.10655737704918032,\"auc\":0.5571193415637861,\"brier\":0.17694071814426043,\"base_brier\":0.1639232292876167,\"false_alarms_per_100_days\":0.5509641873278237,\"public_gate_pass\":false,\"interpretation\":\"Backtest exploratorio; no demuestra capacidad predictiva fuera de muestra.\"}"
+    }
+  ],
+  "latest_events": [
+    {
+      "event_id": "us7000u9bj",
+      "event_time": "2026-12-30T06:25:43.532000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 35.4684,
+      "longitude": 26.6123,
+      "place": "28 km WNW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9bj"
+    },
+    {
+      "event_id": "us7000u8zz",
+      "event_time": "2026-12-28T11:26:32.865000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 35.4687,
+      "longitude": 26.6019,
+      "place": "29 km W of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz"
+    },
+    {
+      "event_id": "us7000u8zv",
+      "event_time": "2026-12-28T10:27:14.919000Z",
+      "magnitude": 5.0,
+      "depth_km": 10.0,
+      "latitude": 35.572,
+      "longitude": 26.5551,
+      "place": "37 km WNW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv"
+    },
+    {
+      "event_id": "us7000u8xk",
+      "event_time": "2026-12-28T00:29:07.949000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 35.4133,
+      "longitude": 26.6232,
+      "place": "27 km W of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8xk"
+    },
+    {
+      "event_id": "us7000u8ww",
+      "event_time": "2026-12-27T22:30:36.739000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": 35.527,
+      "longitude": 26.6068,
+      "place": "31 km WNW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww"
+    },
+    {
+      "event_id": "us7000u8wr",
+      "event_time": "2026-12-27T22:04:06.382000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 35.644,
+      "longitude": 26.53,
+      "place": "43 km NW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
+    },
+    {
+      "event_id": "us7000u8wi",
+      "event_time": "2026-12-27T21:06:45.110000Z",
+      "magnitude": 4.9,
+      "depth_km": 10.0,
+      "latitude": 35.5881,
+      "longitude": 26.5743,
+      "place": "36 km WNW of Fry, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi"
+    },
+    {
+      "event_id": "us7000u7lg",
+      "event_time": "2026-12-21T12:40:37.432000Z",
+      "magnitude": 5.3,
+      "depth_km": 10.0,
+      "latitude": 38.866,
+      "longitude": 43.6766,
+      "place": "32 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
+    },
+    {
+      "event_id": "us7000u7f5",
+      "event_time": "2026-12-20T13:06:49.426000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.0,
+      "latitude": 38.1921,
+      "longitude": 37.7608,
+      "place": "15 km NW of Doğanşehir, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f5"
+    },
+    {
+      "event_id": "us7000u7bn",
+      "event_time": "2026-12-19T21:36:22.332000Z",
+      "magnitude": 5.8,
+      "depth_km": 10.0,
+      "latitude": 38.91,
+      "longitude": 43.7259,
+      "place": "34 km ESE of Erciş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+    },
+    {
+      "event_id": "us7000u7bh",
+      "event_time": "2026-12-19T20:43:15.855000Z",
+      "magnitude": 4.2,
+      "depth_km": 42.7,
+      "latitude": 36.3339,
+      "longitude": 29.2311,
+      "place": "18 km WNW of Kalkan, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh"
+    },
+    {
+      "event_id": "us7000u79f",
+      "event_time": "2026-12-19T08:30:45.439000Z",
+      "magnitude": 4.6,
+      "depth_km": 127.872,
+      "latitude": 36.2756,
+      "longitude": 26.6955,
+      "place": "43 km SE of Astypálaia, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f"
+    },
+    {
+      "event_id": "us7000u78k",
+      "event_time": "2026-12-19T06:16:59.489000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 35.2683,
+      "longitude": 26.5693,
+      "place": "29 km ENE of Palekastro, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78k"
+    },
+    {
+      "event_id": "us7000u6ij",
+      "event_time": "2026-12-16T10:45:38.117000Z",
+      "magnitude": 4.5,
+      "depth_km": 10.0,
+      "latitude": 38.2096,
+      "longitude": 38.7375,
+      "place": "22 km NNE of Sincik, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij"
+    },
+    {
+      "event_id": "us7000u5ht",
+      "event_time": "2026-12-11T00:49:06.099000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 38.1195,
+      "longitude": 45.7583,
+      "place": "33 km W of Kujuvar, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ht"
+    },
+    {
+      "event_id": "us6000ugds",
+      "event_time": "2026-12-07T14:24:36.478000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 38.6188,
+      "longitude": 44.7175,
+      "place": "21 km WNW of Khowy, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds"
+    },
+    {
+      "event_id": "us6000ufi6",
+      "event_time": "2026-12-04T00:57:12.248000Z",
+      "magnitude": 4.1,
+      "depth_km": 140.538,
+      "latitude": 37.0676,
+      "longitude": 30.8727,
+      "place": "21 km NNW of Kumköy, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufi6"
+    },
+    {
+      "event_id": "us6000ufap",
+      "event_time": "2026-12-03T12:01:41.826000Z",
+      "magnitude": 5.4,
+      "depth_km": 10.0,
+      "latitude": 40.9149,
+      "longitude": 34.2592,
+      "place": "21 km ESE of Tosya, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+    },
+    {
+      "event_id": "us6000udt4",
+      "event_time": "2026-11-26T23:31:08.719000Z",
+      "magnitude": 4.1,
+      "depth_km": 41.306,
+      "latitude": 35.6983,
+      "longitude": 29.7665,
+      "place": "57 km SSE of Kaş, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udt4"
+    },
+    {
+      "event_id": "us6000uev6",
+      "event_time": "2026-11-24T22:04:10.634000Z",
+      "magnitude": 4.0,
+      "depth_km": 45.212,
+      "latitude": 36.1,
+      "longitude": 28.4856,
+      "place": "35 km ESE of Archángelos, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uev6"
+    },
+    {
+      "event_id": "us6000ud7z",
+      "event_time": "2026-11-24T15:39:43.392000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 37.0918,
+      "longitude": 27.779,
+      "place": "18 km ESE of Güvercinlik, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7z"
+    },
+    {
+      "event_id": "us6000ucv1",
+      "event_time": "2026-11-22T23:42:47.731000Z",
+      "magnitude": 4.3,
+      "depth_km": 10.058,
+      "latitude": 36.8298,
+      "longitude": 26.5448,
+      "place": "35 km NNE of Astypálaia, Greece",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucv1"
+    },
+    {
+      "event_id": "us6000ucp5",
+      "event_time": "2026-11-21T21:25:55.075000Z",
+      "magnitude": 4.4,
+      "depth_km": 10.0,
+      "latitude": 38.7936,
+      "longitude": 44.7738,
+      "place": "24 km WSW of Qarah Ẕīā’ od Dīn, Iran",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucp5"
+    },
+    {
+      "event_id": "us7000tx3n",
+      "event_time": "2026-11-09T12:28:18.768000Z",
+      "magnitude": 4.7,
+      "depth_km": 10.0,
+      "latitude": 37.4655,
+      "longitude": 35.576,
+      "place": "18 km ESE of Aladağ, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx3n"
+    },
+    {
+      "event_id": "us7000tw4z",
+      "event_time": "2026-11-05T00:23:17.399000Z",
+      "magnitude": 4.2,
+      "depth_km": 10.0,
+      "latitude": 37.9059,
+      "longitude": 30.0997,
+      "place": "7 km E of Başmakçı, Turkey",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tw4z"
+    }
+  ],
+  "operation_results": {
+    "usgs": {
+      "status": "OK",
+      "records_received": 14,
+      "oldest_before": "2021-12-17",
+      "newest_before": "2026-12-30",
+      "operations": [
+        {
+          "kind": "recent_incremental",
+          "start": "2026-12-15",
+          "end": "2027-01-02",
+          "result": {
+            "status": "OK",
+            "records_received": 14,
+            "newest": "2026-12-30T06:25:43.532000Z"
+          }
+        }
+      ]
+    },
+    "gnss": {
+      "status": "OK",
+      "stations_discovered": 20,
+      "stations_ok": 1,
+      "observations": 443,
+      "last_observation": "2026-11-28"
+    },
+    "insar_catalog": {
+      "status": "OK",
+      "scenes": 1000,
+      "opera_products": 500,
+      "disp_candidates": 0,
+      "downloaded": 0,
+      "notice": "ASF catalog search; displacement analysis requires downloaded/local InSAR products.",
+      "download_errors": []
+    },
+    "insar_local": {
+      "status": "WAITING_FOR_PRODUCTS",
+      "files_found": 0,
+      "processed": 0,
+      "errors": [],
+      "folder": "runtime/regions/turkey_anatolia/data/insar"
+    },
+    "calculation": {
+      "status": "OK",
+      "days_calculated": 451,
+      "current": {
+        "day": "2027-01-02",
+        "region_id": "turkey_anatolia",
+        "iedc_raw": 0.0,
+        "iedc_provisional": 0.0,
+        "iedc_public": null,
+        "public_valid": false,
+        "state": "NORMAL",
+        "confidence": 0.45,
+        "coverage": 0.5,
+        "data_quality": 0.95,
+        "baseline_progress": 0.3167,
+        "available_families": 1,
+        "family_scores": {
+          "seismic": 0.0
+        },
+        "reasons": [],
+        "scientific_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+      }
+    }
+  },
+  "errors": [],
+  "scientific_notice": "Sistema experimental mundial para investigación de actividad sísmica, deformación y señales multifuente. Los valores son provisionales y no constituyen predicción sísmica confirmada, alerta oficial ni orden de evacuación.",
+  "regional_notice": "Sistema experimental de investigación para estudiar actividad sísmica, deformación y señales multifuente. No constituye predicción sísmica confirmada, alerta oficial ni orden de evacuación."
+}
